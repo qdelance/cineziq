@@ -27,15 +27,13 @@ cineziq-site/
 ├── CLAUDE.md               ← consignes courtes pour Claude Code (renvoie ici)
 ├── build.py                ← générateur (bibliothèque standard Python uniquement)
 ├── data/
-│   ├── 2016.json … 2025.json   ← SOURCE DE VÉRITÉ du contenu de chaque année
-│   └── 2026.meta.json          ← résumé de 2026 pour la page d'accueil
+│   └── 2016.json … 2026.json   ← SOURCE DE VÉRITÉ du contenu de chaque année
 ├── templates/
-│   ├── year.html           ← gabarit commun des pages 2016-2025
+│   ├── year.html           ← gabarit commun des pages 2016-2026
 │   └── index.html          ← gabarit de la page d'accueil (mur des couvertures)
 ├── site/                   ← CE QUI SE MET EN LIGNE (statique, aucun serveur requis)
 │   ├── index.html          ← généré
-│   ├── 2016.html … 2025.html   ← générés
-│   ├── 2026.html           ← ÉCRIT À LA MAIN, non généré (voir §6)
+│   ├── 2016.html … 2026.html   ← générés
 │   └── img/2016/ … img/2026/   ← images déjà extraites et converties (JPEG RVB)
 └── tools/
     ├── check/
@@ -45,10 +43,10 @@ cineziq-site/
         ├── prep.sh, blocks.py, ocrblocks.py, sheets.py, look.py
         ├── lib.py, render.py, dump.py, imgs.py
         ├── s2016.py … s2025.py   ← un script de structuration par année
-        └── 2026-standalone.html  ← copie de la page 2026 publiée seule
+        └── 2026-standalone.html  ← copie de la page 2026 publiée seule (ancienne version écrite à la main)
 ```
 
-**Règle d'or : on modifie `data/*.json` et `templates/*.html`, puis on lance `python3 build.py`.** On ne retouche pas `site/20XX.html` (2016-2025) ni `site/index.html` à la main : ils sont écrasés à chaque génération. Seule exception : `site/2026.html`.
+**Règle d'or : on modifie `data/*.json` et `templates/*.html`, puis on lance `python3 build.py`.** On ne retouche pas `site/20XX.html` ni `site/index.html` à la main : ils sont écrasés à chaque génération.
 
 ---
 
@@ -71,6 +69,8 @@ python3 tools/check/screenshot.py 2019 390   # capture mobile -> /tmp/cineziq-20
 ```
 
 Vérification faite lors de la passation : `build.py` régénère à l'identique les pages publiées. Seule différence, une clé `"w": null` absente au lieu d'être nulle (2019, *Viramundo*), sans effet sur l'affichage. `test_filters.py` passe sur les 11 années.
+
+Pour faire tourner Playwright sur une machine nue (Debian/Ubuntu), il faut aussi les bibliothèques système de Chromium : `sudo python3 -m playwright install-deps chromium` (ou, à défaut, `libglib2.0-0t64 libnss3 libatk-bridge2.0-0t64 libgbm1 libasound2t64`…).
 
 ---
 
@@ -95,7 +95,7 @@ Vérification faite lors de la passation : `build.py` régénère à l'identique
     { "id": "quellemusiquetuparles",     // ancre HTML + nom de l'image ; NE PAS changer si l'image existe
       "t": "Quelle musique tu parles ?", // titre
       "m": "Documentaire réalisé par … (2018) · Durée : 1h20",  // méta (italique)
-      "w": "sam 09 fév 11h00 …",         // optionnel : horaire tel qu'imprimé ; sinon déduit de la grille
+      "w": "sam 09 fév 11h00 …",         // optionnel : horaire tel qu'imprimé ; la carte n'affiche que si la fiche n'est dans aucune ligne de grille (sinon : une ligne par séance tirée de la grille)
       "p": "Résumé…" ,                   // chaîne OU tableau de paragraphes
       "n": "Accompagné par …",           // optionnel : note (rose italique)
       "c": "Musiciens : …",              // optionnel : distribution / musiciens (gras)
@@ -108,6 +108,21 @@ Vérification faite lors de la passation : `build.py` régénère à l'identique
   "contact": "13 route de l'Aubisque, 65400 Argelès-Gazost · …"
 }
 ```
+
+**Champs optionnels** (ajoutés pour reprendre la page 2026 dans le gabarit ; aucune autre année ne les utilise) :
+
+| Champ | Où | Effet |
+|---|---|---|
+| `hero_lead` | racine | Chapeau du hero, à la place de `lead` (qui reste celui de la carte d'accueil). |
+| `hero_bg` | racine | Image de fond du hero, nette (sans flou), réutilisée en fond des infos pratiques. Sinon : couverture floutée. |
+| `sub` `{t, m, p}` | fiche film | Bloc « suivi de » (programme double, ex. *Mac Pat* + *Une guitare à la mer*). |
+| `resa` `{t, p, mail}` | fiche film | Encadré orange « Réservation conseillée » avec lien mail. |
+| `u`, `cr` | fiche musique | Site du groupe (lien), crédit photo. |
+| `img`, `alt` | texte | Texte en 2 colonnes avec la photo à droite (édito 2026). |
+| `items` `[{t, p}]` | texte | Sous-blocs en cartes, sur toute la largeur (éducation à l'image 2026). |
+| `infos` `[{t, p, img?, alt?, icon?}]`, `partners` | racine | Section « Infos pratiques » (encadrés) + ligne des partenaires. `icon: true` = petite image flottante. |
+
+Dans les paragraphes, `*texte*` donne de l'italique et `**texte**` du gras. Dans les `infos` et le champ `u`, les adresses mail, sites (`www.…`, `….fr/.com/.net/.org`) et numéros `0X XX XX XX XX` deviennent des liens.
 
 **Codes de lieu** dans `rows[i][1]` :
 
@@ -149,22 +164,17 @@ Conséquence pratique : **le libellé d'une ligne de grille doit contenir le tit
 
 ### 5.2 Filtres des films (`templates/year.html`)
 
-Les boutons « jour » et « lieu » sont construits à partir des données. Ils se combinent avec la recherche texte (ET logique, sans accents, mot par mot, dans titre, méta, résumé, notes).
+Les boutons « jour » et « lieu » sont construits à partir des données. Ce sont **deux filtres indépendants et combinables** (un jour ET un lieu), plus la recherche texte (sans accents, mot par mot, dans titre, méta, résumé, notes). Re-cliquer un bouton actif le désactive ; « Tous » remet jour et lieu à zéro. Jour et lieu doivent correspondre à **une même séance**. Chaque carte affiche ses séances, une par ligne (`ul.when li`, avec `data-k` = jour et `data-v` = lieu), tirées de la grille : ce sont les mêmes données que celles des filtres. Quand un filtre est actif, les séances qui n'y correspondent pas sont atténuées (`.off`), et le titre prend la couleur du lieu de la première séance retenue.
 
 ```js
-const apply=()=>{
-  const words=fold($('q').value.trim()).split(/\s+/).filter(Boolean);
-  cards.forEach(c=>{
-    const okF=cur==='all'||(cur[0]==='d'?c.dataset.d.split(' ').includes(cur)
-                                       :c.dataset.v.split(' ').includes(cur));
-    const okQ=words.every(w=>c.dataset.s.includes(w));
-    c.hidden=!(okF&&okQ);
-  });
-  /* compteur « n films sur N » + message « Aucun film… » */
-};
+const hit=se.filter(li=>(cur.d==='all'||li.dataset.k===cur.d)&&(cur.v==='all'||li.dataset.v===cur.v));
+se.forEach(li=>li.classList.toggle('off',!all&&!hit.includes(li)));
+c.hidden=!((all||hit.length>0)&&words.every(w=>c.dataset.s.includes(w)));
 ```
 
-⚠️ **Bug corrigé, à ne pas réintroduire.** Le filtre ne masquait rien, parce que `.film{display:flex}` l'emporte sur l'attribut `hidden` du navigateur. La règle suivante est indispensable, en tête de CSS :
+⚠️ **Bugs corrigés le 17/12/2026, à ne pas réintroduire.** (1) Un seul filtre était actif à la fois : « Samedi » puis « Casino » donnait tous les films du Casino, tous jours confondus. (2) Une fois les filtres combinés, il faut les croiser **par séance** : sinon *Sherlock Junior* (vendredi au Casino, dimanche au PTG) sortait pour « dimanche + Casino ». (3) La carte doit montrer pourquoi elle est retenue : avant, *Sherlock Junior* filtré sur « Dimanche » ou « PTG » affichait d'abord sa séance du vendredi au Casino, avec un titre orange Casino. `test_filters.py` compare désormais les fiches affichées aux fiches attendues pour chaque bouton et chaque combinaison jour × lieu.
+
+⚠️ **Autre bug corrigé.** Le filtre ne masquait rien, parce que `.film{display:flex}` l'emporte sur l'attribut `hidden` du navigateur. La règle suivante est indispensable, en tête de CSS :
 
 ```css
 [hidden]{display:none!important}
@@ -172,13 +182,13 @@ const apply=()=>{
 
 ### 5.3 Barre des années (`build.py → yearnav`)
 
-L'ordre va de la plus récente (gauche) à la plus ancienne (droite). Sur mobile, un petit script recentre l'année courante. Pour ajouter une année, il suffit de l'ajouter à `YEARS` ou `ALL_YEARS`.
+L'ordre va de la plus récente (gauche) à la plus ancienne (droite). Sur mobile, un petit script recentre l'année courante. Pour ajouter une année, il suffit d'étendre `YEARS`.
 
 ```python
-for y in sorted(ALL_YEARS, reverse=True)
+for y in sorted(YEARS, reverse=True)
 ```
 
-⚠️ `site/2026.html` contient **sa propre copie** de cette barre, insérée lors de la dernière génération. Si la barre change (nouvelle année…), il faut la remplacer aussi dans `2026.html`. Le bloc commence par `<style>.yrs{` et se termine par le `</script>` qui suit `</nav>`.
+Toutes les pages, 2026 comprise, reçoivent la barre à la génération : il n'y a plus de copie à tenir à jour.
 
 ### 5.4 Hero : découpage des dates
 
@@ -203,8 +213,8 @@ Le fond flouté (`filter: blur`) passait au-dessus de la couverture sur mobile. 
 | D2 | Images extraites **telles qu'embarquées** (`pdfimages -png`), sans recadrer les pages | On garde la qualité d'origine. Les JPEG étaient en **CMJN avec décodage inversé** : `-j` les donne en négatif, `-png` les décode correctement. |
 | D3 | Couverture = **rendu de la page 1** (pdftoppm), pas l'image embarquée | Le logo et les titres de couverture sont vectoriels et n'existent pas en image. |
 | D4 | Site **100 % statique** : une page HTML par année, données JSON incluses dans la page, aucun framework | Hébergement trivial (n'importe quel serveur, Netlify, OVH…) et pages autonomes. |
-| D5 | **Un gabarit unique** pour 2016-2025, calqué sur la page 2026 | Cohérence visuelle demandée : même hero, sous-menu, grille, cartes, bandeaux. |
-| D6 | **2026 laissée à part** (`site/2026.html` écrit à la main) | C'était le premier livrable, validé tel quel. Il a des sections sur mesure (ciné-concert avec réservation, éducation à l'image en 4 colonnes, infos pratiques). Sa migration vers le gabarit est le point ouvert P1. |
+| D5 | **Un gabarit unique** pour 2016-2026, calqué sur la page 2026 d'origine | Cohérence visuelle demandée : même hero, sous-menu, grille, cartes, bandeaux. |
+| D6 | **2026 d'abord écrite à la main, puis migrée dans le gabarit** (P1, 17/12/2026) | Le premier livrable avait des sections sur mesure. Elles sont devenues des champs optionnels du gabarit (§4). Le ciné-concert *Sherlock Junior* et le court *Cinéziq insolite* sont désormais des fiches film, comme les autres années (l'ancienne ancre `#cine-concert` devient `#sherlock-junior`). Le titre *Joan Baez – I Am A Noise* est écrit avec « : » pour que la ligne de grille « Joan Baez, à voix haute » s'y relie. |
 | D7 | Palette **par lieu** (Casino orange, PTG cyan, Chapiteau violet) identique pour toutes les années | Reprise du code couleur du programme 2026. La couleur propre à chaque année (`accent`) ne sert que sur l'accueil. |
 | D8 | Polices Google **Antonio** (titres condensés, proche du lettrage des programmes) + **Barlow** (texte) | Proches de l'esprit des affiches. |
 | D9 | **Fidélité au papier** par défaut, avec quelques corrections signalées (§7) | Ce sont des archives. On ne corrige que les erreurs manifestes. |
@@ -228,13 +238,13 @@ Le fond flouté (`filter: blur`) passait au-dessus de la couverture sur mobile. 
 
 Par ordre de priorité suggéré :
 
-- [ ] **P1 – Migrer 2026 dans le gabarit.** Créer `data/2026.json` (le contenu est dans les tableaux JS `films`, `gigs`, `sched` de `site/2026.html`). Ajouter au gabarit ce qui manque : un bloc « réservation », des textes en colonnes, un bandeau infos pratiques. Ensuite, passer `YEARS` à `range(2016, 2027)`, retirer le cas particulier 2026 de `main()` et supprimer `data/2026.meta.json`. Cela supprime aussi la duplication de la barre des années (§5.3).
+- [x] **P1 – Migrer 2026 dans le gabarit.** Fait : `data/2026.json`, champs optionnels du gabarit (§4), `YEARS = range(2016, 2027)`, `data/2026.meta.json` supprimé. Les pages 2016-2025 sont restées identiques au pixel près.
 - [ ] **P2 – Relecture des textes OCR.** Il reste des coquilles (accents, noms propres, quelques mots collés). Le plus fiable serait de récupérer les fichiers sources (Affinity/InDesign/Word) auprès de la graphiste et de remplacer les résumés.
 - [ ] **P3 – Images en meilleure définition.** Les photos embarquées font environ 470 à 1000 px de large. Elles suffisent pour des vignettes, mais restent justes en grand. Demander les originaux et les remplacer dans `site/img/YYYY/` sans changer les noms de fichiers.
-- [ ] **P4 – Harmoniser les noms de lieux.** « Aux Farfadets » (2017) contre « Farfadets » (autres années). « Casino » (bouton 2026) contre « Cinéma Le Casino » (autres). Un lieu en texte libre crée son propre bouton de filtre.
+- [ ] **P4 – Harmoniser les noms de lieux.** « Aux Farfadets » (2017) contre « Farfadets » (autres années). Un lieu en texte libre crée son propre bouton de filtre.
 - [ ] **P5 – Fiches sans horaire.** *Viramundo* (2019, avant-festival) et *Alice au pays de Cinéziq* (2024, projeté avant le ciné-concert) ne sont dans aucune ligne de grille. Ils n'apparaissent donc qu'avec le filtre « Tous ». On peut ajouter une ligne à la grille ou les laisser ainsi.
 - [ ] **P6 – Séances hors festival.** 2020 (jeudi 16 janvier, Cauterets) et 2023 (vendredi 3 février, Pierrefitte) ont une journée « avant-festival » dans la grille. Elle crée un bouton de jour supplémentaire. Il faudrait décider si on la garde dans la grille ou si on la passe en note.
-- [ ] **P7 – Polices.** Elles sont chargées depuis Google Fonts. Pour le RGPD ou le hors-ligne, il faudrait les auto-héberger (`site/fonts/`) et remplacer les `<link>` dans les deux gabarits et dans `2026.html`.
+- [ ] **P7 – Polices.** Elles sont chargées depuis Google Fonts. Pour le RGPD ou le hors-ligne, il faudrait les auto-héberger (`site/fonts/`) et remplacer les `<link>` dans les deux gabarits.
 - [ ] **P8 – SEO / partage.** Pas de `<meta name="description">` ni d'Open Graph. Il faudrait les ajouter au gabarit (titre, `lead`, `cover`). Un `sitemap.xml` est simple à générer dans `build.py`.
 - [ ] **P9 – Accessibilité.** À faire : vérifier les contrastes du texte blanc sur les couleurs d'accent claires, et ajouter un lien d'évitement « Aller au contenu ».
 - [ ] **P10 – Nouvelle édition (2027…).** Ajouter `data/2027.json`, déposer les images dans `site/img/2027/`, ajouter 2027 à `YEARS`, puis `python3 build.py`. Pour un programme en PDF image, voir §9.
@@ -271,5 +281,4 @@ Le dossier `site/` de ce dépôt correspond à la dernière version publiée des
 
 - Encodage UTF-8 partout. Typographie française : espaces avant `: ; ! ?`, guillemets « », exposants `ᵉ`.
 - Noms de fichiers : lettres, chiffres, `-` ou `_` uniquement.
-- Toute modification de `templates/year.html` doit être répercutée à la main dans `site/2026.html` tant que P1 n'est pas fait.
 - Avant chaque commit : `python3 build.py && python3 tools/check/test_filters.py`.

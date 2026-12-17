@@ -5,9 +5,9 @@ Usage :
     python3 build.py            # régénère toutes les années + index.html
     python3 build.py 2019 2023  # régénère seulement ces années (+ index.html)
 
-Entrées  : data/YYYY.json (2016-2025), data/2026.meta.json, templates/year.html, templates/index.html
-Sorties  : site/YYYY.html (2016-2025), site/index.html
-Non généré : site/2026.html (page écrite à la main, voir HANDOFF.md) et site/img/** (images déjà converties).
+Entrées  : data/YYYY.json (2016-2026), templates/year.html, templates/index.html
+Sorties  : site/YYYY.html (2016-2026), site/index.html
+Non généré : site/img/** (images déjà converties).
 Aucune dépendance hors bibliothèque standard.
 """
 import json
@@ -18,8 +18,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 DATA, TPL, SITE = ROOT / 'data', ROOT / 'templates', ROOT / 'site'
-YEARS = list(range(2016, 2026))          # années générées par le gabarit
-ALL_YEARS = YEARS + [2026]               # années affichées dans la barre et l'index
+YEARS = list(range(2016, 2027))          # années générées, affichées dans la barre et l'index
 VN = {'ptg': 'Petit Théâtre de la Gare', 'cas': 'Cinéma Le Casino', 'cha': 'Chapiteau'}
 
 
@@ -40,7 +39,7 @@ YNAV_CSS = ('<style>.yrs{background:#0b0b0f;color:#fff}.yrs .s{display:flex;gap:
 def yearnav(cur):
     """Barre des années, de la plus récente (gauche) à la plus ancienne (droite)."""
     links = ''.join(f'<a class="y" href="{y}.html"{" aria-current=page" if y == cur else ""}>{y}</a>'
-                    for y in sorted(ALL_YEARS, reverse=True))
+                    for y in sorted(YEARS, reverse=True))
     return (YNAV_CSS + '\n<nav class="yrs" aria-label="Éditions"><div class="s"><a class="h" href="index.html">'
             'Cinéziq · archives</a>' + links + '</div></nav><script>{const a=document.querySelector(".yrs [aria-current]");'
             'if(a){const s=a.parentElement;s.scrollLeft=a.offsetLeft-s.clientWidth/2+a.offsetWidth/2}}</script>')
@@ -106,7 +105,6 @@ def main(argv):
     for y in YEARS:
         d = json.loads((DATA / f'{y}.json').read_text(encoding='utf-8'))
         sums.append(summary(d))
-    sums.append(json.loads((DATA / '2026.meta.json').read_text(encoding='utf-8')))
     idx = (TPL / 'index.html').read_text(encoding='utf-8').replace('__DATA__', json.dumps(sums, ensure_ascii=False))
     (SITE / 'index.html').write_text(idx, encoding='utf-8')
     print('index.html')

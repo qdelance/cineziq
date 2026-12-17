@@ -1,0 +1,442 @@
+{
+ "year": 2026,
+ "edition": "11ᵉ édition",
+ "dates": "20, 21 et 22 mars 2026",
+ "lead": "Onzième édition : de Sherlock Junior (1924) à Kneecap (2025), un arc de plus de cent ans entre les films, avec le ciné-concert de No Flute et Petit Bureau.",
+ "hero_lead": "17 films, 6 concerts et un ciné-concert : trois jours entre le Cinéma Le Casino, le Petit Théâtre de la Gare et le chapiteau. Participation libre.",
+ "accent": "#9a2f93",
+ "cover": "img/2026/couverture.jpg",
+ "hero_bg": "img/2026/cover-fond.jpg",
+ "days": [
+  {
+   "d": "Vendredi 20 mars",
+   "rows": [
+    [
+     "19h",
+     "cha",
+     "Apéro avec Minimum Fanfare"
+    ],
+    [
+     "20h30",
+     "cas",
+     "Ciné-concert : Sherlock Junior (précédé de Cinéziq insolite)"
+    ],
+    [
+     "20h30",
+     "ptg",
+     "Il était une fois Michel Legrand"
+    ],
+    [
+     "22h",
+     "cha",
+     "Concert : Minimum Fanfare"
+    ]
+   ],
+   "note": "Restauration sur place le soir"
+  },
+  {
+   "d": "Samedi 21 mars",
+   "rows": [
+    [
+     "11h",
+     "cas",
+     "It's Never Over, Jeff Buckley"
+    ],
+    [
+     "11h",
+     "ptg",
+     "Rap en Aubrac"
+    ],
+    [
+     "14h",
+     "cas",
+     "Mac Pat le chat chanteur + Une guitare à la mer"
+    ],
+    [
+     "14h",
+     "ptg",
+     "Ukraine Fire"
+    ],
+    [
+     "15h30",
+     "cas",
+     "Prodigieuses"
+    ],
+    [
+     "15h30",
+     "ptg",
+     "Patti Smith, la poésie du punk"
+    ],
+    [
+     "17h30",
+     "cas",
+     "Kneecap"
+    ],
+    [
+     "17h30",
+     "ptg",
+     "Joan Baez, à voix haute"
+    ],
+    [
+     "19h",
+     "cha",
+     "Concert : Chet Nuneta"
+    ],
+    [
+     "21h",
+     "cas",
+     "Sirāt"
+    ],
+    [
+     "21h",
+     "ptg",
+     "Ravi Shankar, entre deux mondes"
+    ],
+    [
+     "21h",
+     "cha",
+     "Concert : Petit Bureau"
+    ],
+    [
+     "23h",
+     "cha",
+     "Concert : No Flute"
+    ]
+   ],
+   "note": "Restauration sur place midi et soir"
+  },
+  {
+   "d": "Dimanche 22 mars",
+   "rows": [
+    [
+     "11h",
+     "cas",
+     "Becoming Led Zeppelin"
+    ],
+    [
+     "11h",
+     "ptg",
+     "Maria"
+    ],
+    [
+     "14h",
+     "cas",
+     "The Cord of Life"
+    ],
+    [
+     "14h",
+     "ptg",
+     "Jimmy Somerville, rebelle queer de la pop anglaise"
+    ],
+    [
+     "17h",
+     "cas",
+     "Un parfait inconnu"
+    ],
+    [
+     "17h",
+     "ptg",
+     "Ciné-concert : Sherlock Junior (précédé de Cinéziq insolite)"
+    ],
+    [
+     "19h",
+     "cha",
+     "Concert : Romano Dandies"
+    ]
+   ],
+   "note": "Restauration sur place midi et soir"
+  }
+ ],
+ "films": [
+  {
+   "id": "sherlock-junior",
+   "t": "Sherlock Junior",
+   "b": "ciné-concert",
+   "img": "img/2026/sherlock-junior.jpg",
+   "m": "Film muet · États-Unis · 1924 · 45 min · Réalisé par Buster Keaton",
+   "p": [
+    "Projectionniste dans un modeste cinéma, amoureux de la fille de son patron, un homme rêve de devenir un grand détective. Un jour, tandis qu'il rend visite à la demoiselle de ses pensées pour lui offrir une bague, son rival dérobe la montre du père, la place chez un prêteur sur gages puis glisse le billet dans la poche du pauvre amoureux. Celui-ci se met à jouer les détectives amateurs. Confondu, il est chassé de la maison…",
+    "Mise en musique par No Flute et Petit Bureau. Cette année le ciné-concert sera accompagné par deux groupes : deux gars, deux filles pour un ping-pong musical burlesque."
+   ],
+   "n": "Les 2 séances du ciné-concert seront précédées du court métrage « Cinéziq insolite », réalisé par les jeunes de l'EVS d'Argelès-Gazost lors de l'édition 2025.",
+   "c": "Stéphanie Marchesi : basse, clavier · Lætitia Dutech : claviers, batterie · Hervé Richaud : basse, sampleur · Roger Cazenave : batterie, sampleur, clavier, guitare acoustique",
+   "resa": {
+    "t": "Réservation conseillée",
+    "p": "Pour le ciné-concert du dimanche 17h au PTG. Envoyez-nous un mail en précisant votre nom et le nombre de personnes souhaitant assister au ciné-concert :",
+    "mail": "resacineziq@gmail.com"
+   }
+  },
+  {
+   "id": "cineziq-insolite",
+   "t": "Cinéziq insolite",
+   "b": "fait par les jeunes",
+   "img": "img/2026/cineziq-insolite.jpg",
+   "m": "Court métrage · 2025 · 13 min · Réalisé par les jeunes de l'EVS d'Argelès-Gazost",
+   "p": "Projeté en ouverture des deux séances du ciné-concert Sherlock Junior."
+  },
+  {
+   "id": "michel-legrand",
+   "t": "Il était une fois Michel Legrand",
+   "img": "img/2026/michel-legrand.jpg",
+   "m": "Documentaire · France · 2024 · 1h49 · Réalisé par David Hertzog Dessites",
+   "p": "Michel Legrand entre au Conservatoire de Paris à l'âge de 10 ans et s'impose très vite comme un surdoué. 3 Oscars et 75 ans plus tard, il se produit pour la première fois à la Philharmonie de Paris devant un public conquis. De la chanson jusqu'au cinéma, ce véritable virtuose n'a jamais cessé de repousser les frontières de son art, collaborant avec des légendes comme Miles Davis, Jacques Demy, Charles Aznavour, Barbra Streisand ou encore Natalie Dessay. Son énergie infinie en fait l'un des compositeurs les plus acclamés du siècle, dont les mélodies flamboyantes continuent de nous enchanter."
+  },
+  {
+   "id": "jeff-buckley",
+   "t": "It's Never Over, Jeff Buckley",
+   "img": "img/2026/jeff-buckley.jpg",
+   "m": "Documentaire · États-Unis · 2026 · 1h46 · Réalisé par Amy Berg",
+   "p": "Ce documentaire retrace la vie de ce jeune prodige à la voix céleste et à l'art audacieux, qui a laissé le monde musical des années 90 sous le choc en mourant brutalement à 30 ans, peu après la sortie de son premier album acclamé par la critique, « Grace ». À travers des images d'archives inédites et des témoignages intimes de sa mère, Mary Guibert, de ses anciennes compagnes, Rebecca Moore et Joan Wasser, de ses ex-musiciens, Michael Tighe et Parker Kindred, ainsi que de personnalités influentes comme Ben Harper et Aimee Mann, It's Never Over, Jeff Buckley met en lumière l'une des icônes les plus influentes et énigmatiques de la musique moderne."
+  },
+  {
+   "id": "rap-en-aubrac",
+   "t": "Rap en Aubrac",
+   "img": "img/2026/rap-en-aubrac.jpg",
+   "m": "Documentaire · France · 2025 · 52 min · Réalisé par Robin Viès",
+   "p": "Sur le plateau de l'Aubrac en Aveyron, de jeunes adolescents bien intrigués par la nouveauté proposée en cette rentrée décident de s'inscrire à des ateliers de rap pendant une année. C'est le rappeur Kohndo qui sera leur professeur. Même si tous n'ont pas la même facilité à se lancer, l'artiste a bien l'intention de réussir à tous les faire rapper d'ici l'été.",
+   "n": "Film présenté par les quatrièmes et troisièmes du lycée d'Argelès-Gazost."
+  },
+  {
+   "id": "mac-pat",
+   "t": "Mac Pat le chat chanteur",
+   "img": "img/2026/mac-pat.jpg",
+   "m": "Animation · Grande-Bretagne · 2024 · 26 min · Réalisé par Jac Hamman et Sarah Scrimgeour",
+   "p": "En plein cœur de Londres, MacPat et Fred, son ami musicien, forment un duo harmonieux pour le plus grand plaisir des passants jusqu'au jour où ils sont séparés. Une belle histoire d'amitié, de chansons et de chatons, par les créateurs de Gruffalo.",
+   "sub": {
+    "t": "Une guitare à la mer",
+    "m": "Animation · France, Uruguay, Chili · 2023 · 56 min · Réalisé par Sophie Roze, Pierre-Luc Granjon, Alfredo Soderguit",
+    "p": "C'est l'histoire d'une fouine qui voudrait vivre comme elle l'entend : aller de ferme en ferme, jouer de la musique et vendre quelques cravates par-ci, par-là. Mais les animaux des alentours se montrent rarement accueillants…"
+   }
+  },
+  {
+   "id": "ukraine-fire",
+   "t": "Ukraine Fire",
+   "img": "img/2026/ukraine-fire.jpg",
+   "m": "Documentaire · Ukraine · 2025 · 52 min · Réalisé par Nayan Ducruet",
+   "p": "Exilé à Vire, en Normandie, avec leurs mères et enfants, le groupe ukrainien Dakh Daughters sillonne les théâtres du « monde libre » allant du Caucase aux pays baltes, de l'Europe à l'Amérique du Nord. Avec le sentiment du devoir politique et armées par la puissance du spectacle vivant et de la musique, elles interpellent les publics sur les enjeux de cette guerre. Ce film raconte la résistance des Dakh Daughters sur le « front artistique ».",
+   "n": "Film présenté par les secondes du lycée d'Argelès-Gazost en présence du réalisateur (sous réserve)."
+  },
+  {
+   "id": "prodigieuses",
+   "t": "Prodigieuses",
+   "b": "film des collégiens",
+   "img": "img/2026/prodigieuses.jpg",
+   "m": "Fiction · France · 2024 · 1h41 · Réalisé par Frédéric Potier et Valentin Potier · avec Camille Razat, Mélanie Robert, Franck Dubosc",
+   "p": "Claire et Jeanne, jumelles, pianistes virtuoses, sont admises dans une prestigieuse université de musique dirigée par l'intraitable professeur Klaus Lenhardt. Elles portent ainsi l'ambition de leur père qui a tout sacrifié pour faire d'elles les meilleures. Mais une maladie orpheline fragilise peu à peu leurs mains et compromet brusquement leur ascension. Refusant de renoncer à leur rêve, elles vont devoir se battre et se réinventer pour devenir, plus que jamais, prodigieuses. D'après une histoire vraie."
+  },
+  {
+   "id": "patti-smith",
+   "t": "Patti Smith, la poésie du punk",
+   "img": "img/2026/patti-smith.jpg",
+   "m": "Documentaire · France · 2022 · 52 min · Réalisé par Sophie Peyrard et Anne Cutaia",
+   "p": "Patti Smith, souvent désignée comme la « déesse du punk », est une figure majeure de la musique et de la culture contemporaine. Son influence s'étend au-delà de la musique, touchant la poésie, la photographie et même la peinture. Son parcours unique et ses contributions à l'art en font une personnalité incontournable, surtout dans les discussions autour du mouvement punk des années 1970. Archives rares et séquences animées : le parcours de Patti Smith, une passionnée de mots qui revendique l'art comme force politique."
+  },
+  {
+   "id": "kneecap",
+   "t": "Kneecap",
+   "img": "img/2026/kneecap.jpg",
+   "m": "Fiction · France · 2024 · 1h59 · Réalisé par Rich Peppiatt · avec Móglaí Bap, Mo Chara (II), DJ Próvai",
+   "p": "Comment un groupe de rap irlandais amateur, qui crache ses rimes en gaélique, est-il devenu un emblème culturel ? C'est l'histoire aussi improbable que jubilatoire de « Kneecap », biopic musical qui dynamite les codes du genre tout en célébrant l'identité irlandaise et le pouvoir de la langue.",
+   "n": "Film présenté par les terminales du lycée d'Argelès-Gazost."
+  },
+  {
+   "id": "joan-baez",
+   "t": "Joan Baez : I Am A Noise",
+   "img": "img/2026/joan-baez.jpg",
+   "m": "Documentaire · France · 2024 · 1h53 · Réalisé par Miri Navasky, Maeve O'Boyle et Karen O'Connor",
+   "p": "Joan Baez : I Am A Noise revient sur la carrière d'une artiste exceptionnelle et sur sa vie militante, tout en la suivant dans sa dernière tournée de New York à Paris. En ouvrant pour la première fois ses archives personnelles, Joan Baez se livre sans fard sur sa renommée aussi précoce que vertigineuse, sur ses traumas, son combat pour les droits civiques et sa romance déchirante avec Bob Dylan. Une plongée fascinante et profondément personnelle d'une autrice-compositrice-interprète qui dévoile dans ce film toute la vérité sur sa vie."
+  },
+  {
+   "id": "sirat",
+   "t": "Sirāt",
+   "img": "img/2026/sirat.jpg",
+   "m": "Fiction · France, Espagne · 2025 · 1h55 · Réalisé par Oliver Laxe",
+   "p": "Au cœur des montagnes du sud du Maroc, Luis, accompagné de son fils Estéban, recherche sa fille aînée qui a disparu. Ils rallient un groupe de ravers en route vers une énième fête dans les profondeurs du désert. Ils s'enfoncent dans l'immensité brûlante d'un miroir de sable qui les confronte à leurs propres limites."
+  },
+  {
+   "id": "ravi-shankar",
+   "t": "Ravi Shankar : entre deux mondes",
+   "img": "img/2026/ravi-shankar.jpg",
+   "m": "Documentaire · France · 2002 · 1h29 · Réalisé par Mark Kidel",
+   "p": "Ravi Shankar, maître du sitar indien, est devenu une icône de la période hippie des années 70, friande de spiritualité (Monterey Pop, George Harrison, Jimmy Page…). Mark Kidel a filmé, pendant deux ans, le musicien, en Inde et aux États-Unis, et a rassemblé sept décennies de la vie de cet artiste unique.",
+   "n": "En présence du réalisateur (sous réserve)."
+  },
+  {
+   "id": "led-zeppelin",
+   "t": "Becoming Led Zeppelin",
+   "img": "img/2026/led-zeppelin.jpg",
+   "m": "Documentaire · Grande-Bretagne · 2h02 · Réalisé par Bernard MacMahon et Allison McGourty",
+   "p": "Becoming Led Zeppelin explore les origines du groupe iconique ainsi que son ascension fulgurante et inattendue, en à peine un an. Avec des images d'archives et des performances musicales psychédéliques inédites, l'odyssée cinématographique de Bernard MacMahon explore l'histoire créative, musicale et personnelle de Led Zeppelin. Le film est raconté par ses membres : il s'agit du premier documentaire autorisé par le groupe."
+  },
+  {
+   "id": "maria",
+   "t": "Maria",
+   "img": "img/2026/maria.jpg",
+   "m": "Fiction · États-Unis, Chili, Italie, Allemagne · 2025 · 2h03 · Réalisé par Pablo Larraín · avec Angelina Jolie, Pierfrancesco Favino, Alba Rohrwacher",
+   "p": "La Callas a été Maria. Et elle l'affirmait elle-même en interview : « Il y a deux personnes en moi. Je voudrais être Maria. Mais il y a la Callas dont il faut que je sois à la hauteur. Je fais avec les deux autant que possible. » En axant son film sur les derniers instants déchirants de la Divina assoluta, le réalisateur chilien Pablo Larraín propose une libre interrogation identitaire tout en dualité de celle qui apporta au chant lyrique la nécessité de la dimension théâtrale et de l'intensité dramatique."
+  },
+  {
+   "id": "the-cord-of-life",
+   "t": "The Cord of Life",
+   "img": "img/2026/the-cord-of-life.jpg",
+   "m": "Fiction · Chine · 2025 · 1h36 · Réalisé par Sixue Qiao · avec Badema, Yider, Nahia",
+   "p": "Dans les vastes steppes mongoles, un jeune musicien urbain, Arus, retourne sur sa terre natale pour accompagner sa mère atteinte de la maladie d'Alzheimer. Commence un voyage à deux, à la recherche d'un arbre mythique lié à la mémoire et à l'identité."
+  },
+  {
+   "id": "jimmy-somerville",
+   "t": "Jimmy Somerville, rebelle queer de la pop anglaise",
+   "img": "img/2026/jimmy-somerville.jpg",
+   "m": "Documentaire · France · 2025 · 52 min · Réalisé par Olivier Simonnet",
+   "p": "Une voix aiguë sur des tubes new wave, une présence scénique à la fois charismatique et discrète, Jimmy Somerville a débarqué dans les années 80 comme un garçon dont la mission aurait été de nous faire danser pour oublier. À la fois rebelle et diva, Jimmy Somerville va devenir la voix du combat des gays et des minorités pour la liberté et l'égalité."
+  },
+  {
+   "id": "un-parfait-inconnu",
+   "t": "Un parfait inconnu",
+   "img": "img/2026/un-parfait-inconnu.jpg",
+   "m": "Fiction · États-Unis · 2025 · 2h21 · Réalisé par James Mangold · avec Timothée Chalamet, Edward Norton, Elle Fanning",
+   "p": "New York, 1961. Alors que la scène musicale est en pleine effervescence et que la société est en proie à des bouleversements culturels, un énigmatique jeune homme de 19 ans débarque du Minnesota avec sa guitare et son talent hors normes qui changeront à jamais le cours de la musique américaine. Durant son ascension fulgurante, il noue d'intimes relations avec des musiciens légendaires de Greenwich Village, avec en point d'orgue une performance révolutionnaire et controversée qui créera une onde de choc dans le monde entier…"
+  }
+ ],
+ "music": [
+  {
+   "id": "minimum-fanfare",
+   "t": "Minimum Fanfare",
+   "img": "img/2026/minimum-fanfare.jpg",
+   "w": "Ven 20 mars à 19h et 22h sous chapiteau",
+   "p": "Selon Le Petit Norbert, « Minimum Fanfare », n.m. : 1. Groupe de baltringues cuivrés au répertoire aussi flou que varié. Il sévit dans les festivals et autres lieux festifs à la recherche d'un moment de convivialité avec ses prochains. 2. Formation musicale qui porte atteinte à l'intégrité de tous ceux qui souhaitent le calme, l'ordre, la justesse, et le nu-jazz. Le Minimum Fanfare sera bientôt inscrit à Interpol comme étant l'ennemi artistique numéro 1 !",
+   "u": "minimumfanfare.com"
+  },
+  {
+   "id": "chet-nuneta",
+   "t": "Chet Nuneta",
+   "img": "img/2026/chet-nuneta.jpg",
+   "w": "Sam 21 mars à 19h sous chapiteau",
+   "p": "Toujours à la frontière entre musiques du monde et musiques actuelles, Chet Nuneta s'inspire des rythmes, des langues et de ce qu'elles transportent d'imaginaires, de variétés de timbres et de placements vocaux, s'approprie et revisite les musiques traditionnelles pour témoigner de son humanité et de sa perméabilité au monde. Cette année Chet Nuneta fête ses 20 ans et nous présente son nouveau spectacle : Maïta Chén.",
+   "c": "Beatriz Salmerón Martín, Emanuela Perrupato, Emma Spiesser, Fouad Achkir, Frédéric Faure : voix, percussions.",
+   "u": "chetnuneta.net"
+  },
+  {
+   "id": "petit-bureau",
+   "t": "Petit Bureau",
+   "img": "img/2026/petit-bureau.jpg",
+   "w": "Sam 21 mars à 21h sous chapiteau",
+   "p": "Petit Bureau est un duo français originaire de Toulouse qui repousse les limites du post-punk avec son son unique et minimaliste. Son approche innovante et son son distinctif ont suscité l'intérêt de nombreux labels indépendants, faisant de Petit Bureau l'un des groupes les plus prometteurs de la scène underground française.",
+   "c": "Stéphanie Marchesi : basse, synthés, voix · Lætitia Dutech : batterie, voix",
+   "u": "petitbureau.bandcamp.com"
+  },
+  {
+   "id": "no-flute",
+   "t": "No Flute",
+   "img": "img/2026/no-flute.jpg",
+   "w": "Sam 21 mars à 23h sous chapiteau",
+   "p": "No Flute débarque avec un dispositif original et complet, mélangeant technologie, bricolage et un live ultra énergique. Leur force ? Une manière bien à eux de rendre la musique électronique totalement vivante. Boucles, samples, pré-enregistrements, générateurs de sons… Ils sculptent une matière percussive et des mélodies qui vont de la simplicité assumée aux vraies démonstrations de technicité. Le tout porté par un anarchisme combatif et une exaltation débordante.",
+   "c": "Roger Cazenave : batterie, sampleur · Hervé Richaud : basse, sampleur, chant",
+   "u": "noflute.bandcamp.com",
+   "cr": "Photo : pix by nöt"
+  },
+  {
+   "id": "romano-dandies",
+   "t": "Romano Dandies",
+   "img": "img/2026/romano-dandies.jpg",
+   "w": "Dim 22 mars à 19h sous chapiteau",
+   "p": "Leur musique, puisant ses origines dans la musique tzigane chantée en romani, mariant violon, contrebasse, guitare, accordéon et chant, vous fera voyager dans des contrées à la fois nostalgiques, touchantes, virtuoses, festives et très dansantes !",
+   "c": "Jérôme Bertrand : contrebasse · Bubu Boirie : violon · Soslan Cavadore : accordéon · Boris Vaché : guitare, chant",
+   "u": "romanodandies.com"
+  }
+ ],
+ "texts": [
+  {
+   "t": "Édito",
+   "p": [
+    "Au cinéma – comme dans les rêves – tout peut arriver, le probable comme l'improbable, le vraisemblable comme l'invraisemblable. Ainsi Buster Keaton, passionné par les effets de miroir qu'offre la pellicule, réinvente le cinéma. Dans *Sherlock Junior*, son personnage de projectionniste se met à rêver et devient un personnage du film qu'il projette.",
+    "Un des objectifs de Cinéziq consiste à rendre sensible cette force poétique du cinéma en tendant un arc entre des œuvres distantes de plus de 100 ans, de *Sherlock Junior* (1924) jusqu'à *Kneecap* (2025).",
+    "Faire découvrir cette magie aux jeunes spectateurs est primordial.",
+    "Dans l'auditorium du lycée d'Argelès s'installent les élèves internes des classes de terminale. Ils se sont regroupés en haut de la salle comme pour marquer une distance. Ils ont vaguement entendu parler de Cinéziq et de son festival. Se taquiner entre eux semble être l'objectif de la soirée. Au début de la projection du film *Kneecap* ça glousse et ça piaille encore en sourdine. Pas longtemps. Montage rapide, images choc, humour et provocations captent l'attention. La profondeur des basses vibre dans les ventres. Silence et concentration, les sous-titres passent vite. Enfin, quand les lumières se rallument les applaudissements crépitent, énergiques. Ces jeunes deviendront-ils les spectateurs que nous sommes, toujours désireux de partager leurs émotions en salle ?",
+    "Plus que jamais le festival reflète la diversité du cinéma et met en valeur la manière dont les musiques nous touchent et nous habitent. De la voix de Maria Callas jusqu'au rap en Aubrac, Cinéziq, le temps d'un week-end, invente une mélodie éphémère, enchante nos yeux et nos oreilles.",
+    "Cette année, les cuivres festifs de Minimum Fanfare accompagneront le début du festival, nos amis de No Flute et Petit Bureau se chargeront de notre désormais mythique ciné-concert.",
+    "Chet Nuneta revient pour notre plus grand plaisir et fête cette année ses 20 ans d'existence (hey !). Enfin, les Romano Dandies assureront la clôture de cette édition en nous invitant à guincher sous le chapiteau.",
+    "Le festival Cinéziq n'existe que grâce aux soutiens accordés par la Mairie d'Argelès-Gazost, le Conseil Départemental, la Communauté de Communes, le Conseil Régional, le FDVA, le Parvis Scène Nationale, les mécènes et les bénévoles.",
+    "Nous les remercions de tout cœur ainsi que nos partenaires les plus proches comme le Petit Théâtre de la Gare, le Cinéma Le Casino, sans lesquels le festival ne pourrait se tenir."
+   ],
+   "s": "Belle édition 2026 !",
+   "img": "img/2026/benevoles.jpg",
+   "alt": "L'équipe de bénévoles de Cinéziq"
+  },
+  {
+   "t": "Les actions d'éducation à l'image",
+   "p": [
+    "Les actions d'éducation à l'image auprès des scolaires font partie de la génétique de Cinéziq. Impulsées par une équipe de bénévoles assistés par des enseignants et des éducateurs, elles touchent chaque année plus de 150 jeunes dans le cadre d'une vingtaine d'interventions. Elles sont mises en place dès la rentrée scolaire de septembre, et concernent plusieurs classes ainsi que l'Espace Jeunes d'Argelès-Gazost. Elles ont pour but principal de donner envie d'aller au cinéma et d'apprendre à parler d'un film."
+   ],
+   "items": [
+    {
+     "t": "Collège du Haut Lavedan, Pierrefitte-Nestalas (une classe de 4ᵉ)",
+     "p": [
+      "Parmi trois films proposés, il s'agit de désigner celui qui obtiendra le label « film choisi par les collégiens » sur le programme papier du festival.",
+      "Le principe : visionnages en classe suivis de 3 interventions d'une heure au cours desquelles on explore les thèmes abordés et les techniques du cinéma. Les films proposés : « Rap en Aubrac », « Partir un jour », « Prodigieuses ».",
+      "En partenariat avec La Dépêche, les élèves rédigent un article décrivant le processus du choix. Le film choisi, « Prodigieuses », sera présenté aux spectateurs pendant le festival."
+     ]
+    },
+    {
+     "t": "Internat du lycée à Argelès-Gazost",
+     "p": [
+      "Trois projections le jeudi soir à 20h à l'auditorium du lycée : *Kneecap* pour les élèves de terminale, *Ukraine Fire* pour les élèves de seconde et de première, *Rap en Aubrac* pour les quatrièmes et les troisièmes.",
+      "Ensuite ? On en parle."
+     ]
+    },
+    {
+     "t": "Espace Jeunes, la gare d'Argelès-Gazost",
+     "p": [
+      "Ciné-club un vendredi par mois. Le contrat : auberge espagnole d'abord, projection ensuite, puis échanges à propos du film. Mmmmm, pas facile de parler d'un film tout de suite après.",
+      "Mais il existe des mallettes à outils ! On teste, ça marche ! Les films visionnés sont ceux choisis par les collégiens les années précédentes. Succès assuré. Rendez-vous est pris pour découvrir pendant le festival les films déjà explorés par les collégiens et les internes.",
+      "Après le festival, une dernière séance à l'Espace Jeunes clôt le cycle à la manière d'une séance du « Masque et la Plume ». Elle permet de se rappeler les émotions, d'exprimer chacun les siennes."
+     ]
+    },
+    {
+     "t": "Petit Théâtre de la Gare, Argelès-Gazost",
+     "p": [
+      "Trois classes de 4ᵉ issues des collèges de Luz, Pierrefitte et Argelès découvrent en classe les premières images de « Sherlock Junior » avec Buster Keaton, film muet en noir et blanc (1924). Pourquoi des films muets ? Comment ces films sans son étaient-ils accompagnés ?",
+      "Les élèves se préparent en cours de musique à la rencontre avec les musiciens en résidence qui composent l'accompagnement original du film. Les trois classes assistent à la dernière répétition."
+     ]
+    }
+   ]
+  }
+ ],
+ "infos": [
+  {
+   "t": "Participation libre",
+   "img": "img/2026/tirelire.png",
+   "icon": true,
+   "p": [
+    "Le festival Cinéziq choisit la participation libre pour les projections et les concerts. Par définition, elle n'est pas obligatoire. C'est une démarche égalitaire, c'est donner à chacun la possibilité d'accéder aux spectacles selon ses moyens.",
+    "Cinéziq paie des droits de diffusion et verse des cachets aux artistes. Participation libre… mais nécessaire. Merci de votre participation !"
+   ]
+  },
+  {
+   "t": "Les lieux",
+   "p": [
+    "**Cinéma Le Casino**, Argelès-Gazost",
+    "**Petit Théâtre de la Gare (PTG)**, Argelès-Gazost",
+    "**Chapiteau** : concerts et apéro",
+    "**Restauration sur place** : vendredi soir · samedi midi et soir · dimanche midi et soir."
+   ]
+  },
+  {
+   "t": "Navette Cultur'Bus",
+   "img": "img/2026/cultur-bus.jpg",
+   "alt": "Cultur'Bus – Mobilité en Vallées des Gaves",
+   "p": [
+    "Renseignements et réservation sur ccpvg.fr."
+   ]
+  },
+  {
+   "t": "Contact",
+   "p": [
+    "Association Cinéziq, 13 route de l'Aubisque, 65400 Argelès-Gazost",
+    "cineziq@gmail.com · www.cineziq.com · Tél. 07 81 35 21 65",
+    "**Adhérer** : 15 € par chèque à l'ordre de l'Association Cinéziq, à envoyer au 13 route de l'Aubisque, 65400 Argelès-Gazost."
+   ]
+  }
+ ],
+ "partners": "Avec le soutien de : Mairie d'Argelès-Gazost, Département des Hautes-Pyrénées, Communauté de Communes Pyrénées Vallées des Gaves, Région Occitanie, FDVA, Le Parvis Scène Nationale, Impact, Fréquence Luz, Petit Théâtre de la Gare, Casino d'Argelès-Gazost, ainsi que les commerçants et mécènes partenaires.",
+ "contact": "13 route de l'Aubisque, 65400 Argelès-Gazost · cineziq@gmail.com · www.cineziq.com · Tél. 07 81 35 21 65"
+}
