@@ -25,6 +25,7 @@ La demande initiale portait sur le programme 2026. Les programmes 2016 à 2025 o
 cineziq-site/
 ├── HANDOFF.md              ← ce document
 ├── CLAUDE.md               ← consignes courtes pour Claude Code (renvoie ici)
+├── .github/workflows/pages.yml  ← publication GitHub Pages (voir §10)
 ├── build.py                ← générateur (bibliothèque standard Python uniquement)
 ├── data/
 │   └── 2016.json … 2026.json   ← SOURCE DE VÉRITÉ du contenu de chaque année
@@ -245,7 +246,7 @@ Par ordre de priorité suggéré :
 - [ ] **P5 – Fiches sans horaire.** *Viramundo* (2019, avant-festival) et *Alice au pays de Cinéziq* (2024, projeté avant le ciné-concert) ne sont dans aucune ligne de grille. Ils n'apparaissent donc qu'avec le filtre « Tous ». On peut ajouter une ligne à la grille ou les laisser ainsi.
 - [ ] **P6 – Séances hors festival.** 2020 (jeudi 16 janvier, Cauterets) et 2023 (vendredi 3 février, Pierrefitte) ont une journée « avant-festival » dans la grille. Elle crée un bouton de jour supplémentaire. Il faudrait décider si on la garde dans la grille ou si on la passe en note.
 - [ ] **P7 – Polices.** Elles sont chargées depuis Google Fonts. Pour le RGPD ou le hors-ligne, il faudrait les auto-héberger (`site/fonts/`) et remplacer les `<link>` dans les deux gabarits.
-- [ ] **P8 – SEO / partage.** Pas de `<meta name="description">` ni d'Open Graph. Il faudrait les ajouter au gabarit (titre, `lead`, `cover`). Un `sitemap.xml` est simple à générer dans `build.py`.
+- [ ] **P8 – SEO / partage.** Préalable : passer `INDEXABLE = True` dans `build.py` (§10). Pas de `<meta name="description">` ni d'Open Graph. Il faudrait les ajouter au gabarit (titre, `lead`, `cover`). Un `sitemap.xml` est simple à générer dans `build.py`.
 - [ ] **P9 – Accessibilité.** À faire : vérifier les contrastes du texte blanc sur les couleurs d'accent claires, et ajouter un lien d'évitement « Aller au contenu ».
 - [ ] **P10 – Nouvelle édition (2027…).** Ajouter `data/2027.json`, déposer les images dans `site/img/2027/`, ajouter 2027 à `YEARS`, puis `python3 build.py`. Pour un programme en PDF image, voir §9.
 
@@ -268,12 +269,37 @@ Outils : `poppler-utils` (pdfimages, pdftoppm), `tesseract` + `tesseract-ocr-fra
 
 ## 10. Où sont les versions en ligne
 
+### Publication GitHub Pages (`.github/workflows/pages.yml`)
+
+À chaque push sur `main` (ou via « Run workflow » dans l'onglet Actions), le workflow :
+
+1. lance `python3 build.py` (aucune dépendance à installer) ;
+2. signale par un avertissement, sans bloquer, si les pages commitées dans `site/` n'étaient pas à jour (la version régénérée est celle publiée) ;
+3. publie le dossier `site/` tel quel, sans Jekyll.
+
+Réglage à faire une fois sur GitHub : **Settings → Pages → Source : « GitHub Actions »**. Le site est alors servi à `https://<compte>.github.io/<dépôt>/`. Tous les liens et images sont relatifs, donc rien à adapter, y compris avec un domaine personnalisé (à régler dans Settings → Pages).
+
+On a gardé le dossier `site/` (plutôt que de le renommer en `docs/` pour le mode « Deploy from a branch ») : l'Action publie n'importe quel dossier et garantit que la version en ligne correspond à `data/` et `templates/`.
+
+### Non-indexation pendant la construction
+
+Tant que `INDEXABLE = False` dans `build.py`, chaque page porte `<meta name="robots" content="noindex, nofollow">` (marqueur `__ROBOTS__` dans les deux gabarits). **Le jour de l'ouverture** : passer `INDEXABLE = True`, lancer `python3 build.py`, commiter, puis demander l'indexation dans Google Search Console.
+
+Pourquoi pas les autres moyens :
+- un `robots.txt` serait ignoré : les moteurs ne le lisent qu'à la racine du domaine (`<compte>.github.io/robots.txt`), pas dans `/<dépôt>/`. Et il bloque l'exploration, pas l'indexation : une URL bloquée peut quand même apparaître dans Google si un autre site pointe vers elle ;
+- GitHub Pages ne permet pas d'ajouter l'en-tête HTTP `X-Robots-Tag` ;
+- un dépôt privé ne rend pas le site privé : sur les offres Free et Pro, le site Pages reste public (l'accès restreint n'existe que sur GitHub Enterprise Cloud).
+
+Cette balise demande la non-indexation sans rien interdire : l'adresse du site reste accessible à qui la connaît.
+
+### Versions de travail sur claude.ai
+
 Les pages publiées sur claude.ai pendant le travail sont **privées** à leur propriétaire :
 
 - Archives complètes : `https://claude.ai/artifact/GUq36a7iWZFVXQykhD91tx`
 - Page 2026 seule : `https://claude.ai/artifact/Vwi13QKFteYdiPZDoL6ehs`
 
-Le dossier `site/` de ce dépôt correspond à la dernière version publiée des archives.
+Ces deux pages ne sont plus à jour : elles datent d'avant la migration de 2026 dans le gabarit. La référence est désormais le dossier `site/`, publié par GitHub Pages.
 
 ---
 

@@ -19,6 +19,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 DATA, TPL, SITE = ROOT / 'data', ROOT / 'templates', ROOT / 'site'
 YEARS = list(range(2016, 2027))          # années générées, affichées dans la barre et l'index
+# Site en construction : les pages demandent aux moteurs de recherche de ne pas les indexer.
+# Passer à True le jour de l'ouverture, puis relancer build.py.
+INDEXABLE = False
+ROBOTS = '' if INDEXABLE else '<meta name="robots" content="noindex, nofollow">'
 VN = {'ptg': 'Petit Théâtre de la Gare', 'cas': 'Cinéma Le Casino', 'cha': 'Chapiteau'}
 
 
@@ -84,7 +88,7 @@ def summary(d):
 def build_year(y, tpl):
     d = json.loads((DATA / f'{y}.json').read_text(encoding='utf-8'))
     link_schedule(d)
-    html = (tpl.replace('__YEARNAV__', yearnav(y)).replace('__COVER__', d['cover'])
+    html = (tpl.replace('__ROBOTS__', ROBOTS).replace('__YEARNAV__', yearnav(y)).replace('__COVER__', d['cover'])
                .replace('__YEAR__', str(y)).replace('__ACC__', d['accent'])
                .replace('__DATA__', json.dumps(d, ensure_ascii=False).replace('</', '<\\/')))
     (SITE / f'{y}.html').write_text(html, encoding='utf-8')
@@ -105,7 +109,7 @@ def main(argv):
     for y in YEARS:
         d = json.loads((DATA / f'{y}.json').read_text(encoding='utf-8'))
         sums.append(summary(d))
-    idx = (TPL / 'index.html').read_text(encoding='utf-8').replace('__DATA__', json.dumps(sums, ensure_ascii=False))
+    idx = (TPL / 'index.html').read_text(encoding='utf-8').replace('__ROBOTS__', ROBOTS).replace('__DATA__', json.dumps(sums, ensure_ascii=False))
     (SITE / 'index.html').write_text(idx, encoding='utf-8')
     print('index.html')
 

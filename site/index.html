@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
 <title>Cinéziq – Archives du festival</title>
 <meta name="claude:search" content="Archives du festival Cinéziq, festival cinéma et musique d'Argelès-Gazost, de la première édition en 2016 à 2026. On y parcourt chaque édition par sa couverture de programme et on ouvre la page de l'année avec son programme, ses films, ses concerts et ses textes. Mur de couvertures façon rayonnage d'affiches, fond sombre.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -67,7 +68,7 @@ const Y=JSON.parse(document.getElementById('data').textContent);
 const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const films=Y.reduce((a,y)=>a+y.films,0),mus=Y.reduce((a,y)=>a+y.music,0);
 document.getElementById('kpi').innerHTML=`<div>${Y.length}<small>éditions</small></div><div>${films}<small>films présentés</small></div><div>${mus}<small>groupes et concerts</small></div><div>${Y.filter(y=>y.cc).length}<small>ciné-concerts</small></div>`;
-document.getElementById('frise').innerHTML=Y.map(y=>`<a href="${y.year}.html" style="--c:${E(y.accent)}" class="${y.covid?'cv':''}" title="${E(y.edition)}">${y.year}</a>`).join('');
+document.getElementById('frise').innerHTML=Y.slice().reverse().map(y=>`<a href="${y.year}.html" style="--c:${E(y.accent)}" class="${y.covid?'cv':''}" title="${E(y.edition)}">${y.year}</a>`).join('');
 document.getElementById('grid').innerHTML=Y.slice().reverse().map(y=>`<a class="card" href="${y.year}.html" style="--c:${E(y.accent)}">
  <div class="ph"><img src="${E(y.cover)}" alt="Couverture du programme ${y.year}" loading="lazy"></div>
  <div class="bd"><h2>${y.year}</h2><div class="ed">${E(y.edition)}</div><div class="dt">${E(y.dates)}</div>${y.covid?'<span class="cv">Année COVID</span>':''}<p>${E(y.lead)}</p>

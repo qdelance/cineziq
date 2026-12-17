@@ -1,0 +1,60 @@
+# Publie le site d'archives sur GitHub Pages à chaque push sur main.
+# Le site est régénéré ici (python3 build.py) à partir de data/ et templates/,
+# puis le dossier site/ est publié tel quel (pas de Jekyll).
+# Réglage requis une fois : Settings → Pages → Source : « GitHub Actions ».
+name: Publication GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:        # bouton « Run workflow » dans l'onglet Actions
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# une seule publication à la fois ; on ne coupe pas une publication en cours
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Générer le site
+        run: python3 build.py
+
+      # build.py n'utilise que la bibliothèque standard : rien à installer.
+      # Si les pages commitées diffèrent de celles générées, c'est qu'on a oublié
+      # de lancer build.py avant le commit : on le signale sans bloquer (c'est la
+      # version régénérée qui est publiée).
+      - name: Vérifier que site/ était à jour
+        run: |
+          if ! git diff --quiet -- site/; then
+            echo "::warning::site/ n'était pas à jour dans le commit : lancer python3 build.py avant de commiter. La version régénérée est publiée."
+            git diff --stat -- site/
+          fi
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
