@@ -1,0 +1,373 @@
+{
+ "year": 2023,
+ "edition": "8ᵉ édition",
+ "dates": "10, 11 et 12 février 2023",
+ "lead": "Huitième édition : L'Homme à la caméra de Dziga Vertov en ciné-concert, des documentaires qui brouillent la frontière avec la fiction et une scène musicale ouverte sous le chapiteau.",
+ "accent": "#b8321f",
+ "cover": "img/2023/couverture.jpg",
+ "days": [
+  {
+   "d": "Vendredi 3 février",
+   "rows": [
+    [
+     "19h",
+     "Salle des fêtes de Pierrefitte-Nestalas",
+     "Elvis, film des collégiens"
+    ]
+   ]
+  },
+  {
+   "d": "Vendredi 10 février",
+   "rows": [
+    [
+     "18h30",
+     "cha",
+     "Apéro musical avec J'ai mal à la tête sound system"
+    ],
+    [
+     "20h30",
+     "cas",
+     "Ciné-concert : L'Homme à la caméra"
+    ],
+    [
+     "20h30",
+     "EVS La Gare",
+     "La Vie rêvée de Nougaro"
+    ],
+    [
+     "22h",
+     "ptg",
+     "Concert avec Specchio"
+    ]
+   ],
+   "note": "Restauration sous le chapiteau de 19h à 21h"
+  },
+  {
+   "d": "Samedi 11 février",
+   "rows": [
+    [
+     "11h",
+     "cas",
+     "Junction 48"
+    ],
+    [
+     "14h",
+     "cas",
+     "Yuku et la fleur de l'Himalaya"
+    ],
+    [
+     "14h",
+     "ptg",
+     "Ann O'Aro & Danyèl Waro, deux voix du Maloya"
+    ],
+    [
+     "15h30",
+     "cas",
+     "Ennio"
+    ],
+    [
+     "15h30",
+     "ptg",
+     "Sacrée musique"
+    ],
+    [
+     "17h",
+     "ptg",
+     "Ciné-concert : L'Homme à la caméra"
+    ],
+    [
+     "18h30",
+     "cha",
+     "Scène musicale ouverte"
+    ],
+    [
+     "20h30",
+     "cas",
+     "L'École du bout du monde"
+    ],
+    [
+     "20h30",
+     "ptg",
+     "Piazzolla, les années du requin"
+    ],
+    [
+     "22h",
+     "cha",
+     "Concert avec La Fièvre du lama"
+    ]
+   ],
+   "note": "Restauration sous le chapiteau de 12h à 14h et de 19h à 21h"
+  },
+  {
+   "d": "Dimanche 12 février",
+   "rows": [
+    [
+     "11h",
+     "cas",
+     "Ali et Ava"
+    ],
+    [
+     "11h",
+     "ptg",
+     "Todas por uma"
+    ],
+    [
+     "14h",
+     "cas",
+     "Elvis"
+    ],
+    [
+     "14h",
+     "ptg",
+     "Indus Blues"
+    ],
+    [
+     "14h",
+     "EVS La Gare",
+     "Le Pharaon, le Sauvage et la Princesse"
+    ],
+    [
+     "17h",
+     "cas",
+     "À l'ombre des filles"
+    ],
+    [
+     "17h",
+     "ptg",
+     "Le Chant des vivants"
+    ],
+    [
+     "20h30",
+     "ptg",
+     "Concert avec Vavang"
+    ]
+   ],
+   "note": "Restauration sous le chapiteau de 12h à 14h et de 19h à 21h"
+  }
+ ],
+ "films": [
+  {
+   "t": "L'Homme à la caméra",
+   "img": "img/2023/lhommealacamera.jpg",
+   "b": "ciné-concert",
+   "m": "Film muet / Russie / 1929 / 1h08 · Réalisé par Dziga Vertov",
+   "w": "ven 10 fév 20h30 Cinéma le Casino / sam 11 fév 17h00 Petit Théâtre de la Gare",
+   "p": "La petite ville d'Odessa s'éveille. Un jour comme les autres s'annonce. « L'homme à la caméra » sillonne la ville, son appareil à l'épaule. Il en saisit le rythme et, à travers lui, celui des vies qu'il croise. Sans parole ni sous-titre, sans acteur ni décor, le film est d'une grande richesse formelle et le montage y joue un rôle central. Film fondateur du Kino-Glaz (ciné-œil), L'Homme à la caméra est une démonstration, visant à prouver que le cinéma, quand il s'éloigne du récit, est le seul à pouvoir rendre compte de la réalité.",
+   "c": "Mise en musique par le groupe Vavang et Pierre Albero (batterie)",
+   "id": "lhommealacamera"
+  },
+  {
+   "t": "Junction 48",
+   "m": "Fiction / Israël/ 2017/ 1h36 · Réalisé par Udi Aloni · avec Tamer Nafar, Samar Qupty, Salwa Nakkara",
+   "w": "sam 11 fév 11h Cinéma le Casino",
+   "p": [
+    "Dans la petite ville de Lyd à 20 minutes de Tel Aviv, Kareem, rappeur palestinien, mène une vie faite de petits boulots et de virées entre potes. Lui et son amie Manar doivent lutter pour s'aimer et s'exprimer par leur musique, que ce soit dans leur ghetto rongé par la criminalité ou sur la scène hip- hop de Tel-Aviv."
+   ],
+   "img": "img/2023/junction48.jpg",
+   "id": "junction48"
+  },
+  {
+   "t": "À l'ombre des filles",
+   "m": "Fiction / France / 2022 / 1h46 · Réalisé par Etienne Comar · avec Alex Lutz, Agnès Jaoui, Hafsia Herzi",
+   "w": "dim 12 fév 17h Cinéma le Casino",
+   "p": [
+    "Luc est un chanteur lyrique renommé. En pleine crise personnelle, il accepte d'animer un atelier de chant dans un centre de détention pour femmes. Il se trouve vite confronté aux tempéraments difficiles des détenues. Entre bonne conscience et quête personnelle, Luc va alors tenter d'offrir à ces femmes un semblant de liberté."
+   ],
+   "img": "img/2023/alombredesfilles.jpg",
+   "id": "alombredesfilles"
+  },
+  {
+   "t": "Ali et Ava",
+   "m": "Fiction / Grande Bretagne / 2022/ 1h35 · Réalisé par Clio Barnard · avec Adeel Akhtar, Claire Rushbrook, Ellora Torchia",
+   "w": "dim 12 fév 11h00 Cinéma le Casino",
+   "p": [
+    "Ali et Ava n'avaient aucune raison de se rencontrer. Blessés par la vie, c'est leur affection commune pour Sofia, une jeune fille dont Ava est l'assistante scolaire qui les fait se croiser. De là va naître un lien profond au-delà des différences sociales et culturelles."
+   ],
+   "img": "img/2023/alietava.jpg",
+   "id": "alietava"
+  },
+  {
+   "t": "Elvis",
+   "m": "Fiction / Australie / Etats-Unis/ 2022/ 2h39 · Réalisé par Baz Luhrmann · avec Austin Butler, Tom Hanks, Olivia DeJonge",
+   "w": "ven 03 fév 19h Salle des fêtes Pierrefitte-Nestalas / dim 12 fév 14h Cinéma le Casino",
+   "p": [
+    "La vie et l'œuvre musicale d'Elvis Presley à travers le prisme de ses rapports complexes avec son mystérieux manager, le colonel Tom Parker. Le film explorera leurs relations sur une vingtaine d'années, de l'ascension du chanteur à son statut de star inégalée, sur fond de bouleversements culturels et de la découverte par l'Amérique de la fin de l'innocence."
+   ],
+   "img": "img/2023/elvis.jpg",
+   "b": "film des collégiens",
+   "id": "elvis"
+  },
+  {
+   "t": "Ennio",
+   "m": "Documentaire / 2022 / 2h43 · Réalisé par Giuseppe Tornatore",
+   "w": "sam 11 fév 15h30 Cinéma le Casino",
+   "p": [
+    "À l'âge de 8 ans, Ennio Morricone rêve de devenir médecin. Mais son père décide qu'il sera trompettiste, comme lui. Du conservatoire de musique à l'Oscar du meilleur compositeur, l'itinéraire d'un des plus grands musiciens du 20ème siècle."
+   ],
+   "img": "img/2023/ennio.jpg",
+   "id": "ennio"
+  },
+  {
+   "t": "Ann O'Aro & Danyèl Waro, deux voix du Maloya",
+   "m": "Documentaire / France / 2020/ 1h00 · Réalisé par Guillaume Dero",
+   "w": "sam 11 fév 14h Petit Théâtre de la Gare",
+   "p": [
+    "Le maloya est, avec le sega, l'un des deux genres musicaux majeurs de La Réunion. C'est à la fois un type de musique, de chant et de danse. Il est l'héritier des pratiques musicales amenées dans l'île par les esclaves.",
+    "Le musicien, chanteur et poète Danyèl Waro, a permis au Maloya de retrouver son sens originel et de porter un message de révolte, d'espoir et de courage.",
+    "La chanteuse Ann O'Aro aime tout ce qui touche au mouvement du corps, des rythmes et de la voix."
+   ],
+   "img": "img/2023/annoarodanyelwarodeuxvoixdumaloya.jpg",
+   "id": "annoarodanyelwarodeuxvoixdumaloya"
+  },
+  {
+   "t": "Sacrée musique",
+   "m": "Documentaire / France/ 2018 / 52mn · Réalisé par Olivier Bourbeillon",
+   "w": "sam 11 fév 15h30 Petit Théâtre de la Gare",
+   "p": [
+    "D'un concert à l'autre, de ville en ville, pays après pays, Jean-Christophe court pour faire vivre la musique. Et à chaque escale, il combat la bienséance d'un monde trop « classique » dont il s'affranchit sans faux-semblants. Et peu lui importe s'il dérange, Jean-Christophe Spinosi est libre. Le film traverse toutes les musiques, de Mozart à Saint-Saëns en passant par Scott Bradley, le musicien de Tex Avery. )"
+   ],
+   "img": "img/2023/sacreemusique.jpg",
+   "id": "sacreemusique"
+  },
+  {
+   "t": "L'École du bout du monde",
+   "m": "Fiction /Bhoutan / 2022 / 1h49 · Réalisé par Pawo Choyning Dorji · avec Sherab Dorji, Ugyen Norbu Lhendup, Kelden Lhamo Gurung",
+   "w": "sam 11 fév 20h30 Cinéma le Casino",
+   "p": [
+    "Un jeune instituteur du Bhoutan est envoyé dans la partie la plus reculée du pays. Loin de la ville, le quotidien est rude, mais la force spirituelle des habitants du village transformera son destin."
+   ],
+   "img": "img/2023/lecoleduboutdumonde.jpg",
+   "b": "film des lycéens",
+   "id": "lecoleduboutdumonde"
+  },
+  {
+   "t": "Todas por uma",
+   "m": "Documentaire / Brésil / 2022/ 1h38 · Réalisé par Jeanne Dosse",
+   "w": "dim 12 fév 11h Petit Théâtre de la Gare",
+   "p": [
+    "Toutes pour une suit le processus de création de la pièce As Comadres, au Brésil, sous la supervision d'Ariane Mnouchkine, fondatrice du Théâtre du Soleil. 20 comédiennes de différents horizons se réunissent pour vivre sur scène une comédie musicale autour de l'univers féminin. Au-delà des questions théâtrales, le film porte aussi sur le désir et l'effort constant de ces femmes pour échapper aux mécanismes dominants de notre société et reformuler les paradigmes du travail collectif."
+   ],
+   "img": "img/2023/todasporuma.jpg",
+   "id": "todasporuma"
+  },
+  {
+   "t": "Piazzolla, les années du requin",
+   "m": "Documentaire / France / Argentine / 2019/ 1h15 · Réalisé par Daniel Rosenfeld",
+   "w": "sam 11 fév 20h30 Petit Théâtre de la Gare",
+   "p": [
+    "Astor Piazzolla a révolutionné le tango. En rompant avec les codes du tango traditionnel, il a fait passer cette musique populaire argentine des pistes de danse aux salles de concert du monde entier et est reconnu désormais comme un compositeur majeur du xxe siècle. De très nombreuses archives privées inédites, les voix d'Astor et de ses enfants dressent un portrait unique de cet homme complexe."
+   ],
+   "img": "img/2023/piazzollalesanneesdurequin.jpg",
+   "id": "piazzollalesanneesdurequin"
+  },
+  {
+   "t": "Indus Blues",
+   "m": "Documentaire / Pakistan / 2018 / 1h16 · Réalisé par Jawad Sharif",
+   "w": "dim 12 fév 14h Petit Théâtre de la Gare",
+   "p": [
+    "Indus Blues documente les traditions musicales du Pakistan, de Karachi aux confins de l'Himalaya, le long d'un fleuve berceau de civilisation. Les musiciens pakistanais, menacés à la fois par la mondialisation et par l'intolérance religieuse, parlent de leur lutte pour maintenir en vie une forme d'art qui disparaît, en rappelant au monde ce qu'ils sont sur le point de perdre."
+   ],
+   "img": "img/2023/indusblues.jpg",
+   "id": "indusblues"
+  },
+  {
+   "t": "La Vie rêvée de Nougaro",
+   "m": "Documentaire / France / 2021 / 1h33 · Réalisé par Thierry Guedj",
+   "w": "ven 10 fév 20h30 EVS La Gare",
+   "p": [
+    "Claude Nougaro… Un artiste total, animé par la fougue, la rage, la souffrance. Précurseur, embrassant toutes les musiques du monde, il est l'inventeur d'une chanson ouverte et métissée. Poète charnel faisant swinguer les mots, il signe des classiques incontournables, inscrits à jamais dans notre patrimoine."
+   ],
+   "n": "Accompagné par Thierry Guedj.",
+   "img": "img/2023/laviereveedenougaro.jpg",
+   "id": "laviereveedenougaro"
+  },
+  {
+   "t": "Le Chant des vivants",
+   "m": "Documentaire / France / 2021 / 1h22 · Réalisé par Cécile Allegra",
+   "w": "dim 12 fév 17h Petit Théâtre de la Gare",
+   "p": [
+    "Survivants de la longue route de l'exil, de jeunes filles, de jeunes hommes arrivent à Conques, au cœur de l'Aveyron. L'histoire commence à l'automne dans ce petit bout de France et se termine en juillet, dans l'éclat d'un été. De toutes leurs douleurs, ils feront des chansons."
+   ],
+   "n": "En partenariat avec l'Association Accueil Azun",
+   "img": "img/2023/lechantdesvivants.jpg",
+   "id": "lechantdesvivants"
+  },
+  {
+   "t": "Yuku et la fleur de l'Himalaya",
+   "m": "Animation 2022 /1h05 · Réalisé par Arnaud Demuynck, Rémi Durin",
+   "w": "sam 11 fév 14h Cinéma le Casino",
+   "p": [
+    "En haut des plus hautes montagnes de la terre vit une plante qui se nourrit de la plus parfaite lumière du soleil. Elle s'appelle. la fleur de l'Himalaya. Yuku quitte sa famille pour partir à",
+    "la recherche de cette fleur à la lumière éternelle. Elle veut l'offrir à sa grand-mère qui a annoncé qu'elle devra bientôt partir avec la petite taupe aveugle dans les méandres de la terre. Mais pour la trouver, il y a un long voyage à parcourir, semé d'obstacles. Il faut traverser le terrible domaine des rats d'égouts sous le château, la prairie aux corbeaux, cruels et voraces, la forêt enchantée où l'on se perd. Et, surtout, le petit pont de la peur, qui est gardé par le loup ! Mais sur son parcours, grâce à sa musique et à ses chansons, Yuku va se faire beaucoup d'amis. Ils sont le bien le plus précieux pour réussir l'aventure de la vie."
+   ],
+   "img": "img/2023/yukuetlafleurdelhimalaya.jpg",
+   "id": "yukuetlafleurdelhimalaya"
+  },
+  {
+   "t": "Le Pharaon, le Sauvage et la Princesse",
+   "m": "Animation 2022 /1h23 · Réalisé par Michel Ocelot",
+   "w": "dim 12 fév 14h EVS La Gare",
+   "p": [
+    "Trois contes, trois époques, trois univers : une épopée de l'Egypte antique, une légende médiévale de l'Auvergne, une fantaisie du XVIIIe siècle dans des costumes ottomans et des palais turcs, pour être emporté par des rêves contrastés, peuplés de dieux splendides, de tyrans révoltants, de justiciers réjouissants, d'amoureux astucieux, de princes et de princesses n'en faisant qu'à leur tête dans une explosion de couleurs."
+   ],
+   "img": "img/2023/lepharaonlesauvageetlaprincesse.jpg",
+   "id": "lepharaonlesauvageetlaprincesse"
+  }
+ ],
+ "music": [
+  {
+   "t": "Specchio",
+   "img": "img/2023/specchio.jpg",
+   "w": "Vendredi 10 février, 22h · Petit Théâtre de la Gare",
+   "p": "Du sud de l'Italie aux Balkans, Specchio (miroir en italien) nous emporte dans la tarentelle et la chaleur torride du Salento traversée de brises adriatiques.",
+   "c": "Bruno Barnes : chant et percussions · Julien Gefflot : guitare basse · Christophe Paris : saxophone et guitare",
+   "id": "specchio"
+  },
+  {
+   "t": "La Fièvre du lama",
+   "w": "Samedi 11 février, 22h · Chapiteau",
+   "p": "« La Fièvre du lama » tient le funk afrobeat au cœur de toutes ses passions et souhaite vous partager les mélodies envoûtantes ainsi que le groove endiablé qui caractérise cette puissante musique.",
+   "c": "Eric Guardiola : flûte traversière, trombone · Clément Duclos : sax alto · Mathieu Gerbault : sax ténor · Sébastien Griffiths : trompette · Ludovic Raoux : percussions · Mathias Lujan : bongos · Olivier Hernandez : guitare · Julie Chochon : basse · Damien Mangeon : batterie",
+   "id": "lafievredulama"
+  },
+  {
+   "t": "Vavang",
+   "img": "img/2023/vavang.jpg",
+   "w": "Dimanche 12 février, 20h30 · Petit Théâtre de la Gare",
+   "p": "Ce trio intimiste est une formation atypique où la rondeur de la clarinette, côtoie les graves profonds de la contrebasse et s'associe aux espiègleries rythmiques de la guitare acoustique. Mélodies insolites, tour à tour enfantines et intrigantes, Vavang nous appelle au vagabondage et à la contemplation. Ces voix s'entremêlent, se répondent et s'arrangent dans une écriture à la fois complexe et naïve.",
+   "c": "Quentin Buffier : guitare classique, effets · Simon Charrier : clarinette · Henri Lassémillante : contrebasse",
+   "id": "vavang"
+  }
+ ],
+ "texts": [
+  {
+   "t": "Édito",
+   "p": [
+    "Si l'avenir n'a jamais semblé aussi incertain, il est réconfortant de se dire que les festivals de cinéma font aujourd'hui salles pleines. Oui, c'est vrai, même si les salles de cinéma en temps ordinaire accusent un recul d'environ 30% de la fréquentation. Qui sont les « déserteurs » ? Mais les grands festivals de cinéma avec la riche diversité de leurs propositions, leurs programmes aux petits oignons ne perdent pas leurs spectateurs. Dans un festival on peut discuter le choix d'un film en lisant le programme, on peut en devenir prescripteur s'il a plu, on peut en parler après la projection quand le bar est tout proche. L'expérience de la salle dynamise la réception des films. Peut-être grâce à ce « je ne sais quoi » qui tient à la présence des voisins de fauteuil dans le noir, à l'excitation des sens face au grand écran, au son qui nous enveloppe. Les émotions se transmutent en mots. CINEZIQ a pour première ambition d'être à la hauteur de la confiance que nous accordent les spectateurs et propose des films que les circuits ordinaires de la distribution ne permettent pas de voir. Aujourd'hui les spectateurs savent que les documentaires nourrissent le regard, car ils ont revêtu une forme esthétique qui atténue leurs formes didactiques. Des mises en scène audacieuses estompent les frontières entre fiction et documentaire. On ne pourrait imaginer un nouveau CINEZIQ sans ciné-concert. À chaque édition les musiciens pressentis choisissent le film muet qu'ils vont accompagner. Le film « L'homme à la caméra » de Dziga Vertov -1929, qu'ils ont choisi, représente les derniers feux du muet parvenu à son plus grand accomplissement. Faire découvrir ce film à ceux qui ne le connaissent pas nous ravit comme nous enchante la rencontre avec un nouvel accompagnement spécialement composé pour cette huitième édition. Une autre ambition de CINEZIQ consiste à se présenter comme passeur d'images auprès des jeunes. Des actions bien en amont du festival permettent aux collégiens, aux lycéens, de découvrir quelques films adaptés à leur âge mais qu'ils n'auraient jamais rencontrés sans une incitation particulière. Il appartient à CINEZIQ d'aller chercher ce jeune public pour espérer en faire les cinéphiles de demain - en salle, cela s'entend ! Notre rôle consiste aussi à les accompagner dans la réception, à provoquer la discussion, à apprendre à écouter l'autre, à rendre sensibles les moyens utilisés par un cinéaste au service d'une intention. Cineziq c'est aussi des concerts durant les trois jours du festival. Le groupe Specchio vous invitera à un voyage musical, à travers des chants traditionnels des Balkans et du Sud de l'Italie. Il y aura également une scène ouverte avec des groupes locaux pendant l'apéro du samedi. Nous nous laisserons gagner par La Fièvre du Lama groupe funk afrobeat de Bagnères de Bigorre. Et pour finir le groupe Vavang, quartet jazz composé des musiciens du ciné-concert, clôturera cette édition 2023. Comme chaque année, il n'y aurait pas de nouvelle édition sans les soutiens accordés par la Mairie d'Argelès-Gazost, le Conseil Départemental, le Conseil Régional, le Parvis Scène Nationale, la communauté des Communes, les mécènes et tous les bénévoles. Nous remercions également le Petit Théâtre de la Gare, le cinéma Le Casino, structures sans lesquelles le festival ne pourrait se tenir.",
+    "Toute l'équipe vous souhaite un bon festival 2023 "
+   ]
+  },
+  {
+   "t": "Les actions d'éducation à l'image",
+   "p": [
+    "« Un octogénaire plantait. Passe encor de bâtir ; mais planter à cet âge ! Disaient trois jouvenceaux, enfants du voisinage ; Assurément il radotait. Car, au nom des Dieux, je vous prie, Quel fruit de ce labeur pouvez-vous recueillir ? » — Jean de La Fontaine",
+    "Le fruit du pari ? Celui de penser que le cinéma en salle va survivre malgré tous les écrans privés, smartphones, tablettes, ordinateurs qui nous isolent les uns des autres.",
+    "Pour éviter ce naufrage il faut planter les bonnes graines. Alors oui, nous radotons ! En amont du festival nous faisons découvrir aux adolescents une partie des films du programme dans un cadre collectif. Que ce soit en salle de cours, dans l'auditorium du lycée, dans le hall de la gare d'Argelès transformé en lieu d'accueil.",
+    "Au cours des interventions qui accompagnent les films nous voyons naître le plaisir de donner son avis. Pas seulement celui comprimé dans un « j'aime » ou « je n'aime pas ». Mais celui qui parle des émotions, des questions abordées qui touchent, de la manière dont les histoires sont racontées.",
+    "Le lycée d'Argelès-Gazost : Trois projections en direction de tous les internes du lycée sont suivies d'un échange animé par l'équipe d'éducation à l'image de CINEZIQ. A l'issue des projections les lycéens votent pour le film qu'ils ont préféré.",
+    "Le collège du Haut Lavedan à Pierrefitte-Nestalas : Trois autres films sont proposés à une classe de 4ème du collège. Les projections sont suivies de trois séances d'analyse filmique. Les collégiens votent pour le film qu'ils ont préféré et qui sera labellisé « film des collégiens » dans le programme de l'édition 2023. Le film choisi sera d'abord projeté en présence des parents et de la communauté éducative dans la salle des fêtes de Pierrefitte-Nestalas. Une autre séance est consacrée à la rencontre avec les musiciens du ciné-concert qui viendront présenter quelques extraits de l'accompagnement musical qu'ils créent pour le film « L'homme à la caméra ».",
+    "Espace Jeunes (Argelès-Gazost / Pierrefitte-Nestalas / Cauterets) : Une séance dédiée à la découverte du cinéma muet est suivie d'une rencontre avec les musiciens du ciné concert. Mise en route d'un projet qui permettra aux jeunes de passer derrière la caméra avec la création d'un film muet pour l'édition CINEZIQ 2024."
+   ]
+  },
+  {
+   "t": "Cinéziq, c'est…",
+   "p": [
+    "Des projections de films indépendants tout au long de l'année dans le cadre de Ciné Voyageur, en Val d'Azun et à Arras-en-Lavedan.",
+    "Un festival cinéma et musique riche et convivial au cœur de l'hiver.",
+    "Des actions d'éducation à l'image auprès des jeunes de nos vallées (Espace de Vie Sociale et lycée climatique à Argelès-Gazost, collège de Pierrefitte-Nestalas).",
+    "Soutenez Cinéziq en devenant bénévole lors des événements Ciné Voyageur ou du festival (contact : cineziq@gmail.com), ou en adhérant à l'association : 15 € par chèque à l'ordre de l'Association Cinéziq, 13 route de l'Aubisque, 65400 Argelès-Gazost."
+   ]
+  }
+ ],
+ "contact": "13 route de l'Aubisque, 65400 Argelès-Gazost · cineziq@gmail.com · www.cineziq.com · Tél. 06 72 96 39 26"
+}

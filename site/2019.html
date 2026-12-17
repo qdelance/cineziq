@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinéziq 2019 – Programme</title>
+<meta name="claude:search" content="Page d'archive du festival Cinéziq 2019 à Argelès-Gazost, festival cinéma et musique. On y parcourt le programme jour par jour, les films avec résumés, filtrables par jour, par lieu ou par mot-clé, les concerts et les textes de l'édition. Style affiche de festival, fond sombre, titres condensés et couleurs vives par lieu.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Barlow:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: festif, affiche de festival de village, chaleureux — même charte que la page 2026.
+   IDEA: le programme papier de l'année devenu site, mêmes couleurs par lieu.
+   PICTURE: la couverture d'origine en grand sur son propre fond flouté, puis les photos des films.
+   COLOUR and TYPE: nuit profonde, orange Casino, cyan Petit Théâtre, violet Chapiteau ; Antonio + Barlow.
+   LAYOUT: barre des années, hero, nav collante, grille horaire, cartes filtrables, musique, textes. */
+:root{color-scheme:light dark;--bg:light-dark(#f6f4f0,#101014);--card:light-dark(#fff,#1b1b22);--ink:light-dark(#16161a,#f2f0ec);--mute:light-dark(#5a5a63,#a9a8b2);--line:light-dark(#dedad2,#2c2c36);--cas:#e8901a;--ptg:#1ba3dc;--cha:#9a2f93;--grn:#2f9a52;--oth:#6f6f7a;--acc:#c4601a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Antonio,"Arial Narrow",sans-serif;font-weight:700;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(34px,5vw,52px)}h3{font-size:24px}
+a{color:inherit}img{display:block;max-width:100%}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>.yrs{background:#0b0b0f;color:#fff}.yrs .s{display:flex;gap:2px;max-width:1240px;margin:0 auto;padding:0 max(5vw,16px);overflow-x:auto;scrollbar-width:none;align-items:center}.yrs .h{font:700 18px Antonio,sans-serif;text-decoration:none;padding:12px 14px 12px 0;flex:none;color:#f6b321}.yrs a.y{flex:none;padding:12px 10px;font:600 15px Barlow,sans-serif;text-decoration:none;opacity:.7;color:#fff}.yrs a.y:hover{opacity:1}.yrs a[aria-current]{opacity:1;box-shadow:inset 0 -3px 0 #f6b321}</style>
+<nav class="yrs" aria-label="Éditions"><div class="s"><a class="h" href="index.html">Cinéziq · archives</a><a class="y" href="2026.html">2026</a><a class="y" href="2025.html">2025</a><a class="y" href="2024.html">2024</a><a class="y" href="2023.html">2023</a><a class="y" href="2022.html">2022</a><a class="y" href="2021.html">2021</a><a class="y" href="2020.html">2020</a><a class="y" href="2019.html" aria-current=page>2019</a><a class="y" href="2018.html">2018</a><a class="y" href="2017.html">2017</a><a class="y" href="2016.html">2016</a></div></nav><script>{const a=document.querySelector(".yrs [aria-current]");if(a){const s=a.parentElement;s.scrollLeft=a.offsetLeft-s.clientWidth/2+a.offsetWidth/2}}</script>
+
+<style>
+.hero{position:relative;min-height:min(92vh,820px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);background:#0b0b0f;color:#fff;overflow:hidden}
+.hero .bg{position:absolute;z-index:0;inset:-60px;background:url(img/2019/couverture.jpg) center/cover;filter:blur(28px) saturate(1.3);opacity:.75}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,8,12,.88) 0%,rgba(8,8,12,.5) 55%,rgba(8,8,12,.15))}
+.hero .txt{position:relative;z-index:1;padding:clamp(32px,6vw,80px) max(5vw,16px);display:flex;flex-direction:column;justify-content:flex-end;gap:18px}
+.hero .ed{font:600 15px Barlow;opacity:.85}
+.hero h1{font-size:clamp(64px,11vw,148px);letter-spacing:-.01em;color:#f6b321}
+.hero h1 span{display:block;font-size:.38em;font-weight:400;color:#cfe86a}
+.hero .dates{font:700 clamp(28px,4vw,52px)/1.1 Antonio;color:#fff}
+.hero .dates b{color:var(--cas)}
+.hero p{max-width:34em;margin:0;font-size:18px}
+.hero .covid{background:rgba(255,255,255,.12);border-left:4px solid #f6b321;padding:12px 16px;max-width:34em;font-size:16px}
+.hero .poster{position:relative;z-index:1;align-self:center;justify-self:center;padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.hero .poster img{width:min(100%,440px);max-height:78vh;object-fit:contain;box-shadow:0 30px 70px rgba(0,0,0,.6);transform:rotate(2deg);background:#fff}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font:600 16px Barlow;text-decoration:none;background:#fff;color:#111}
+.btn.o{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.7)}
+.btn:focus-visible{outline:3px solid var(--ptg);outline-offset:2px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.hero .poster{order:-1;padding-bottom:0}.hero .poster img{width:min(70vw,300px)}}
+</style>
+<header class="hero">
+  <div class="bg" aria-hidden="true"></div>
+  <div class="txt">
+    <div class="ed" id="ed"></div>
+    <h1>Cinéziq<span>programme 2019</span></h1>
+    <div class="dates" id="dates"></div>
+    <p id="lead"></p>
+    <div id="covid"></div>
+    <div class="cta" id="cta"></div>
+  </div>
+  <div class="poster"><img src="img/2019/couverture.jpg" alt="Couverture du programme Cinéziq 2019"></div>
+</header>
+
+<style>
+nav.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.top .scroll{display:flex;gap:4px;max-width:1240px;margin:0 auto;padding:0 max(5vw,16px);overflow-x:auto;scrollbar-width:none}
+nav.top a{flex:none;padding:16px 12px;font:600 16px Barlow;text-decoration:none;color:var(--mute)}
+nav.top a:hover,nav.top a:focus-visible{color:var(--ink)}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll" id="secnav"></div></nav>
+
+<style>
+#programme .head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:28px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:15px;color:var(--mute)}
+.legend i,.tag i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:1px}
+.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.day h3{padding:16px 20px;color:#fff;font-size:30px;background:var(--cha)}
+.day ul{list-style:none;margin:0;padding:8px 0}
+.day li{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:4px 12px;padding:10px 20px;border-top:1px solid var(--line)}
+.day li:first-child{border-top:0}
+.day .t{font:700 20px Antonio;white-space:nowrap}
+.day .w a{font-weight:600;text-decoration:none}.day .w a:hover{text-decoration:underline}
+.tag{font-size:14px;color:var(--mute);display:block}
+.resto{margin:0;padding:12px 20px;font-size:14px;color:var(--mute);border-top:1px dashed var(--line)}
+</style>
+<section class="band" id="programme"><div class="wrap">
+  <div class="head"><h2>En résumé</h2><div class="legend" id="legend"></div></div>
+  <div class="days" id="days"></div>
+</div></section>
+
+<style>
+#films{background:light-dark(#efe9df,#16161c)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 10px}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Barlow;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:focus-visible,.search input:focus-visible{outline:3px solid var(--ptg);outline-offset:2px}
+.search{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:0 0 28px}
+.search input{font:16px Barlow;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);width:min(100%,380px)}
+.count{color:var(--mute);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:22px}
+.film{background:var(--card);border-radius:14px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;scroll-margin-top:80px}
+.film .ph{position:relative;aspect-ratio:16/8.6;background:#222}
+.film .ph img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;left:12px;bottom:12px;background:var(--cha);color:#fff;font:700 16px Antonio;padding:4px 10px;transform:rotate(-3deg)}
+.film .bd{padding:18px 20px 22px;display:flex;flex-direction:column;gap:8px}
+.film .nob{position:static;align-self:flex-start;transform:rotate(-2deg)}
+.film h3{font-size:28px}
+.film.cas h3{color:var(--cas)}.film.ptg h3{color:var(--ptg)}.film.oth h3{color:light-dark(#7a3d97,#c58ad8)}
+.meta{font-style:italic;font-size:15px;color:var(--mute);margin:0}
+.when{font:700 18px Antonio;margin:2px 0 0}
+.film p{margin:0;font-size:16px}
+.note{color:#c0247a;font-style:italic}
+:root[data-theme=dark] .note{color:#ff6fb0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .note{color:#ff6fb0}}
+.crew{font-size:15px}
+.empty{color:var(--mute);margin:0}
+</style>
+<section class="band" id="films"><div class="wrap">
+  <h2>Les films au programme</h2>
+  <div class="filters" role="group" aria-label="Filtrer les films par jour ou par lieu" id="chips"></div>
+  <div class="search"><input id="q" type="search" placeholder="Rechercher un film, un réalisateur, un mot…" aria-label="Rechercher un film"><span class="count" id="count" aria-live="polite"></span></div>
+  <div class="grid" id="fgrid"></div>
+  <p class="empty" id="empty" hidden>Aucun film ne correspond à ces critères.</p>
+</div></section>
+
+<style>
+#musique{background:var(--cha);color:#fff}
+#musique h2{margin-bottom:28px}
+.gigs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:22px}
+.gig{background:rgba(0,0,0,.22);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;scroll-margin-top:80px}
+.gig .when{background:var(--ptg);padding:10px 18px;margin:0;font-size:19px}
+.gig img{width:100%;aspect-ratio:16/8.6;object-fit:cover;background:#fff}
+.gig .bd{padding:18px 20px 22px;display:flex;flex-direction:column;gap:10px}
+.gig h3{font-size:30px}.gig p{margin:0;font-size:16px}
+.gig .meta{color:#f0dcef}
+.gig .crew{opacity:.92}
+.gig .note{color:#ffd0ea}
+</style>
+<section class="band" id="musique"><div class="wrap"><h2>Musique</h2><div class="gigs" id="gigs"></div></div></section>
+
+<style>
+#textes{background:var(--grn);color:#fff}
+#textes h2{margin-bottom:22px}
+.texts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(24px,4vw,56px)}
+.txt h3{font-size:30px;margin-bottom:12px;color:#fff}
+.txt p{margin:0 0 14px;max-width:68ch}
+.txt .sig{font:700 24px Antonio}
+.photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px;margin-top:30px}
+.photos img{border-radius:14px;width:100%;aspect-ratio:4/3;object-fit:cover}
+</style>
+<section class="band" id="textes"><div class="wrap"><h2>Les textes de l'édition</h2><div class="texts" id="texts"></div><div class="photos" id="photos"></div></div></section>
+
+<style>
+footer{background:#08080b;color:#8d8c95;font-size:14px;padding:22px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between}
+footer strong{color:#fff}
+</style>
+<footer><div class="wrap"><span><strong>Cinéziq · festival cinéma musique · Argelès-Gazost · 2019</strong><br><span id="contact"></span></span><span>Contenu retranscrit du programme papier 2019 ; quelques coquilles de retranscription peuvent subsister.</span></div></footer>
+
+<script type="application/json" id="data">{"year": 2019, "edition": "4ᵉ édition", "dates": "8, 9 et 10 février 2019", "lead": "Pour sa quatrième édition, Cinéziq part à la recherche des racines et des influences de la musique, avec de nombreux réalisateurs invités et le ciné-concert Grass.", "accent": "#c4601a", "cover": "img/2019/couverture.jpg", "days": [{"d": "Vendredi 8 février", "rows": [["19h", "cha", "Ouverture du festival avec Diéval and the Propultions", "dievalandthepropultions", ["dievalandthepropultions"]], ["20h30", "cas", "How to Talk to Girls at Parties", "howtotalktogirlsatparties", ["howtotalktogirlsatparties"]], ["20h30", "ptg", "Ciné-concert : D'après Grass, A Nation's Battle for Life", "dapresgrassanationsbattleforlife", ["dapresgrassanationsbattleforlife"]]], "note": "Restauration sous le chapiteau au Petit Théâtre"}, {"d": "Samedi 9 février", "rows": [["14h30", "cas", "Sound of Noise", "soundofnoise", ["soundofnoise"]], ["17h", "cas", "Rumble, accompagné par Sophie Gergaud, distributrice du film", "rumbletheindianswhorockedtheworld", ["rumbletheindianswhorockedtheworld"]], ["20h30", "cas", "Woman at War", "womanatwar", ["womanatwar"]], ["11h", "ptg", "Quelle musique tu parles ?", "quellemusiquetuparles", ["quellemusiquetuparles"]], ["14h30", "ptg", "Al Jarreau, l'enchanteur, avec Thierry Guedj, réalisateur du film", "aljarreaulenchanteur", ["aljarreaulenchanteur"]], ["20h30", "ptg", "Chœurs en exil, avec Turi Finocchiaro, coréalisateur du film", "chursenexil", ["chursenexil"]], ["17h", "Salle de la Terrasse", "Kuzola, le chant des racines", "kuzolalechantdesracines", ["kuzolalechantdesracines"]], ["20h30", "Salle de la Terrasse", "Tango Negro", "tangonegro", ["tangonegro"]], ["17h", "Farfadets", "Courts métrages d'animation : L'Extraordinaire Bibliothèque, Sametka, La Cage, Au fil de l'âge, L'Histoire du petit Paolo", "lextraordinairebibliotheque", ["lextraordinairebibliotheque", "sametkalachenillequidanse", "lacage", "aufildelage", "lhistoiredupetitpaolo"]], ["19h", "cha", "Concert avec Joe Cool Valentino", "joecoolvalentino", ["joecoolvalentino"]], ["22h", "cha", "Concert avec Federal Serpentine", "federalserpentine", ["federalserpentine"]]], "note": "Restauration sous le chapiteau au Petit Théâtre, midi et soir"}, {"d": "Dimanche 10 février", "rows": [["14h30", "cas", "L'Opéra", "lopera", ["lopera"]], ["17h", "cas", "Cold War", "coldwar", ["coldwar"]], ["20h30", "cas", "Leto", "leto", ["leto"]], ["11h", "ptg", "Ady Gasy", "adygasy", ["adygasy"]], ["14h30", "ptg", "Yézémèd Yébaèd, avec Leïla Morouche, réalisatrice du film", "yezemedyebaed", ["yezemedyebaed"]], ["17h", "ptg", "Ciné-concert : D'après Grass, A Nation's Battle for Life", "dapresgrassanationsbattleforlife", ["dapresgrassanationsbattleforlife"]], ["14h30", "Salle de la Terrasse", "Violeta", "violeta", ["violeta"]], ["17h", "Salle de la Terrasse", "Último Elvis", "ultimoelvis", ["ultimoelvis"]], ["17h", "Farfadets", "Un monstre à Paris, précédé de L'Extraordinaire Bibliothèque", "unmonstreaparis", ["unmonstreaparis", "lextraordinairebibliotheque"]], ["19h", "cha", "Concert avec The Other Fingers", "theotherfingers", ["theotherfingers"]]], "note": "Restauration sous le chapiteau au Petit Théâtre, midi et soir"}], "films": [{"t": "D'après Grass, A Nation's Battle for Life", "img": "img/2019/dapresgrassanationsbattleforlife.jpg", "b": "ciné-concert", "m": "Film réalisé par Merian C. Cooper, Ernest B. Schoedsack, Marguerite Harrison (1925) · Durée : 55 min (durée originale 1h10)", "p": "Trois journalistes, parmi lesquels les deux futurs réalisateurs de « King Kong », vont à la rencontre d'un peuple kurde oublié, les Bakhtiari (sud-ouest de l'Iran). Ils l'accompagnent alors dans sa grande migration vers des pâturages plus verts de la Perse. La traversée mouvementée d'un large fleuve par les hommes et leurs troupeaux et l'ascension spectaculaire des parois verticales de la montagne font de « Grass » un documentaire mythique, estimé par les historiens comme le meilleur après Nanook de Robert Flaherty. Un film épique : 50.000 hommes et 500.000 têtes de bétail affrontent la montagne, le froid, la neige et le désert. Ici, la multitude se heurte à l'immensité.", "c": "Les musiciens : Alain Fourtine (bouzouki) · Jean Clermont (clarinette) · Bertrand Piquemal (guitare) · Philippe Berly (percussions)", "id": "dapresgrassanationsbattleforlife", "w": "Vendredi 8 février · 20h30 · Petit Théâtre de la Gare / Dimanche 10 février · 17h · Petit Théâtre de la Gare"}, {"t": "Quelle musique tu parles ?", "m": "Documentaire réalisé par Sébastien Roger de Nuñez (2016). Durée : 1h20", "p": "Sébastien, le réalisateur, découvre l'Argentine à travers sa musique. Guidé par ses racines (sa mère est née là-bas), ce périple devient un voyage initiatique. Il nous emmène de Buenos Aires jusqu'aux Andes et chaque étape est un moment de découverte. On s'aperçoit que ces musiques sont bien plus riches, bien plus vastes que le produit d'instruments et de notes bien agencées. À travers les rythmes et les chants, c'est une culture, une histoire, un ciment qui rassemble ceux qui s'arrêtent pour écouter ou pour participer. On a tendance à réduire la musique argentine au tango alors que ce voyage nous fait découvrir des rythmes ancrés dans un contexte socio-culturel spécifique à chaque région. Et d'un lieu à l'autre, les sons sont vivants, les chants se répondent et les gens communiquent.", "img": "img/2019/quellemusiquetuparles.jpg", "id": "quellemusiquetuparles", "w": "Samedi 9 février · 11h · Petit Théâtre de la Gare"}, {"t": "How to Talk to Girls at Parties", "m": "Fiction réalisée par John Cameron Mitchell (2018) · Durée : 1h42", "p": "1977 : trois jeunes anglais croisent dans une soirée des créatures aussi sublimes qu'étranges. En pleine émergence punk, ils découvriront l'amour, cette planète inconnue et tenteront de résoudre ce mystère : comment parler aux filles en soirée…", "img": "img/2019/howtotalktogirlsatparties.jpg", "id": "howtotalktogirlsatparties", "w": "Vendredi 8 février · 20h30 · Cinéma Le Casino"}, {"t": "Sound of Noise", "m": "Fiction réalisée par Ola Simonson (2010). Durée : 1h42 · Avec Bengt Nilsson, Sanna Persson, Magnus Bürjeson", "p": "L'officier de police Amadeus Warnebring est né dans une illustre famille de musiciens. lronie du sort, il déteste la musique. Sa vie bascule le jour où un groupe de musiciens déjantés décide d'exécuter une œuvre musicale apocalyptique en utilisant la ville comme instrument de musique… Il s'engage alors dans sa première enquête policière musicale…", "img": "img/2019/soundofnoise.jpg", "id": "soundofnoise", "w": "Samedi 9 février · 14h30 · Cinéma Le Casino"}, {"t": "Leto", "m": "Fiction réalisée par Kirill Serebrenikov (2018) · Durée : 2h08 · Avec Teo Yoo, Roman Bilyk, Irina Starshenbaum", "p": "Leningrad. Un été du début des années 80. En amont de la Perestroïka, les disques de Lou Reed et de David Bowie s'échangent en contrebande, et une scène rock émerge. Mike et sa femme la belle Natacha rencontrent le jeune Viktor Tsoï. Entourés d'une nouvelle génération de musiciens, ils vont changer le cours du rock'n'roll en Union Soviétique.", "img": "img/2019/leto.jpg", "id": "leto", "w": "Dimanche 10 février · 20h30 · Cinéma Le Casino"}, {"t": "Rumble : The Indians Who Rocked the World", "m": "Documentaire réalisé par Catherine Bainbridge, Alfonso Maiorana (2018) · Durée : 1h42", "p": "RUMBLE explore un chapitre profond, essentiel et jusqu'à présent méconnu de l'histoire de la musique américaine : son influence autochtone. À travers le portrait d'icônes de la musique telles que Charley Patton, Mildred Bailey, Link Wray, Buffy Sainte-Marie, Jimi Hendrix, Jesse Ed Davis, Robbie Robertson, Redbone, Randy Castillo ou encore Taboo, RUMBLE montre à quel point ces talentueux musiciens autochtones ont contribué à façonner les bandes-originales de nos vies.", "img": "img/2019/rumbletheindianswhorockedtheworld.jpg", "n": "Accompagné par Sophie Gergaud, distributrice du film.", "id": "rumbletheindianswhorockedtheworld", "w": "Samedi 9 février · 17h · Cinéma Le Casino"}, {"t": "Kuzola, le chant des racines", "m": "Documentaire réalisé par Hugo Bachelet (2018) · Durée : 1h12", "p": "Pour l'enregistrement de son nouvel album, la chanteuse d'origine angolaise Lücia de Carvalho entreprend un voyage à travers le monde lusophone (Portugal, Brésil, Angola}. Mais ce projet de disque est avant tout l'occasion d'une aventure personnelle pour Lücia, un pélerinage sur les traces d'une identité morcelée, à la recherche de ses racines. Sous l'œil du réalisateur Hugo Bachelet, l'artiste strasbourgeoise d'adoption livre un parcours sincère et touchant, exemple rayonnant de métissage culturel heureux", "img": "img/2019/kuzolalechantdesracines.jpg", "n": "Projection en pré-festival le samedi 2 février à 20h30 au cinéma Le Casino de Cauterets.", "id": "kuzolalechantdesracines", "w": "Samedi 9 février · 17h · Salle de la Terrasse"}, {"t": "Violeta", "m": "Fiction réalisée par Andrés Wood (2012). Durée : 1h50 · Avec Francisca Gavilán, Christian Quevedo", "p": "Violeta Parra, chanteuse, poète et peintre, est une véritable icône de la culture chilienne. Violeta retrace le destin d'une femme hors du commun, ses succès et sa déchéance. De son son rapport brutal et déterminé au monde, ses engagements esthétiques et politiques, jusqu'à sa fin tragique. Rythmé par ses chants poignants et minéraux, tout droit sortis des entrailles de la terre chilienne, et construit avec une grande liberté, le portrait de cette artiste tourmentée et passionnée est porté avec une grâce magnétique par Francisca Gavilan.", "img": "img/2019/violeta.jpg", "id": "violeta", "w": "Dimanche 10 février · 14h30 · Salle de la Terrasse"}, {"t": "Woman at War", "m": "Fiction réalisée par Benedikt Erlingsson (2018) · Durée : 1h40 · Avec Halldóra Geirharðsdóttirtti; Jéhann Sigurtharson", "p": "Halla, la cinquantaine, déclare la guerre à l'industrie locale de l'aluminium, qui défigure son pays. Elle prend tous les risques pour protéger les Hautes Terres d'Islande… Mais la situation pourrait changer avec l'arrivée inattendue d'une petite orpheline dans sa vie…", "img": "img/2019/womanatwar.jpg", "b": "film des collégiens", "id": "womanatwar", "w": "Samedi 9 février · 20h30 · Cinéma Le Casino"}, {"t": "Tango Negro", "m": "Documentaire réalisé par Dom Pedro (2013). · Durée : 1h30", "p": "En Argentine, parler des origines africaines du tango est tabou. Natif de Buenos Aires et arrivé à Paris en pleine révolution estudiantine de mai 68, Juan Carlos Caceres est l'une des fortes personnalités latino-américaines de son temps. Pianiste, tromboniste et peintre argentin, cet homme au regard aimanté milite pour un tango traditionnel et authentique assumant enfin ses origines africaines. Cet auteur-compositeur-interprète est un véritable combattant des causes nobles. Ses recherches sur les origines du tango, entamées depuis son pays natal, l'ont convaincu que cette musique, aux accents et aux incontestables racines africaines, est pratiquement la première world music avant la lettre. Et il s'est donné pour mission de réintroduire les rythmes africains dans les harmonies jazzonapolitano-yiddish du tango tel qu'on le connaît, de Gardel à Piazzola…", "img": "img/2019/tangonegro.jpg", "id": "tangonegro", "w": "Samedi 9 février · 20h30 · Salle de la Terrasse"}, {"t": "Al Jarreau, l'enchanteur", "m": "Documentaire réalisé par Thierry Guedj (2016). · Durée : 58mn", "p": "Al Jarreau, disparu le 12 février 2017, occupait une place à part dans la musique afro-américaine. L'artiste avait l'habitude de jongler entre les genres et sa discographie balance entre jazz, pop ou encore R&B. Apparu sur scène dans les années 1970, ce fils de pasteur et d'une pianiste de l'Eglise adventiste du septième jour n'a pas mis longtemps avant d'être considéré comme l'un des plus vocalistes les plus originaux de son temps. Ce documentaire dresse son portrait et revient sur son parcours.", "img": "img/2019/aljarreaulenchanteur.jpg", "n": "Intervenant : Thierry Guedj, réalisateur du film.", "id": "aljarreaulenchanteur", "w": "Samedi 9 février · 14h30 · Petit Théâtre de la Gare"}, {"t": "Chœurs en exil", "m": "Documentaire réalisé par Nathalie Rossetti, Turi Finocchiaro (2016). Durée : 1h16", "p": "Pour transmettre une tradition de chant ancestral, Aram et Virginia, un couple d'Arméniens de la diaspora, emmènentune troupe d'acteurs européens de l'Institut Grotowski de Wroclaw dans un voyage initiatique en Anatolie sur les lieux où autrefois cet art prospérait. Chemin faisant, leur questionnement fait réémerger la richesse d'une culture anéantie : le chant et le théâtre deviennent alors langue de création et de partage, souffle de vie.", "img": "img/2019/chursenexil.jpg", "n": "Intervenant : Turi Finocchiaro, coréalisateur du film.", "id": "chursenexil", "w": "Samedi 9 février · 20h30 · Petit Théâtre de la Gare"}, {"t": "L'Opéra", "m": "Documentaire réalisé par Jean-Stéphane Bron (2017). · Durée : 1h46", "p": "Une saison dans les coulisses de L'Opéra de Paris. Passant de la danse à la musique, tour à tour ironique, léger et cruel, l'Opéra met en scène des passions humaines, et raconte des tranches de vie, au coeur d'une des plus prestigieuses institutions lyriques du monde.", "img": "img/2019/lopera.jpg", "id": "lopera", "w": "Dimanche 10 février · 14h30 · Cinéma Le Casino"}, {"t": "Yézémèd Yébaèd", "m": "Documentaire réalisé par Leïla Morouche (2009). Durée : 58 mn", "p": "Yézémèd Yébaèd - qui signifie en langue amharique “de la famille et d'ailleurs\" - écrit en images une ode à la musique éthiopienne des années 60-70 mais aussi et surtout, celle revisitée librement de manière inventive et audacieuse par Le Tigre des Platanes et Eténèsh Wassié. Cette épopée musicale trouve son point culminant lors d'une tournée dans le pays d'Eténèsh. Ce choc des cultures offre une expérience sonore inédite. Dans la veine du groove abyssinien d'autrefois, la musique de ce quintet, franco-éthiopien nous emmène au delà des frontières connues ou admises.", "img": "img/2019/yezemedyebaed.jpg", "n": "Intervenante : Leïla Morouche, réalisatrice du film.", "id": "yezemedyebaed", "w": "Dimanche 10 février · 14h30 · Petit Théâtre de la Gare"}, {"t": "Cold War", "m": "Fiction réalisée par Pawel Pawlikowski (2018) · Durée : 1h27 · Avec Joanna Kulig, Tomasz Kot, Jeanne Balibar", "p": "Elle et lui, si différents l'un de l'autre. Lui, Wiktor, citadin consciencieux et instruit, est un pianiste talentueux, mais un rien désabusé. Elle, Zula, spontanée, plus jeune, venant d'une province reculée de la Pologne, ne se pose pas de questions : elle avance en improvisant. C'est un diamant brut. Débarquant comme une touriste pour une audition, elle ignore la chanson qu'elle va y présenter. Elle se greffe à une autre candidate pour chanter avec elle. Lui, dans le jury avec une collègue, l'écoute. Intrigué, désireux d'en savoir plus, il lui demande de chanter seule. Le voilà pris dans les filets de la sirène.", "img": "img/2019/coldwar.jpg", "id": "coldwar", "w": "Dimanche 10 février · 17h · Cinéma Le Casino"}, {"t": "Último Elvis", "m": "Fiction réalisée par Armando Bo (2013). Durée : 1h32 · Avec John Mcinerny, Griselda Siciliani, Margarita Lopez", "p": "A Buenos Aires, Carlos Gutiérrez est Elvis, à l'usine comme sur scène où il officie pour une agence de sosies. Plus qu'une passion, Elvis est pour lui un mode de vie. Voilà qu'un accident l'oblige à endosser un nouveau rôle, celui de père, quand sa fille, Lisa Marie, a besoin de lui.", "img": "img/2019/ultimoelvis.jpg", "id": "ultimoelvis", "w": "Dimanche 10 février · 17h · Salle de la Terrasse"}, {"t": "Ady Gasy", "m": "Doc. réalisé par Lova Nantenaina (2015). Durée : 1h24 · Avec Florentine Razafiharisoa, Rado Harivelo", "p": "Il y a ceux qui font des chaussures à partir de pneus, ceux qui fabriquent des lampes à partir de boîtes de conserves, ceux qui transforment les os de zébus en savon et en médicaments. Rien ne se perd, tout se transforme. À Madagascar, les gens défient la crise avec inventivité sans jamais rien perdre de leur identité et de leur sens de l'humour. En s'appuyant sur une tradition orale toujours digne, souvent enjouée ou cocasse, parfois désemparée ou révoltée, mais jamais amère.", "img": "img/2019/adygasy.jpg", "id": "adygasy", "w": "Dimanche 10 février · 11h · Petit Théâtre de la Gare"}, {"t": "Un monstre à Paris", "m": "Film d'animation réalisé par Eric Bergeron (2011). Durée : 1h22", "p": "Dans le Paris inondé de 1910, un monstre sème la panique. Traqué sans relâche par le redoutable préfet Maynott, il demeure introuvable. Et si la meilleure cachette était sous les feux de « l'Oiseau Rare », un cabaret où chante Lucille, la star de Montmartre au caractère bien trempé ?", "img": "img/2019/unmonstreaparis.jpg", "b": "à partir de 7 ans", "id": "unmonstreaparis", "w": "Dimanche 10 février · 17h · Farfadets"}, {"t": "L'Histoire du petit Paolo", "m": "Film d'animation réalisé par Nicolas Liguori, Vincent Bierrewaerts (2012) · Durée : 22 min", "p": "En 1863, en Italie, un pèlerin autrichien voyage avec une mystérieuse boîte à musique sur le dos. Sa rencontre avec le petit Paolo fera basculer le destin du petit garçon ainsi que celui de l'accordéon…", "img": "img/2019/lhistoiredupetitpaolo.jpg", "b": "à partir de 4 ans", "id": "lhistoiredupetitpaolo", "w": "Samedi 9 février · 17h · Farfadets"}, {"t": "Sametka, la chenille qui danse", "m": "Film d'animation réalisé par Zdenek Miler, Fiodor Khitruk (2015) · Durée : 17 min", "p": "", "img": "img/2019/sametkalachenillequidanse.jpg", "b": "à partir de 4 ans", "id": "sametkalachenillequidanse", "w": "Samedi 9 février · 17h · Farfadets"}, {"t": "Au fil de l'âge", "m": "Film d'animation réalisé par C. Ambit, P. Miras, O. Molina, B. Fritsch (2015) · Durée : 6 min", "p": "À travers un voyage initiatique, une grand-mère atypique va transmettre à sa petite-fille les valeurs qui lui sont chères.", "img": "img/2019/aufildelage.jpg", "b": "à partir de 4 ans", "id": "aufildelage", "w": "Samedi 9 février · 17h · Farfadets"}, {"t": "Viramundo, un voyage musical", "m": "Documentaire réalisé par Pierre-Yves Borgeaud (2013). Durée : 1h35", "p": "Après plusieurs décennies de succès internationaux, le maître de la musique brésilienne Gilberto Gil part pour une tournée d'un nouveau genre à travers l'hémisphère sud. De Bahia, il se rend dans les territoires aborigènes d'Australie, puis dans les townships d'Afrique du Sud pour terminer son périple au cœur de l'Amazonie brésilienne. Avec la même passion, Gil poursuit son action débutée en tant que premier Noir devenu ministre de la Culture : promouvoir la diversité culturelle dans un monde globalisé. Au fil des rencontres et des concerts se dévoile sa vision d'un futur pluriel et interconnecté, riche d'espoirs, d'échange… et bien sûr de musique ! SOUS E chapiteau au Petit Théâtre midi et soir", "img": "img/2019/viramundounvoyagemusical.jpg", "n": "Projection en pré-festival le lundi 4 février à 20h30, salle des fêtes d'Arras-en-Lavedan.", "id": "viramundounvoyagemusical"}, {"t": "La Cage", "b": "à partir de 4 ans", "m": "Film d'animation réalisé par Loïc Bruyère (2016) · Durée : 6 min", "p": "C'est la rencontre entre un ours prisonnier de sa cage et qui ne sait pas chanter, et un petit oiseau qui ne sait pas voler, mais qui chante très bien. Chacun va s'enrichir de l'amitié de l'autre et surmonter ses handicaps.", "id": "lacage", "w": "Samedi 9 février · 17h · Farfadets"}, {"t": "L'Extraordinaire Bibliothèque", "img": "img/2019/lextraordinairebibliotheque.jpg", "b": "fait par les enfants", "m": "Atelier fiction et film d'animation en papiers découpés · Durée : 8 min · Réalisé par les enfants de l'accueil de loisirs « Les Farfadets »", "p": "« Une petite fille reçoit une lettre de sa grand-mère lui annonçant qu'elle lui lègue sa maison. Dans cette maison, il y a une grande bibliothèque… »", "n": "Intervenant : Bruno Petit / association Cartoon Pâte.", "id": "lextraordinairebibliotheque", "w": "Samedi 9 février · 17h · Farfadets / Dimanche 10 février · 17h · Farfadets"}], "music": [{"t": "Diéval and the Propultions", "img": "img/2019/dievalandthepropultions.jpg", "m": "Post-punk · Tarbes / Bagnères-de-Bigorre", "w": "Vendredi 8 février, 19h · Chapiteau", "p": "Réunis depuis quelques années pour le rock'n'roll, Diéval and the Propultions est un trio basse, batterie et guitare qui fait une musique à la fois sauvage et cruelle, jouant toujours sur les contrastes sonores allant du style incisif rock'n'roll au blues du delta ! La voix de Diéval est accompagnée par les séquences rythmiques de Mr Torpeedo et les secousses massives du Docteur Andro. Les petites histoires que se racontent Diéval and the Propultions sont forcément teintées d'hémoglobine, de sueur, de sexe et de poésies hallucinatoires !", "c": "Diéval : guitare, chant · Torpeedo : batterie · Andro : guitare basse", "id": "dievalandthepropultions"}, {"t": "Joe Cool Valentino", "img": "img/2019/joecoolvalentino.jpg", "m": "Rocksteady-boogie", "w": "Samedi 9 février, 19h · Chapiteau", "p": "Valentin est auteur-compositeur-interprète. Multi-instrumentiste, il se produit généralement en solo, mode homme-orchestre. Il sillonne les routes et distille sa musique authentique à chacune de ses généreuses prestations. Il qualifie sa musique de « Rocksteady Boogie », en référence à la musique jamaïcaine des 50's et au Boogie Woogie US qu'il mixe pour en ressortir un cocktail roots et explosif. Ses textes sont en français ou en anglais, portés par une voix soul et éraillée.", "id": "joecoolvalentino"}, {"t": "Federal Serpentine", "img": "img/2019/federalserpentine.jpg", "m": "Afrobeat-jazz · de partout et d'ailleurs", "w": "Samedi 9 février, 22h · Chapiteau", "p": "Federal Serpentine est un quartet formé autour du musicien béninois Fiacre Aguidissou (voix, ngoni, percussions). Il propose une synthèse sonore inédite : chants traditionnels d'Afrique de l'Ouest (Bénin, Nigéria), electronica, afrobeat et jazz se mélangent pour aboutir à une transe musicale ininterrompue.", "c": "Fiacre Aguidissou : voix, ngoni, percussions · Eric Avondo : guitare, basse, électroniques · F-Gaz : saxophone, électroniques · Fred Mialocq : batterie", "id": "federalserpentine"}, {"t": "The Other Fingers", "m": "Rock blues from MississiPyrénées", "w": "Dimanche 10 février, 19h · Chapiteau", "p": "The Other Fingers est une formation puisant son identité dans les musiques roots d'Amérique du Nord, en passant par les rives et dérives du MississiPyrénées, le Bayou de Préchac, la Cave d'Arras en Las Vegas et pour finir… au Saloon de pays le plus proche.", "c": "La Mitte « Oldtimer » : guitar, vocals · Pierrot « de la Luna » : ukulele, banjolele, banjo · Matéo « lou Gascon » : harmonica · Rodij « tout terrain » : cajón, percussions · Xabi « système D » : washtub bass, spoons, musical saw", "id": "theotherfingers"}], "texts": [{"t": "Le mot du collectif Cinéziq", "p": ["En 1925 Merian Cooper, Ernest Schoedsack, Marguerite Harrison, futurs réalisateurs de King-Kong réalisent le documentaire « Grass ». Ils sont les premiers européens à filmer un peuple kurde nomade, les Bakhtiari. Ils sont les personnages d'une transhumance aux dimensions hors norme. Elle nous laisse aujourd'hui abasourdis: 50 000 hommes, femmes et enfants, 500 000 têtes de bétail traversent des fleuves affrontent la montagne, la neige, le froid, pour trouver des pâturages plus verts.", "Sans doute, en tournant ce film, les réalisateurs avaient-ils plus le sentiment de vivre une aventure exceptionnelle que de graver pour la postérité les traces d'un monde qui allait disparaître si vite. Aucun son n'est enregistré, le cinéma n'a pas encore trouvé sa voix.", "Mais depuis que « Grass » existe, il a inspiré de nombreux musiciens qui savent combien leur art a le pouvoir de faire ressentir les immensités traversées, la dynamique de cette épopée. Par la musique ils nous rendent accessible un trésor ancien qui, sans eux, serait resté dans les placards des ethnologues. Les musiciens qui accompagnent « Grass » pour Cineziq savent que la puissance évocatrice de la musique réside dans les influences qu'elle convoque. Influences qu'elle puise dans une diversité façonnée par le passé. La musique contient, brasse toute son histoire. Elle se nourrit en permanence de son héritage. Faciliter la reconnaissance des influences, les nommer, tel est le projet de la programmation de Cineziq 2019. Entendre l'origine enrichit le plaisir de ceux qui jouent, et de ceux qui écoutent. Quand le tango argentin se souvient que le rythme qui l'habite plonge ses racines dans les tambours africains, quand la transmission du chant liturgique monodique arménien suscite souvenir et partage, notre vision en sort agrandie.", "Quel paradoxe ! C'est par l'image, par le cinéma, que la musique nous parle le mieux de son histoire. Films « grand public », raretés, les héritages sont multiples, ils se partagent équitablement le programme. Cette année Cineziq a invité de nombreux réalisateurs pour qu'ils puissent échanger avec le public sur l'histoire de leur désir de film.", "Les enfants disposeront d'un espace dédié dans les locaux du centre de loisirs des Farfadets afin de vivre leur festival à eux. Les élèves du collège du Haut Lavedan à Pierrefitte ont labellisé « film des collégiens » l'insolite thriller « Woman at war ».", "Apprécier l'espace temps d'une projection, ressentir les émotions que renvoie la salle obscure, échanger les sentiments, donner le goût du cinéma …", "Côté concerts, les musiciens brouillent nos repères, mais toujours puisent à la source. Celle du Delta blues pour Diéval and the Propultions ou encore The Other Fingers. Celle de la musique jamaïcaine pour Joe Cool Valentino, et celle de l'Afrique de l'Ouest, pour le quartet Federal Serpentine formé autour de Fiacre Aguidissou, musicien béninois. Cette année encore, une très belle programmation musicale pour nous accompagner tout au long du festival.", "Pour que vive Cineziq nous avons besoin de la participation des spectateurs dans nos tirelires en bois. Chacun donne ce qu'il estime juste, ce qu'il peut, pour financer les droits de diffusion des films, pour les cachets des musiciens. Ce sont eux qui donnent le ton du festival.", "L'édition 2019 de Cineziq existe grâce aux soutiens accordés par la Mairie d'Argelès-Gazost, le Conseil départemental, le Parvis Scène Nationale, les mécènes et tous les bénévoles.", "Nous remercions le Petit Théâtre, ses bénévoles ainsi que le Casino qui assurent l'accueil et le bon déroulement des projections, Fréquence Luz qui couvre le festival, et le service culturel de Cauterets qui a choisi de programmer un film Cineziq le 2 février.", "Les deux associations Ecran Voyageur et Impact qui constituent le collectif Cineziq, vous souhaitent un bon festival."]}, {"t": "Le mot de la mairie", "p": ["Argelès-Gazost, Ville Active, Ville Sportive, Ville Culturelle, se réjouit de soutenir ce 4\" Festival Musique et Cinéma et de l'inscrire dans son agenda événementiel 2019.", "Cette démarche s'inscrit dans notre politique de développement culturel autour de films et documentaires où la création musicale est à l'oeuvre.", "Autour de ce lieu magnifique qu'est notre Petit Théâtre de la Gare, mais également la salle de cinéma du Casino, vous allez nous faire vivre, encore une fois, des instants magiques que nous attendons tous.", "Merci à l'ensemble du collectif CINEZIQ pour votre engagement dans la création de ce festival !!!", "Dominique ROUX, maire d'Argelès-Gazost"]}, {"t": "Cinéziq fait son cinéma pour les enfants", "p": ["Bien en amont du festival, des projections sont organisées à l'école, au centre de loisirs, au collège. On y partage des impressions, on parle des histoires vues et de la manière dont elles sont racontées.", "École d'Arras-en-Lavedan (3 séances par an) : Cineziq s'adapte au thème de l'année choisi par l'école et propose le visionnage accompagné de films courts. La partie du programme de Cineziq dédiée aux enfants est communiquée aux parents pour les inciter à poursuivre avec leurs enfants l'expérience d'être spectateur en salle.", "Centre de loisirs des Farfadets d'Argelès-Gazost (5 séances en amont du festival) : Les locaux du centre de loisirs font partie des 4 lieux de projection du festival. Deux séances s'y déroulent pendant le festival : une de courts métrages pour les enfants à partir de 4 ans, l'autre avec un film d'animation long métrage pour les plus de 7 ans. 5 séances étalées chaque mercredi les semaines qui précèdent le festival ont pour but d'éveiller une curiosité vis à vis de la programmation. Des extraits des films au programme sont visionnés, une sensibilisation au ciné-concert propose de découvrir les codes du genre (visionnage de courts métrages muets, rencontre avec les musiciens en résidence).", "Collège du Haut Lavedan à Pierrefitte-Nestalas (4 séances en amont du festival) : Faire découvrir l'expérience de la programmation. Pour les collégiens il s'agit de labelliser « film des collégiens » un film du programme de Cineziq. Trois films sont visionnés. A l'issue des projections une recherche est proposée : réfléchir sur les intentions du film et sur les moyens utilisés par les réalisateurs pour toucher les spectateurs. Un vote permet d'élire le film des collégiens. Une dernière séance est consacrée au cinéma muet et débouche sur une rencontre avec les musiciens en résidence pour le ciné-concert"]}], "extra_imgs": [{"img": "img/2019/lepublicdufestival.jpg", "alt": "Le public du festival"}], "contact": "13 route de l'Aubisque, 65400 Argelès-Gazost · cineziq@gmail.com · www.cineziq.com · Tél. 06 72 96 39 26"}</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent);
+const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const VN={ptg:'Petit Théâtre de la Gare',cas:'Cinéma Le Casino',cha:'Chapiteau'};
+const VC={ptg:'var(--ptg)',cas:'var(--cas)',cha:'var(--cha)'};
+const vname=v=>VN[v]||v, vcol=v=>VC[v]||'var(--oth)';
+const vkey=v=>'v-'+String(v).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-');
+
+/* hero */
+$('ed').textContent='Festival cinéma musique · '+(D.edition||'')+' · Argelès-Gazost';
+{const m=String(D.dates||'').match(/^(.*?)\s+([a-zéû]+\s+\d{4})$/i);
+ if(m){$('dates').innerHTML=E(m[1].replace(/,\s*| et /g,' · '))+' <b>'+E(m[2])+'</b>'}else $('dates').textContent=D.dates||'';}
+$('lead').textContent=D.lead||'';
+if(D.covid)$('covid').innerHTML=`<div class="covid">${E(D.covid)}</div>`;
+$('contact').textContent=D.contact||'';
+
+const secs=[];
+const days=D.days||[];
+const hm=h=>{const m=String(h).match(/(\d+)h(\d*)/i);return m?+m[1]*60+(+m[2]||0):0};
+days.forEach(d=>d.rows.sort((a,b)=>hm(a[0])-hm(b[0])));
+if(days.length){
+  secs.push(['programme','Programme']);
+  const used=[...new Set(days.flatMap(d=>d.rows.map(r=>r[1])))];
+  const order=['cas','ptg','cha'];used.sort((a,b)=>(order.indexOf(a)+1||9)-(order.indexOf(b)+1||9));
+  $('legend').innerHTML=used.map(v=>`<span><i style="background:${vcol(v)}"></i>${E(vname(v))}</span>`).join('');
+  $('days').innerHTML=days.map(d=>{const p=d.d.split(' ');return `<div class="day"><h3>${E(p[0])} <span style="font-weight:400">${E(p.slice(1).join(' '))}</span></h3><ul>${
+    d.rows.map(r=>`<li><span class="t">${E(r[0])}</span><span class="w">${r[3]?`<a href="#${E(r[3])}">${E(r[2])}</a>`:E(r[2])}<span class="tag"><i style="background:${vcol(r[1])}"></i>${E(vname(r[1]))}</span></span></li>`).join('')
+  }</ul>${d.note?`<p class="resto">${E(d.note)}</p>`:''}</div>`}).join('');
+} else $('programme').remove();
+
+/* jours et lieux de chaque film, tirés de la grille */
+const where={};
+days.forEach((d,i)=>d.rows.forEach(r=>(r[4]||[]).forEach(id=>{(where[id]??={d:new Set(),v:new Set()});where[id].d.add('d'+i);where[id].v.add(r[1])})));
+
+const paras=p=>(Array.isArray(p)?p:[p]).filter(Boolean).map(x=>`<p>${E(x)}</p>`).join('');
+const films=D.films||[];
+if(films.length){
+  secs.push(['films','Films']);
+  $('fgrid').innerHTML=films.map(f=>{
+    const w=where[f.id]||{d:new Set(),v:new Set()};const vs=[...w.v];
+    const cls=vs.includes('cas')?'cas':vs.includes('ptg')?'ptg':vs.length?'oth':'';
+    const hay=[f.t,f.m,f.w,f.n,f.c,f.b,...(Array.isArray(f.p)?f.p:[f.p])].join(' ').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+    return `<article class="film ${cls}" id="${E(f.id)}" data-d="${E([...w.d].join(' '))}" data-v="${E(vs.map(vkey).join(' '))}" data-s="${E(hay)}">
+     ${f.img?`<div class="ph"><img src="${E(f.img)}" alt="${E(f.t)}" loading="lazy">${f.b?`<span class="badge">${E(f.b)}</span>`:''}</div>`:''}
+     <div class="bd">${!f.img&&f.b?`<span class="badge nob">${E(f.b)}</span>`:''}<h3>${E(f.t)}</h3>${f.m?`<p class="meta">${E(f.m)}</p>`:''}
+     ${f.w?`<p class="when">${E(f.w)}</p>`:''}${paras(f.p)}${f.n?`<p class="note">${E(f.n)}</p>`:''}${f.c?`<p class="crew"><strong>${E(f.c)}</strong></p>`:''}</div></article>`}).join('');
+
+  /* boutons de filtre : jours puis lieux réellement utilisés par les films */
+  const dayChips=days.map((d,i)=>[ 'd'+i, d.d.split(' ').slice(0,2).join(' ') ]).filter(([k])=>films.some(f=>where[f.id]?.d.has(k)));
+  const vset=[...new Set(films.flatMap(f=>[...(where[f.id]?.v||[])]))].filter(v=>v!=='cha');
+  vset.sort((a,b)=>(['cas','ptg'].indexOf(a)+1||9)-(['cas','ptg'].indexOf(b)+1||9));
+  const chips=[['all','Tous']].concat(dayChips.length>1?dayChips:[], vset.length>1?vset.map(v=>[vkey(v),vname(v)]):[]);
+  $('chips').innerHTML=chips.length>1?chips.map(([k,l],i)=>`<button type="button" class="chip" data-f="${E(k)}" aria-pressed="${i===0}">${E(l)}</button>`).join(''):'';
+  if(chips.length<=1)$('chips').remove();
+
+  let cur='all';
+  const cards=[...document.querySelectorAll('#fgrid .film')];
+  const apply=()=>{
+    const q=$('q').value.trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+    const words=q.split(/\s+/).filter(Boolean);
+    let n=0;
+    cards.forEach(c=>{
+      const okF=cur==='all'||(cur[0]==='d'?c.dataset.d.split(' ').includes(cur):c.dataset.v.split(' ').includes(cur));
+      const okQ=words.every(w=>c.dataset.s.includes(w));
+      c.hidden=!(okF&&okQ); if(!c.hidden)n++;
+    });
+    $('count').textContent=n+' film'+(n>1?'s':'')+(n<cards.length?' sur '+cards.length:'');
+    $('empty').hidden=n>0;
+  };
+  document.querySelectorAll('#chips .chip').forEach(b=>b.addEventListener('click',()=>{
+    cur=b.dataset.f;document.querySelectorAll('#chips .chip').forEach(x=>x.setAttribute('aria-pressed',x===b));apply();}));
+  $('q').addEventListener('input',apply);
+  apply();
+  /* un lien de la grille vers un film masqué remet les filtres à zéro */
+  document.querySelectorAll('.day a').forEach(a=>a.addEventListener('click',()=>{
+    const el=document.getElementById(a.getAttribute('href').slice(1));
+    if(el&&el.hidden){cur='all';$('q').value='';document.querySelectorAll('#chips .chip').forEach((x,i)=>x.setAttribute('aria-pressed',x.dataset.f==='all'));apply();}
+  }));
+} else $('films').remove();
+
+const mus=D.music||[];
+if(mus.length){
+  secs.push(['musique','Musique']);
+  $('gigs').innerHTML=mus.map(g=>`<article class="gig" id="${E(g.id)}">${g.w?`<p class="when">${E(g.w)}</p>`:''}
+   ${g.img?`<img src="${E(g.img)}" alt="${E(g.t)}" loading="lazy">`:''}<div class="bd"><h3>${E(g.t)}</h3>${g.m?`<p class="meta">${E(g.m)}</p>`:''}${paras(g.p)}
+   ${g.c?`<p class="crew"><strong>${E(g.c)}</strong></p>`:''}${g.n?`<p class="note">${E(g.n)}</p>`:''}</div></article>`).join('');
+} else $('musique').remove();
+
+const tx=D.texts||[],ph=D.extra_imgs||[];
+if(tx.length||ph.length){
+  secs.push(['textes','Textes']);
+  $('texts').innerHTML=tx.map(t=>`<div class="txt"><h3>${E(t.t)}</h3>${t.p.map(p=>`<p>${E(p)}</p>`).join('')}${t.s?`<p class="sig">${E(t.s)}</p>`:''}</div>`).join('');
+  $('photos').innerHTML=ph.map(p=>`<img src="${E(p.img)}" alt="${E(p.alt||'')}" loading="lazy">`).join('');
+} else $('textes').remove();
+
+$('secnav').innerHTML=secs.map(s=>`<a href="#${s[0]}">${s[1]}</a>`).join('');
+$('cta').innerHTML=(days.length?'<a class="btn" href="#programme">Voir le programme</a>':'')+(films.length?`<a class="btn${days.length?' o':''}" href="#films">Les films</a>`:'');
+}
+</script>
+</body>
+</html>

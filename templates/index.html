@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinéziq – Archives du festival</title>
+<meta name="claude:search" content="Archives du festival Cinéziq, festival cinéma et musique d'Argelès-Gazost, de la première édition en 2016 à 2026. On y parcourt chaque édition par sa couverture de programme et on ouvre la page de l'année avec son programme, ses films, ses concerts et ses textes. Mur de couvertures façon rayonnage d'affiches, fond sombre.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;700&family=Barlow:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: mémoire d'un festival de vallée, chaleureuse et fière.
+   IDEA: le mur où l'on punaise les programmes de chaque année.
+   PICTURE: les couvertures d'origine alignées, chacune avec sa couleur.
+   COLOUR and TYPE: nuit profonde, jaune Cinéziq #f6b321, couleur propre à chaque année ; Antonio + Barlow.
+   LAYOUT: en-tête avec chiffres clés, frise des années, grille de couvertures. */
+:root{color-scheme:dark;--bg:#111116;--ink:#f2f0ec;--mute:#a9a8b2;--y:#f6b321}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Antonio,"Arial Narrow",sans-serif;font-weight:700;line-height:1.05;text-wrap:balance;margin:0}
+a{color:inherit}img{display:block;max-width:100%}
+.band{padding:clamp(32px,5vw,72px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{background:radial-gradient(90% 120% at 90% 0%,#3b1d4a 0%,transparent 60%),radial-gradient(80% 100% at 0% 100%,#0f3b3a 0%,transparent 60%),#0b0b0f}
+.top h1{font-size:clamp(56px,9vw,120px);color:var(--y)}
+.top h1 span{display:block;color:#fff;font-size:.42em;font-weight:400;margin-top:8px}
+.top p{max-width:40em;font-size:18px;margin:18px 0 0;color:#dcdae2}
+.kpi{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:28px}
+.kpi div{font:700 clamp(34px,4vw,48px)/1 Antonio}.kpi small{display:block;font:600 14px Barlow;color:var(--mute);margin-top:6px}
+.frise{display:flex;gap:6px;margin-top:34px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+.frise a{flex:1 0 68px;text-align:center;text-decoration:none;padding:10px 6px 12px;border-radius:8px;font:700 20px Antonio;color:#fff;background:var(--c)}
+.frise a.cv{background:repeating-linear-gradient(135deg,var(--c) 0 8px,#00000055 8px 16px)}
+.frise a:focus-visible,.card:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+</style>
+<header class="band top"><div class="wrap">
+  <h1>Cinéziq<span>Dix ans de festival cinéma musique à Argelès-Gazost</span></h1>
+  <p>Tous les programmes du festival, de la première édition de février 2016 à aujourd'hui : chaque année retrouve ses films, ses concerts, son ciné-concert et ses textes, tels qu'ils étaient imprimés.</p>
+  <div class="kpi" id="kpi"></div>
+  <nav class="frise" id="frise" aria-label="Années"></nav>
+</div></header>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:26px}
+.card{display:flex;flex-direction:column;text-decoration:none;background:#1b1b22;border-radius:14px;overflow:hidden;border:1px solid #2d2d37;transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.card .ph{background:var(--c);padding:18px 18px 0;aspect-ratio:3/3.4;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+.card .ph img{width:86%;box-shadow:0 14px 30px rgba(0,0,0,.45);transform:rotate(-1.5deg) translateY(10px);background:#fff}
+.card .bd{padding:16px 18px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h2{font-size:40px;color:#fff}
+.card .ed{font:600 15px Barlow;color:var(--y)}
+.card .dt{font-size:15px;color:var(--mute)}
+.card p{margin:4px 0 0;font-size:15px;color:#d6d4dc}
+.card .n{margin-top:auto;padding-top:10px;font-size:14px;color:var(--mute)}
+.card .cv{align-self:flex-start;background:#fff;color:#111;font:700 13px Barlow;padding:2px 8px;border-radius:4px}
+footer{background:#08080b;color:#8d8c95;font-size:14px;padding:24px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between}
+</style>
+<main class="band"><div class="wrap"><div class="grid" id="grid"></div></div></main>
+<footer><div class="wrap"><span><strong style="color:#fff">Association Cinéziq</strong> · 13 route de l'Aubisque, 65400 Argelès-Gazost · cineziq@gmail.com · www.cineziq.com</span><span>Contenus retranscrits des programmes papier.</span></div></footer>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+{
+const Y=JSON.parse(document.getElementById('data').textContent);
+const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const films=Y.reduce((a,y)=>a+y.films,0),mus=Y.reduce((a,y)=>a+y.music,0);
+document.getElementById('kpi').innerHTML=`<div>${Y.length}<small>éditions</small></div><div>${films}<small>films présentés</small></div><div>${mus}<small>groupes et concerts</small></div><div>${Y.filter(y=>y.cc).length}<small>ciné-concerts</small></div>`;
+document.getElementById('frise').innerHTML=Y.map(y=>`<a href="${y.year}.html" style="--c:${E(y.accent)}" class="${y.covid?'cv':''}" title="${E(y.edition)}">${y.year}</a>`).join('');
+document.getElementById('grid').innerHTML=Y.slice().reverse().map(y=>`<a class="card" href="${y.year}.html" style="--c:${E(y.accent)}">
+ <div class="ph"><img src="${E(y.cover)}" alt="Couverture du programme ${y.year}" loading="lazy"></div>
+ <div class="bd"><h2>${y.year}</h2><div class="ed">${E(y.edition)}</div><div class="dt">${E(y.dates)}</div>${y.covid?'<span class="cv">Année COVID</span>':''}<p>${E(y.lead)}</p>
+ <div class="n">${y.films} film${y.films>1?'s':''}${y.music?` · ${y.music} concert${y.music>1?'s':''}`:''}</div></div></a>`).join('');
+}
+</script>
+</body>
+</html>

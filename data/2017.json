@@ -1,0 +1,364 @@
+{
+ "year": 2017,
+ "edition": "2ᵉ édition",
+ "dates": "10, 11 et 12 février 2017",
+ "lead": "Deuxième édition, consacrée aux films où la musique est pratiquée comme une forme d'engagement, avec en ouverture le ciné-concert La Jeune Fille au carton à chapeau.",
+ "accent": "#3d4fa3",
+ "cover": "img/2017/couverture.jpg",
+ "days": [
+  {
+   "d": "Vendredi 10 février",
+   "rows": [
+    [
+     "17h",
+     "ptg",
+     "Ouverture du festival avec le film choisi par les lycéens : Le Professeur de violon"
+    ],
+    [
+     "19h30",
+     "ptg",
+     "Apéro musical sous le chapiteau avec Pat y Picos et Bocas Risas"
+    ],
+    [
+     "21h",
+     "ptg",
+     "Ciné-concert : La Jeune Fille au carton à chapeau"
+    ],
+    [
+     "23h",
+     "ptg",
+     "Animation sous le chapiteau avec Ed Mix"
+    ],
+    [
+     "20h30",
+     "cas",
+     "Les Saphirs"
+    ]
+   ],
+   "note": "Restauration sous le chapiteau au Petit Théâtre"
+  },
+  {
+   "d": "Samedi 11 février",
+   "rows": [
+    [
+     "10h30",
+     "ptg",
+     "El Sistema"
+    ],
+    [
+     "14h15",
+     "ptg",
+     "Black Music"
+    ],
+    [
+     "16h30",
+     "ptg",
+     "Mahaleo, suivi d'un débat avec le réalisateur Raymond Rajaonarivelo"
+    ],
+    [
+     "16h30",
+     "Aux Farfadets",
+     "Le Piano magique"
+    ],
+    [
+     "19h",
+     "ptg",
+     "Apéro musical sous le chapiteau avec Dyonne and the Deps"
+    ],
+    [
+     "21h",
+     "ptg",
+     "What Happened, Miss Simone ?"
+    ],
+    [
+     "23h",
+     "ptg",
+     "Soirée musicale sous le chapiteau avec The Rhum Runners"
+    ],
+    [
+     "11h",
+     "cas",
+     "Esto es lo que hay"
+    ],
+    [
+     "14h",
+     "cas",
+     "Mobile Étoile"
+    ],
+    [
+     "17h",
+     "cas",
+     "Sing Street"
+    ],
+    [
+     "20h30",
+     "cas",
+     "À peine j'ouvre les yeux"
+    ]
+   ],
+   "note": "Restauration sous le chapiteau au Petit Théâtre, midi et soir"
+  },
+  {
+   "d": "Dimanche 12 février",
+   "rows": [
+    [
+     "10h30",
+     "ptg",
+     "Au nom des mères, des fils et du rock and roll"
+    ],
+    [
+     "14h",
+     "ptg",
+     "El último aplauso"
+    ],
+    [
+     "16h30",
+     "ptg",
+     "Musique brute, handicap et contre-culture"
+    ],
+    [
+     "19h",
+     "ptg",
+     "Apéro musical sous le chapiteau avec Les Branlagats"
+    ],
+    [
+     "21h",
+     "ptg",
+     "Good Morning England"
+    ],
+    [
+     "11h",
+     "cas",
+     "La Passion d'Augustine"
+    ],
+    [
+     "14h",
+     "cas",
+     "Le Chant de la mer"
+    ],
+    [
+     "17h",
+     "cas",
+     "No Land's Song, suivi d'un débat avec Mojdeh Famili"
+    ],
+    [
+     "20h30",
+     "cas",
+     "Sonita"
+    ]
+   ],
+   "note": "Restauration sous le chapiteau au Petit Théâtre, midi et soir"
+  }
+ ],
+ "films": [
+  {
+   "t": "Le Professeur de violon",
+   "img": "img/2017/leprofesseurdeviolon.jpg",
+   "b": "le choix des lycéens",
+   "m": "Film de Sérgio Machado (2014) · Durée : 1h40 · Avec Lázaro Ramos, Kaique de Jesus, Elzio Vieira",
+   "p": "Laerte, brillant violoniste, rêve depuis toujours d'intégrer l'orchestre symphonique de São Paulo. Dévoré par le trac, il échoue à l'audition et accepte à contrecœur d'enseigner la musique à des adolescents d'Heliópolis, la plus grande favela de la ville. À son arrivée, il ne reçoit que cris, insultes, crachats, et constate une pratique des instruments catastrophique. Laerte est atterré, mais très vite, il remarque les capacités de chacun, impose une discipline et donne à ces adolescents perdus une structure et une raison de se sentir fiers d'être ce qu'ils sont. En changeant la vie de ses élèves, il va trouver un sens à la sienne…",
+   "n": "Pour toute la famille.",
+   "id": "leprofesseurdeviolon"
+  },
+  {
+   "t": "La Jeune Fille au carton à chapeau",
+   "img": "img/2017/lajeunefilleaucartonachapeau.jpg",
+   "b": "ciné-concert",
+   "m": "Film muet de Boris Barnet (1927) · Mise en musique et accompagnement musical en direct par Jean Clermont (clarinette), Pierre Brice (contrebasse), Sidney Bouganim (guitare, percussions)",
+   "p": "Premier long métrage de Boris Barnet, génie du cinéma soviétique. Un muet hivernal de toute beauté réalisé pour vanter les mérites des « Bons de l'État ». Inutile de dire que l'ami Boris s'en fiche pas mal et que tout est prétexte à montrer la vie des petites gens entre deux gags hilarants. Natacha, jeune chapelière qui ne quitte pas son carton, affronte la dure vie moscovite avec un sourire désarmant. Anna Sten est magnifique, et le film d'une légèreté digne de Woody Allen.",
+   "n": "Pour toute la famille.",
+   "id": "lajeunefilleaucartonachapeau"
+  },
+  {
+   "t": "El Sistema",
+   "m": "Documentaire réalisé P Smaczny et M. Stodtmeier (2009). · Durée : 1h 40",
+   "p": "Paul Smaczny et Maria Stodtmeier réalisent ici un documentaire au sujet d'un système d'éducation musicale unique, El Sistema. Fondé en 1975 par l'économiste et musicien José Antonio Abreu, El Sistema a permis et permet encore à des milliers d'enfants et de jeunes issus de quartiers pauvres du Vénézuela d'avoir accès à la musique et à l'apprentissage d'un instrument et de jouer dans les salles de concerts les plus reconnues à travers le monde.",
+   "n": "Pour toute la famille.",
+   "img": "img/2017/elsistema.jpg",
+   "id": "elsistema"
+  },
+  {
+   "t": "Les Saphirs",
+   "m": "Fiction réalisée par Wayne Blair (2012) Durée : 1h40 · Avec Chris O'Dowd, Deborah Mailman, Jessica Mauboy",
+   "p": "En 1968, trois soeurs, Gail, Julie et Cynthia, chantent de la country avec leur cousine Kay sur les podiums poussiéreux des bars autraliens. Public perplexe, chorégraphies maladroites et fausses notes, leur carrière peine à décoller. Débarque alors Dave, un Irlandais un peu bourru amateur de whisky, qui se met en tête de les tranformer en divas de soul music. Rebaptisées « The Sapphires », les quatres filles et leur nouvel imprésario partent en tournée dans les zones de guerre du Sud-Viêtnam, pour réchauffer les coeurs des marines. Dans le delta du Mékong, elles esquivent les balles, déchaînent les foules et tombent amoureuses…",
+   "img": "img/2017/lessaphirs.jpg",
+   "id": "lessaphirs"
+  },
+  {
+   "t": "Esto es lo que hay",
+   "m": "Documentaire réalisé par Léa Rinaldi (2015). Durée : 1h40",
+   "p": "Pendant des années, le gouvernement américain a tenté, sans succès, d'infiltrer le mouvement hip-hop à Cuba. Los Aldeanos sont des stars locales du genre. Formé en 2003 par Aldo et El B, c'est le groupe contestataire le plus important aujourd'hui à Cuba. Îl critique le système castriste de façon virulente et se bat contre la censure. Selon lui, le peuple n'est pas informé alors que les étrangers de passage à cuba ont accès à Internet. Le groupe est victime de la censure du gouvernement cubain qui lui interdit de se produire sur l'île tout en l'empêchant de quitter le pays. Contre vents et marées, il continue à auto-produire ses albums et ses clips…",
+   "img": "img/2017/estoesloquehay.jpg",
+   "id": "estoesloquehay"
+  },
+  {
+   "t": "Black Music",
+   "m": "Documentaire réalisé Marc Aurele Vecchione (2008). · Durée : 1h40",
+   "p": "La musique noire américaine est une révolution culturelle. Son histoire est politique. Ses rythmes font danser le monde entier. Des chaînes de fer aux chaînes en or raconte la lutte des Noirs américains pour la liberté, et comment, des premiers Gospels jusqu'au Rap en passant par le Jazz, la Soul ou le Funk, cette lutte a été annoncée, amplifiée, et célébrée par la musique. Des musiques qui ont apporté à ce combat pour l'égalité sa dimension universelle.",
+   "img": "img/2017/blackmusic.jpg",
+   "id": "blackmusic"
+  },
+  {
+   "t": "Sing Street",
+   "m": "Fiction réalisée John Carney (2016). Durée : 1h46 · Avec Ferdia Walsh-Peelo, Lucy Boynton, Aidan Gillen",
+   "p": "À Dublin, dans les années 1980. A court d'argent, les parents de Conor décident de l'envoyer dans une école publique. Sur place, il doit supporter la discipline de fer d'un prêtre retors et subit les brimades d'une petite brute. Il rencontre Raphina, une jeune fille sans famille qui veut revenir à Londres. Immédiatement amoureux, il lui demande de participer au clip de son groupe, groupe qui n'existe pas encore ! Aidé par son frère Brendan, grand amateur de musique, il décide de se lancer avec des camarades du lycée. Ils cherchent leur style et finissent par écrire quelques chansons. Pendant ce temps, Raphina n'a pas abandonné ses rêves…",
+   "img": "img/2017/singstreet.jpg",
+   "id": "singstreet"
+  },
+  {
+   "t": "Mahaleo",
+   "m": "Documentaire réalisé par Cesar Paes, Raymond Rajaonarivelo (2005) Durée : 1h42",
+   "p": "En Malgache « Mahaleo » signifie libre, indépendant et autonome. Les sept musiciens du groupe ont toujours refusé le show-business malgré trente ans de succès, et ont choisi de s'engager dans le développement de leur pays. Ces précurseurs du blues malgache sont aussi médecin, chirurgiens, agriculteur, sociologue ou député… Les chansons des Mahaleo ont été le levain du soulèvement de 1972 qui a provoqué la chute du régime néo-colonial à Madagascar. Aujourd'hui elles continuent de bercer la vie des Malgaches. Guidé par la force et l'émotion de leurs chansons, le film est un portrait de Madagascar aujourd'hui.",
+   "img": "img/2017/mahaleo.jpg",
+   "n": "Suivi d'un débat avec le réalisateur Raymond Rajaonarivelo.",
+   "id": "mahaleo"
+  },
+  {
+   "t": "Mobile Étoile",
+   "m": "Fiction réalisée par Raphaël Nadjari (2016) · Durée : 2h",
+   "p": "Au Québec, Daniel et Hannah consacrent leur vie à leur passion pour la musique liturgique. Mais ils ont peu de rentrée d'argent et n'ont pas réussi à payer le loyer de leur local de répétition depuis longtemps. Menacés d'expulsion, ils tentent de trouver des financements. Pour se renouveler un peu, Daniel publie un jour une annonce afin de recruter une nouvelle voix féminine. Abigail, une adolescente, y répond. Dans le même temps, Samuel, l'ancien professeur d'Hannah, arrive à Montréal avec une partition très rare. Cette irruption va créer de nombreuses tensions dans le couple.",
+   "img": "img/2017/mobileetoile.jpg",
+   "id": "mobileetoile"
+  },
+  {
+   "t": "What Happened, Miss Simone ?",
+   "m": "Documentaire réalisé par Liz Garbus (2015) Durée : 1h42",
+   "p": "Artiste légendaire et militante passionnée des droits civiques, Nina Simone a marqué son époque autant que son époque l'a marquée. Comment une enfant prodige du piano est-elle devenue une icône controversée du Black Power ? En mêlant archives rares, témoignages de proches — dont la propre fille de Nina — et bandes audio exclusives, What Happened, Miss Simone? retrace le parcours hors-norme d'une des artistes les plus appréciées et les moins comprises du XXe siècle. Principalement raconté à la première personne, un récit de vie épique et personnel signé par la réalisatrice nommée aux Oscars Liz Garbus.",
+   "img": "img/2017/whathappenedmisssimone.jpg",
+   "id": "whathappenedmisssimone"
+  },
+  {
+   "t": "La Passion d'Augustine",
+   "m": "Fiction réalisée par Léa Pool (2015). Durée : 1h43 · Avec Céline Bonnier, Marie-France Lambert, Diane Lavallée",
+   "p": "Au Québec, dans les années 1960, Simone Beaulieu, devenue mère Augustine, dirige un couvent. Véritablement passionnée par la musique, elle tente de transmettre cet amour à ses jeunes élèves. La vie de l'établissement va bientôt être bouleversée par deux événements. Le premier étant l'annonce par le gouvernement de l'instauration d'un véritable système d'éducation publique, qui pourrait mettre en péril la mission du couvent. Le deuxième : l'arrivée d'Alice, sa nièce, que lui confie sa soeur, en pleine remise en question. L'adolescente, au tempérament rebelle, fait montre d'un véritable talent pour le piano. Un regard intéressant sur une période d'histoire récente du Québec qui mêle transformation de la société et émancipation par la musique",
+   "img": "img/2017/lapassiondaugustine.jpg",
+   "id": "lapassiondaugustine"
+  },
+  {
+   "t": "À peine j'ouvre les yeux",
+   "m": "Fiction réalisée par Leyla Bouzid (2015). Durée : 1h42 · Avec Baya Medhaffer, Younes Ferhi, Fethi Akkari …",
+   "p": "A Tunis, en 2010, Farah, qui vient d'obtenir une mention au baccalauréat, vit seule avec sa mère. Celle-ci voudrait qu'elle devienne médecin mais la jeune fille ne rêve que de musique. Avec son groupe de rock, elle prend des risques en chantant des paroles qui dressent un portrait peu flatteur des dirigeants du pays. Elle est un peu insouciante quand elle se produit, avec ses amis, dans un bar rempli d'hommes. Sa mère craint pour sa sécurité et la rappelle à l'ordre. Mais Farah est une rebelle. Un jour, Bohrène, son petit ami, arrive en retard à une répétition. La veille, il a été arrêté et brutalisé par la police…",
+   "img": "img/2017/apeinejouvrelesyeux.jpg",
+   "id": "apeinejouvrelesyeux"
+  },
+  {
+   "t": "Musique brute, handicap et contre-culture",
+   "m": "Documentaire réalisé par Mathieu Mastin (2016) · Durée : 51 min",
+   "p": "David de Cheveu et Antoine Capet, éducateur, organisent depuis 6 ans, sous le nom de BrutPop, des ateliers de musique expérimentale/électronique avec des publics autistes ou en situation de handicap. David et Antoine sont ce qu'on appelle des makers ou « bidouilleurs ». Ils utilisent des matériaux peu onéreux et les trafiquent eux-mêmes au sein des hackersspaces et FabLabs pour developper des instruments adaptés et facile d'utilisation pour ce public. Dans ce documentaire réalisé par Mathieu Mastin, VICE les suit dans leurs nombreuses expérimentations, afin de montrer comment le « son », en dehors de sa question purement musicale, peut contribuer à proposer un autre regard sur la maladie et le handicap.  s'agit également de montrer que la nouvelle économie des FabLabs s'avère d'utilité citoyenne.",
+   "img": "img/2017/musiquebrutehandicapetcontreculture.jpg",
+   "id": "musiquebrutehandicapetcontreculture"
+  },
+  {
+   "t": "No Land's Song",
+   "m": "Documentaire réalisé par Ayat Najafi. 2014 · Durée : 1h31",
+   "p": "Sara Najaf, jeune compositrice, défie les autorités iraniennes qui, depuis la révolution de 1979, interdisent aux femmes de chanter en solo devant des hommes. Féministe convaincue, elle prend tous les risques, avec ses amies chanteuses Parvin Namazi et Sayeh Sodeyfi en invitant trois artistes françaises, Elise Caron, Jeanne Cherhal et Emel Mathlouthi, à venir les rejoindre pour collaborer à leur projet musical, en initiant un nouveau pont culturel entre la France et l'Iran. La question est de savoir si elle pourront réaliser leur projet…",
+   "img": "img/2017/nolandssong.jpg",
+   "n": "Suivi d'un débat avec Mojdeh Famili.",
+   "id": "nolandssong"
+  },
+  {
+   "t": "Sonita",
+   "m": "Documentaire réalisé Rokhsareh Ghaemmaghami (2015) · Durée : 1h30",
+   "p": "À 18 ans, Sonita, qui aurait aimé avoir Michael Jackson et Rihanna comme parents, se rêve en rappeuse. Mais la jeune fille est une réfugiée afghane clandestine en Iran et habite depuis dix ans dans la banlieue pauvre de Téhéran. Sa mère ne la soutient pas du tout et la vend pour un mariage forcé contre la somme de 9 000 dollars. Sonita est une jeune forte, téméraire et passionnée, qui refuse qu'on lui dicte son avenir. Elle va tout faire pour échapper au joug familial…",
+   "img": "img/2017/sonita.jpg",
+   "id": "sonita"
+  },
+  {
+   "t": "Le Chant de la mer",
+   "m": "Film d'animation réalisé par Tomm Moore (2014) Durée : 1h33",
+   "p": "Ben et Maïna, qui vivent paisiblement avec leur père dans un phare sur une île, déménagent et s'installent en ville. Là, Ben comprend que sa soeur est une fée de la mer. Elle peut intervenir dans une terrible bataille qui oppose la Sorcière aux hiboux aux créatures marines en danger…",
+   "img": "img/2017/lechantdelamer.jpg",
+   "b": "à partir de 6 ans",
+   "id": "lechantdelamer"
+  },
+  {
+   "t": "Good Morning England",
+   "m": "Fiction réalisée par Richard Curtis (2009). Durée : 2h15 · Avec Philip Seymour Hoffman, Bill Nighy, Kenneth Branagh",
+   "p": "En 1966, Carl a 18 ans. Il vient de se faire renvoyer du lycée et sa mère l'envoie sur le bateau de son parrain, Quentin, qui dirige la célèbre radio pirate, Radio Rock. Alors que la BBC ne diffusait que deux heures de pop par semaine, les radios pirates qui émettaient depuis la mer du Nord faisaient découvrir le rock à toute la population britannique. Carl y rencontre tout un équipage de DJ's avec à leur tête un Américain : le Comte. Le ministre Dormandy a pour mission essentielle l'élimination des radios pirates. Il charge son bras droit, Twatt, de trouver une solution. Quand le gouvernement fait pression sur les annonceurs, Quentin fait revenir son ancien DJ vedette, Gavin.",
+   "img": "img/2017/goodmorningengland.jpg",
+   "id": "goodmorningengland"
+  },
+  {
+   "t": "Au nom des mères, des fils et du rock and roll",
+   "m": "Documentaire réalisé par Myle Sauloy (2006) · Durée : 1h02",
+   "p": "A trente ans du coup d'État en Argentine, un hommage à la lutte des légendaires Mères de la Place de Mai qui, rejointes par les enfants de disparus « Hijos » et de nombreux groupes de rock, transmettent les idéaux des disparus aux jeunes générations. Un film dont les héroïnes ont plus de 70 ans, aiment le rock ‘n roll et la révolution, ne mâchent pas leurs mots. Et gagnent la bataille ! Et où ce sont les jeunes qui reçoivent des leçons de courage, de ténacité, d'idéalisme. Sur un rythme enlevé.",
+   "id": "aunomdesmeresdesfilsetdurockandroll"
+  },
+  {
+   "t": "El último aplauso",
+   "m": "Documentaire réalisé par German Kral (2010) · Durée : 1h28",
+   "p": "À Pompeya, quartier de Buenos Aires, le propriétaire du bar « El Chino », tombé sous le charme du tango, a fait vivre cette musique pendant plusieurs décennies. À sa mort, les chanteurs et chanteuses sexagénaires qui ont fréquenté ce lieu se dispersent. À la manière du Buena Vista Social Club de Wenders, le réalisateur les incite à répéter et à se produire à nouveau sur scène aux côtés de jeunes musiciens.",
+   "id": "elultimoaplauso"
+  },
+  {
+   "t": "Le Piano magique",
+   "b": "à partir de 3 ans",
+   "m": "Film d'animation réalisé par Martin Clapp, Anne Kristin Berge, Gabriel Jacquel (2011) · Durée : 48 min",
+   "p": "Les univers mélodieux de Chopin et de Beethoven s'animent dans une série de courts métrages animés. Le principal, Le Piano magique, raconte l'histoire d'Anna, qui découvre un piano brisé. Celui-ci se transforme, comme par enchantement, en un engin volant. Accompagnée de son cousin, elle grimpe sur le piano magique qui les emmène en voyage aux quatre coins de l'Europe.",
+   "id": "lepianomagique"
+  }
+ ],
+ "music": [
+  {
+   "t": "Pat y Picos et Bocas Risas",
+   "w": "Vendredi 10 février, 19h30 · chapiteau du Petit Théâtre",
+   "p": "Apéro musical d'ouverture sous le chapiteau.",
+   "id": "patypicosetbocasrisas"
+  },
+  {
+   "t": "Ed Mix",
+   "w": "Vendredi 10 février, 23h · chapiteau du Petit Théâtre",
+   "p": "Le projet Ed Mix est un O.C.N.I. (Objet Cinématographique Non Identifié) mis en image par Christian Rastoll et en musique par Roger Cazenave.",
+   "id": "edmix"
+  },
+  {
+   "t": "Dyonne and the Deps",
+   "w": "Samedi 11 février, 19h · chapiteau du Petit Théâtre",
+   "p": "Le groupe Dyonne and the Deps a été créé en 2013. Leur musique est teintée de couleurs différentes, tantôt soul, tantôt rock, folk ou reggae. La voix, grave et puissante de Dyonne constitue le fil rouge du projet musical du groupe, toujours en recherche du groove et du style le plus adapté à ses textes empreints de sensibilité, en anglais, français et sango, pour une ballade à la fois musicale et émotionnelle.",
+   "c": "Dyonne : chant, guitare · Ramu : guitare · Frandep : basse · Koni : batterie",
+   "id": "dyonneandthedeps"
+  },
+  {
+   "t": "The Rhum Runners",
+   "w": "Samedi 11 février, 23h · chapiteau du Petit Théâtre",
+   "p": "Vous rêviez d'entendre des Turcs jouer du rock'n'roll ? Vous vouliez voir des Japonais s'essayer au twist ? C'est désormais possible !!!!!! Depuis 2012, les Rhum Runners se réunissent pour faire revivre un rock'n'roll exotique et aventureux, bande-son technicolor de film de contrebande ou de strip-tease. Le décor : Saïgon, Caracas, Islamabad ou encore Trinidad…",
+   "c": "Trumpet : Tony Mojito · Tenor Sax : Pensacola Bushwhacker · Guitar : Bombo Long Island · Piano : Colada Jones · Double Bass : Aristide Planteur · Drums : Brass Monkey Kong · Percussions : The Rhum Runners",
+   "id": "therhumrunners"
+  },
+  {
+   "t": "Les Branlagats",
+   "w": "Dimanche 12 février, 19h · chapiteau du Petit Théâtre",
+   "p": "Un mélange éclectique de styles musicaux pour ce groupe local. Du folk, du blues, du reggae, des chansons italiennes, françaises, anglaises, espagnoles et siciliennes ; des reprises et des compos, enfin tout ce qu'il faut pour passer une bonne soirée.",
+   "c": "Andrea Gioè : voix, guitare acoustique, harmonica, kazoo et ukulélé · Pierre : guitare jazz · Babeth : flûte, cajón et congas · Pierrot : banjolele · Cédric : batterie, flûte, clarinette · Thierry : basse",
+   "id": "lesbranlagats"
+  }
+ ],
+ "texts": [
+  {
+   "t": "Le mot du maire",
+   "p": [
+    "Après le franc succès du 1ᵉʳ Festival CINEZIQ, la ville d'ARGELÈS-GAZOST a décidé de pérenniser son soutien et de majorer sa participation pour l'organisation de la ?\"° édition de ce Festival Musique et Cinéma.",
+    "Cette démarche s'inscrit dans notre politique de développement culturel avec comme objectifs :",
+    "- Favoriser l'accès à toutes les formes d'art",
+    "- Partager des représentations qui resteront dans nos mémoires et favoriser des rencontres festives et conviviales. Merci à toute l'équipe CINEZIQ pour l'organisation de ce festival qui s'est maintenant ancré dans le paysage des nombreuses manifestations de notre ville.",
+    "Dominique ROUX, maire d'ARGELES-GAZOST."
+   ]
+  },
+  {
+   "t": "Le mot du collectif Cinéziq",
+   "p": [
+    "Cette deuxième édition du festival Cineziq est dédiée aux films dans lesquels la musique est pratiquée comme une forme d'engagement. Par « engagement » on peut entendre une sorte de lutte menée pour modifier des conditions d'existence. D'aucuns s'attendront à voir surtout des films politiques et la programmation de « What happened Miss Simone », ou de « Black Music » confirmera leur impression. D'autres se diront que ce thème de l'engagement fera la part belle au cinéma documentaire.",
+    "Ils auront raison. Mais l'époque où l'on considérait que le documentaire n'était pas vraiment du cinéma est révolue. Le suspense dans le documentaire « No land's song » vaut bien celui de « À peine j'ouvre les yeux », cette belle fiction qui nous vient de Tunisie. L'équipe de programmation de Cineziq 2017 assume ces choix, sans doute parce que les personnages qui apparaissent dans les documentaires sélectionnés interprètent avec un incroyable talent leur propre vie. Quelle jeune actrice aurait pu interpréter mieux que Sonita elle-même, ce personnage de jeune rappeuse afghane dont la force de caractère nous surprend ?",
+    "Dans ces documentaires récents les réalisateurs se montrent, exhibent la mise en scène, deviennent parfois personnages, ne cachent plus leur propre désir de faire un film qui épousera celui de leurs personnages. Les frontières entre documentaire et fiction deviennent ténues jusqu'à s'abolir dans les émotions du spectateur. Certains s'étonneront de la place importante que prennent les femmes en tant qu'auteures ou personnages.",
+    "Il ne s'agit pas d'une ligne directrice de l'équipe de programmation, ce sont les films qui se sont imposés à elle. Les uns n'auraient pu exister si le réalisateur n'avait pas été une femme. Les autres ne nous auraient pas autant émus s'ils ne racontaient pas le dur chemin suivi par des femmes pour conquérir leur place dans des sociétés patriarcales.",
+    "Enfin l'équipe de programmation a élargi le sens du mot « engagement » en choisissant des films qui racontent comment la musique en tant qu'art peut engager le sens de toute une vie pour ceux qui la jouent. Car les musiciens sentent que la musique les appelle à se dépasser, à se rencontrer, à partager. Quel film le dira mieux qu' « El Ultimo aplauso », où le tango vibre comme façon d'exprimer les passions et le tragique de la vie ?",
+    "Dès ses débuts le cinéma célèbre des femmes pleines d'audace et d'énergie, telle « La jeune fille au carton à chapeau », film russe, muet, qui date de 1927. L'héroïne revendique ses choix de coeur. Quant aux musiciens d'ici, qui se sont engagés pour suivre dans la neige les traces de cette jeune femme, exactement 90 ans plus tard, leur enthousiasme la rend vivante et proche de nous. Le ciné-concert qui en résulte et qui ouvrira le festival continue à exalter cette incroyable alchimie entre musique et image.",
+    "L'Edition 2017 de Cineziq existe grâce aux soutiens accordés par la Mairie d'Argelès-Gazost, le Conseil Départemental, le Parvis Scène Nationale de Tarbes, les mécènes et tous les bénévoles.",
+    "Nous les en remercions.",
+    "Les deux associations Ecran Voyageur et Impact constituent le collectif qui porte Cineziq.",
+    "Cineziq vous souhaite un bon festival."
+   ]
+  }
+ ],
+ "contact": "13 route de l'Aubisque, 65400 Argelès-Gazost · cineziq@gmail.com · Tél. 06 72 96 39 26"
+}

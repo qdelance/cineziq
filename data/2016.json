@@ -1,0 +1,307 @@
+{
+ "year": 2016,
+ "edition": "1ʳᵉ édition",
+ "dates": "26, 27 et 28 février 2016",
+ "lead": "La toute première édition : quinze films et trois apéros musicaux consacrés à la création musicale au cinéma, entre le Petit Théâtre de la Gare et le Cinéma Le Casino.",
+ "accent": "#9c2a8c",
+ "cover": "img/2016/couverture.jpg",
+ "days": [
+  {
+   "d": "Vendredi 26 février",
+   "rows": [
+    [
+     "18h",
+     "ptg",
+     "Ouverture du festival avec le film choisi par les lycéens : 8 Mile"
+    ],
+    [
+     "19h30",
+     "ptg",
+     "Apéro musical avec Bocasrisas, Trio Lindo, la Jambe en bois"
+    ],
+    [
+     "21h",
+     "ptg",
+     "Documentaire : Hommage à Bowie"
+    ],
+    [
+     "22h",
+     "ptg",
+     "Entracte musical"
+    ],
+    [
+     "23h",
+     "ptg",
+     "Documentaire : Hommage à Bowie, 2ᵉ partie"
+    ],
+    [
+     "21h",
+     "cas",
+     "À peine j'ouvre les yeux"
+    ]
+   ],
+   "note": "Restauration sous le chapiteau au Petit Théâtre"
+  },
+  {
+   "d": "Samedi 27 février",
+   "rows": [
+    [
+     "10h30",
+     "ptg",
+     "Crossing the Bridge"
+    ],
+    [
+     "14h15",
+     "ptg",
+     "Benda Bilili !"
+    ],
+    [
+     "16h",
+     "ptg",
+     "Smoothie, suivi d'un débat avec le réalisateur Jean-Henri Meunier"
+    ],
+    [
+     "19h30",
+     "ptg",
+     "Apéro musical avec Lady Spancer Quartet"
+    ],
+    [
+     "21h",
+     "ptg",
+     "20 Feet from Stardom"
+    ],
+    [
+     "10h30",
+     "cas",
+     "Chante ton bac d'abord"
+    ],
+    [
+     "14h15",
+     "cas",
+     "Chico et Rita"
+    ],
+    [
+     "21h",
+     "cas",
+     "Get On Up"
+    ]
+   ],
+   "note": "Restauration sous le chapiteau au Petit Théâtre, midi et soir"
+  },
+  {
+   "d": "Dimanche 28 février",
+   "rows": [
+    [
+     "10h30",
+     "ptg",
+     "Brasileirinho"
+    ],
+    [
+     "14h",
+     "ptg",
+     "Piano Forest"
+    ],
+    [
+     "16h30",
+     "ptg",
+     "Keep On Keepin' On"
+    ],
+    [
+     "19h",
+     "ptg",
+     "Apéro musical avec Vuelta a la fuente"
+    ],
+    [
+     "10h30",
+     "cas",
+     "Sugar Man"
+    ],
+    [
+     "14h30",
+     "cas",
+     "Whiplash"
+    ],
+    [
+     "16h30",
+     "cas",
+     "Amadeus"
+    ],
+    [
+     "21h",
+     "cas",
+     "Janis"
+    ]
+   ],
+   "note": "Restauration sous le chapiteau au Petit Théâtre, midi et soir"
+  }
+ ],
+ "films": [
+  {
+   "t": "8 Mile",
+   "m": "Film de Curtis Hanson 2002. Durée : 1h51 · Avec Eminem, Kim Basinger Mekhi Phifer, Brittany Murphy",
+   "p": "A Detroit, en 1995, Jimmy Smith vit mal la violence du monde qui l'entoure, ainsi que celle de sa mère, une alcoolique désabusée. Il a des rêves plein la tête, mais il lui manque encore les mots pour les exprimer. Sa vie d'adolescent se déroule entre banlieue blanche et quartiers noirs, le long de la ligne appelée « 8 Mile Road ». En dépit de tous ses efforts, Jimmy n'a jamais franchi cette barrière symbolique et continue d'accumuler les déboires familiaux, professionnels et sentimentaux. Un jour, il participe à une joute oratoire de rappeurs au cours de laquelle il doit faire face à Papa Doc, le chef de la bande des « Leaders du Monde libre ».",
+   "img": "img/2016/8mile.jpg",
+   "b": "le choix des lycéens",
+   "id": "8mile"
+  },
+  {
+   "t": "Chante ton bac d'abord",
+   "m": "Documentaire réalisé en 2014 par David André .Durée : 1h22",
+   "p": "À Boulogne-sur-Mer, une ville moyenne confrontée aujourd'hui à la désindustrialisation et à la précarité, Gaëlle, Rachelle, Caroline, Nicolas et Alex forment une inséparable et turbulente bande d'amis. Tandis qu'ils s'apprêtent à passer le bac, leur univers adolescent, auquel s'oppose celui de leurs parents, est porté par des « chansons du réel », de petites pages enchantées dans un monde désenchanté. Ce documentaire fait le pari d'émerveiller le réel avec des chansons et musiques originales, qui alternent avec la chronique douce-amère, à la fois grave et pleine d'humour, de cette fameuse année du bac…",
+   "img": "img/2016/chantetonbacdabord.jpg",
+   "id": "chantetonbacdabord"
+  },
+  {
+   "t": "À peine j'ouvre les yeux",
+   "m": "Drame réalisé en 2015 par Leyla Bouzid. Durée : 1h42 · Avec Baya Medhaffer, Younes Ferhi, Fethi Akkari …",
+   "p": "À Tunis, en 2010, Farah, qui vient d'obtenir une mention au baccalauréat, vit seule avec sa mère. Celle-ci voudrait qu'elle devienne médecin mais la jeune fille ne rêve que de musique. Avec son groupe de rock, elle prend des risques en chantant des paroles qui dressent un portrait peu flatteur des dirigeants du pays. Elle est un peu insouciante quand elle se produit, avec ses amis, dans un bar rempli d'hommes. Sa mère craint pour sa sécurité et la rappelle à l'ordre. Mais Farah est une rebelle. Un jour, Bohrène, son petit ami, arrive en retard à une répétition. La veille, il a été arrêté et brutalisé par la police…",
+   "img": "img/2016/apeinejouvrelesyeux.jpg",
+   "id": "apeinejouvrelesyeux"
+  },
+  {
+   "t": "Benda Bilili !",
+   "m": "Documentaire réalisé en 2010 par Renaud Barret · Durée : 1h25",
+   "p": "Staff Benda Bilili (Au-delà des apparences ») est un groupe de musiciens, stars du ghetto de Kinshasa, en République démocratique du Congo. Les artistes écument la ville. Cinq d'entre eux, paraplégiques, sont en fauteuils roulants customisés façon Mad Max, jouant sur des instruments faits de bric et de broc. Les premières répétitions, les doutes et quelques péripéties vont vite laisser la place à un franc succès, qui amènera le groupe à jouer dans les festivals du monde entier. Mais le véritable triomphe de ces huit hommes aura été de déjouer les pièges de la misère et de la rue et de trouver, dans la musique, la force d'espérer une vie meilleure.",
+   "img": "img/2016/bendabilili.jpg",
+   "id": "bendabilili"
+  },
+  {
+   "t": "Get On Up",
+   "m": "Fiction / biopic de Tate Taylor (2014). Durée : 2h19 · Avec Chadwick Boseman, Nelsan Ellis, Viola Davis",
+   "p": "Vous le connaissez sous de nombreux pseudonymes: « Monsieur dynamite », « Le parrain de la soul, « Le travailleur le plus acharné du show business ». Préparezvous à découvrir l'homme derrière la légende. Né dans une grande pauvreté en Caroline du Sud, au beau milieu de la grande dépression, en 1933, James Brown a survécu à une jeunesse émaillée d'abandon, d'abus sexuel, d'écoles de redressement et de prison. Personne ne lui a jamais appris les règles du jeu. Il était destiné à les briser. De son expérience de boxeur amateur ou de chanteur de rue, il a su canaliser chaque coup dur en un rythme qui se fit l'écho de sa rage de vivre. Il est devenu un des interprètes les plus influents qui marquèrent la scène soul ou funk, et l'artiste le plus samplé de l'histoire continue d'inspirer la plupart des artistes reconnus aujourd'hui.",
+   "img": "img/2016/getonup.jpg",
+   "id": "getonup"
+  },
+  {
+   "t": "Chico et Rita",
+   "m": "Film d'animation réalisé en 2010 par Fernando Trueba, Javier Mariscal . Durée : 1h30",
+   "p": "La Havane, 1948, Rita Martinez est une chanteuse de jazz à la voix envoûtante. Chico est un jeune pianiste qui fait la fête avec son ami Ramon au Tropicana. Alors qu'il remplace le pianiste malade, le jeune homme impressionne la belle chanteuse. Charmée, Rita se laisse séduire par Chico, qui passe la nuit avec elle. Mais au petit matin, le rêve se brise lorsque Juana, la petite amie de Chico, arrive. Le duo musical décide tout de même de passer un concours radiophonique et remporte un contrat avec l'Hôtel National. Là, Ron, un producteur américain, repère la jeune chanteuse et lui propose de le suivre à New York. Persuadée que Chico est amoureux de Juana, Rita accepte.",
+   "img": "img/2016/chicoetrita.jpg",
+   "id": "chicoetrita"
+  },
+  {
+   "t": "Brasileirinho",
+   "m": "Film documentaire de Mika Kaurismäki(BrésilFinlande, 2005) · Durée : 1h29",
+   "p": "Au Brésil, le choro est une musique instrumentale, cousine de la samba et du jazz, riche en histoires et en sons hypnotiques. Né vers 1870, il mixe et met en alchimie la musique européenne de salon, les rythmes africains et la mélancolie amérindienne. À entendre le Trio Madeira Brasil se dégage à la fois l'austérité d'une musique Renaissance jouée sur des luths d'époque et l'élan plus fougueux du jazz. l'émotion est présente dans « Brasileirinho » lorsque le guitariste Yamandu Costa, penché sur sa « guitare intelligente », fait chanter tout un théâtre ou encore quand é, vétéran du choro, présente sur scène deux gamins, trombone et trompette, incarnant la relève…",
+   "img": "img/2016/brasileirinho.jpg",
+   "id": "brasileirinho"
+  },
+  {
+   "t": "20 Feet from Stardom",
+   "m": "Documentaire de Morgan Neville 2013 . Durée : 1h27 · Avec Darlene Love, Lisa Fischer, Judith Hill",
+   "p": "Nous sommes des millions à connaître leurs voix, mais personne ne connaît leurs noms. Twenty Feet from Stardom raconte l'histoire secrète des choristes qui se cachent derrière les plus grands hits de la musique populaire. C'est une célébration de ces voix de l'ombre, de ces performances d'exception qui, au-delà de la lumière des projecteurs, du fond de la scène, apportent tellement à ces chansons que nous connaissons tous. Le film suit une demi-douzaine de ces chanteurs de talent à travers l'histoire de la musique. Chacun a sa propre expérience à partager, en marge de la gloire et des stars mondiales. Ils représentent des styles musicaux variés, illustrent des époques différentes, mais tous font partie de la grande famille des voix qui nous font vibrer. Leur tour est venu d'entrer dans la lumière…",
+   "img": "img/2016/20feetfromstardom.jpg",
+   "id": "20feetfromstardom"
+  },
+  {
+   "t": "Crossing the Bridge",
+   "m": "Documentaire de Fatih Akin (2005). 2005 Durée : 1h30 · Avec Alexander Hacke, Ahmed Ulug, Cem Yegul",
+   "p": "Alexander Hacke, musicien dans un groupe d'avant-garde allemand depuis plus de vingt ans, débarque à Istanbul pour composer la musique du film Head-on. Dans cette ville, il rencontre les membres d'un groupe néo-psychédélique, les Baba Zula. Lorsque leur bassiste les quitte, ils demandent à Alexander de la remplacer. Il accepte et essaie de capter la diversité musicale d'Istanbul pour l'intégrer à sa musique et la faire connaître au monde entier.",
+   "img": "img/2016/crossingthebridge.jpg",
+   "id": "crossingthebridge"
+  },
+  {
+   "t": "Sugar Man",
+   "m": "Documentaire de Malik Bendjelloul (2012). Durée : 1h26 · Avec Malik Bendjelloul, Sixto Diaz Rodriguez, Stephen Segerman",
+   "p": "Au début des années 70, Sixto Rodriguez enregistre deux albums sur un label de Motown. C'est un échec, à tel point qu'on raconte qu'il se serait suicidé sur scène. Plus personne n'entendit parler de Rodriguez. Sauf en Afrique du Sud où, sans qu'il le sache, son disque devint un symbole de la lutte contre l'Apartheid. Des années plus tard, deux fans du Cap partent à la recherche de “Sugar Man”. Ce qu'ils découvrent est une histoire faite de surprises, d'émotions et d'inspiration.",
+   "img": "img/2016/sugarman.jpg",
+   "id": "sugarman"
+  },
+  {
+   "t": "Smoothie",
+   "m": "Film écrit et réalisé par Jean-Henri Meunier, pour et avec Maurice Cullaz et ses « souls brothers » Durée : 1h20",
+   "p": "Maurice Cullaz est un homme présent en permanence là où la musique noire vibre ; là où la musique noire étonne, surprend et réchauffe. Il porte son cœur à son oreille, il est de ceux qui savent capter l'âme du musicien. Il traîne, infatigable, dans les lieux, les espaces, la nuit, et lorsque ça le prend, il nous invite.à son voyage, témoignage initiatique, avec les plus grands noms du Blues, du Gospel, du Jazz… et de toutes les musiques qui font trembler le cœur. Nous sommes alors les témoins privilégiés et comblés de la complicité qui les unit à Smoothie — surnom que Louis Armstrong donna à son copain Maurice — par-delà toutes les différences de culture, de couleur, de génération. Moments inédits de rencontres, de retrouvailles, de surprises, d'émotions, ce portrait, vivant et chaleureux, d'un homme de 80 ans à la personnalité attachante est aussi un hymne à la musique, à l'amitié et à l'amour.",
+   "img": "img/2016/smoothie.jpg",
+   "n": "Suivi d'un débat avec le réalisateur Jean-Henri Meunier.",
+   "id": "smoothie"
+  },
+  {
+   "t": "Whiplash",
+   "m": "Drame réalisé en 2014 par Damien Chazelle . Durée : 1h46 · Avec Miles Teller, JK Simmons, Melissa Benoist …",
+   "p": "À 19 ans, Andrew est déjà un virtuose de la batterie. Au conservatoire de Manhattan, il se donne les moyens de réussir dans le jazz. Il voudrait que le redoutable Terence Fletcher l'intègre dans son orchestre qui réunit les meilleurs éléments de l'école. Alors qu'il pense l'avoir séduit, le professeur tyrannique le rabaisse et l'humilie en public. Fletcher ne cesse de souffler le chaud et le froid, partisan de la violence psychologique. Son sadisme pèse sur la vie sentimentale du jeune homme qui commence une relation avec la jolie Nicole. Finalement batteur du groupe, il prend tous les risques pour arriver à temps à un concert…",
+   "img": "img/2016/whiplash.jpg",
+   "id": "whiplash"
+  },
+  {
+   "t": "Piano Forest",
+   "m": "Film d'animation réalisé en 2007 par Masayuki Kojima · Durée : 1h41",
+   "p": "Shuhei et Kaï ont beau avoir la passion du piano en commun, tout les sépare : la classe sociale et, surtout, l'approche de la musique. Le premier adolescent, issu d'une famille aisée et exigeante, est un besogneux, qui voit cet instrument comme un défi constant. L'autre ne marche qu'à l'instinct et ne voit que le côté ludique du piano. Alors qu'ils se promènent ensemble au coeur d'une forêt, les deux amis trouvent par hasard un piano magique. Malgré toute sa technique, Shuhei ne parvient à faire sortir un son alors que Kai fait des prouesses, apparemment sans effort.",
+   "img": "img/2016/pianoforest.jpg",
+   "id": "pianoforest"
+  },
+  {
+   "t": "Keep On Keepin' On",
+   "m": "Documentaire de Alan Hicks. Durée : 1h24 · Avec Justin Kauflin, Clark Terry",
+   "p": "« Keep On Keepin' On » est l'histoire de la rencontre entre la légende du jazz Clark Terry, âgé de 91 ans, et son élève Justin Kauflin. Ce jeune pianiste prodige, non-voyant, rêve de marcher sur les pas de son maître. Alors que Justin est invité à participer à une prestigieuse compétition, la santé de Clark Terry se dégrade. Les deux musiciens se retrouvent face à un immense challenge. Ce film est le portrait intime de deux hommes remarquables, un étudiant qui se bat contre sa singularité et son mentor qui lutte pour sa survie.",
+   "img": "img/2016/keeponkeepinon.jpg",
+   "id": "keeponkeepinon"
+  },
+  {
+   "t": "Amadeus",
+   "m": "Drame réalisé en 1984 par Milos Forman. Durée : 1h53 · Avec Tom Hulce, Douglas Seale, Kenneth McMillan",
+   "p": "1823. Se sentant responsable de la mort de Mozart trente ans plus tôt, Antonio Salieri tente de se suicider. incarcéré, il se confie à un prêtre. Tout débuta lorsque Salieri entendit parler de Mozart pour la première fois. Il était alors compositeur officiel de la cour de Vienne et décida de le rencontrer à Salzbourg. Salieri découvrit ce jeune musicien, adolescent paillard et scatologique, dont le comportement, qu'il jugeait hautement révoltant, tranchait singulièrement avec sa musique et son indéniable talent artistique. Salieri comprit rapidement que ce jeune-surdoué arrogant constituait une réelle menace. Bien qu'admiratif du génie de Mozart, il tenta par tous les moyens de l'évincer…",
+   "img": "img/2016/amadeus.jpg",
+   "id": "amadeus"
+  },
+  {
+   "t": "Janis",
+   "m": "Documentaire réalisé en 2015 par Amy Berg. Durée : 1h43",
+   "p": "On l'a qualifiée de nouvelle Aretha Franklin. Janis Joplin était surtout elle-même : une artiste écorchée vive. Vilain petit canard au lycée, elle aurait voulu être jolie et plaire aux garçons. Elle intègre une chorale dont elle se fait renvoyer : trop rebelle. À l'image de son parcours dans la musique. Elle quitte le Texas où elle étouffe pour aller à San Francisco, ville où les talents et les idées peuvent s'exprimer. Elle y rencontre son premier groupe avec lequel elle connaît ses premiers succès. Le festival pop de Monterey est un tournant et lui permet d'accéder à la célébrité. Une gloire qu'elle recherchait mais qui fragilise une femme ambitieuse mais vulnérable.",
+   "img": "img/2016/janis.jpg",
+   "id": "janis"
+  }
+ ],
+ "music": [
+  {
+   "t": "Bocasrisas, Trio Lindo, la Jambe en bois",
+   "w": "Vendredi 26 février, 19h30 · Petit Théâtre de la Gare",
+   "p": "Apéro musical d'ouverture.",
+   "id": "bocasrisastriolindolajambeenbois"
+  },
+  {
+   "t": "Lady Spancer Quartet",
+   "w": "Samedi 27 février, 19h30 · Petit Théâtre de la Gare",
+   "img": "img/2016/ladyspancerquartet.jpg",
+   "p": "Né de la rencontre fortuite mais inévitable entre la plaine et la montagne, LADY SPANCER Quartet revisite les standards du jazz Manouche, mais pas que, au gré des envies des quatre larrons, avec le souci permanent du swing et le soin d'arrangements concoctés dans la bonne humeur, lors des rencontres gastronomusicamicales qui se succèdent dans le laboratoire d'altitude qui leur sert de repaire. Leur seule ambition : prendre du plaisir à jouer ensemble et le partager avec le plus grand nombre.",
+   "id": "ladyspancerquartet"
+  },
+  {
+   "t": "Vuelta a la fuente",
+   "w": "Dimanche 28 février, 19h · Petit Théâtre de la Gare",
+   "img": "img/2016/vueltaalafuente.jpg",
+   "c": "Claire Gimatt : chant · José Manuel Gonzalez Diaz : chant · Alain « Alanito » Fourtine : guitare",
+   "p": "À la fontaine, il y a des artistes comme la paquera de Jerez ! Alanito invite des artistes pour que nous sentions le vent du duende le plus pur du cante jondo !",
+   "id": "vueltaalafuente"
+  }
+ ],
+ "texts": [
+  {
+   "t": "Le mot du maire",
+   "p": [
+    "Le premier festival CINEZIQ qui se déroulera à ARGELES-GAZOST du 26 au 28 février vient s'ajouter et prendre toute sa place dans le calendrier des manifestations proposées tout au long de l'année dans notre ville.",
+    "Ce festival du cinéma et musique de film, dédié à la rencontre magique entre la musique et le 7\"° art, va connaître sans aucun doute un franc succès pour sa 1ʳᵉ édition.",
+    "Je tiens à remercier toute l'équipe de CINEZIQ pour la création de ce festival qui va nous faire vibrer au diapason de la réunion de deux arts.",
+    "Je souhaite un plein succès à ce 1ᵉʳ festival Musique et Cinéma.",
+    "Dominique ROUX, maire d'ARGELES-GAZOST."
+   ],
+   "s": ""
+  },
+  {
+   "t": "Le mot du collectif Cinéziq",
+   "p": [
+    "La première édition du festival CINEZIQ est dédiée à la création musicale au cinéma.",
+    "La musique a toujours accompagné les films. Dès les premières projections, un musicien dans l'obscurité de la salle jouait du sortilège qu'exerce la musique quand on l'associe à des images animées. Le cinéma sonore qui succède au cinéma muet amplifie le rôle de la musique. Qui ne se souvient des bandes son d'Apocalypse now, Barry Lindon, 2001 l'Odyssée de l'espace, The wall, des compositeurs Sergio Leone, Bernard Herrmann, Nino Rota, etc. ?",
+    "Mais la musique ne fait pas qu'accompagner les films, elle peut en être le sujet, faire partie de l'histoire. Les musiciens ne sont plus dans la fosse d'orchestre ou cachés dans la bande son, mais sur l'écran. On les voit jouer de leurs instruments à pleine bouche, faire virevolter leurs mains agiles sur les touches et les cordes. C'est le pouvoir du cinéma de restituer indéfiniment en images et en sons ces moments où des artistes font jaillir les sonorités qu'eux seuls savent créer.",
+    "C'est de cette création musicale que s'empare CINEZIQ : montrer la musique en train de s'accomplir Que ce soit celle d'un Mozart ou d'un Clark Terry.",
+    "Le cinéma réussit-il à dévoiler les mystères des mécanismes de l'inspiration quand il montre un Mozart moribond dicter les dernières notes du Requiem à Salieri ? C'est avant tout une histoire d'émotions.",
+    "La création s'entend ici par ce « plus » indicible que chaque musicien trouve en lui et traduit dans une interprétation qui lui est propre. Quel lien entre « Piano Forest » et « Keep on keepin'on », si ce n'est la recherche de cette originalité intérieure, celle qui fait qu'on reconnaît l'interprète sans même le voir ?",
+    "Quinze films en un week-end c'est beaucoup dans un temps si court et c'est peu si l'on considère le nombre des films réalisés sur ce thème. Une dizaine d'amateurs les ont choisis à l'issue de plusieurs séances passionnées. Nous espérons que nos sensibilités différentes toucheront les vôtres.",
+    "Pour réaliser ce festival, des valléens, des associations (Ecran Voyageur, Impact) ont créé CINEZIQ. Seule la création de ce collectif pouvait permettre de concrétiser un tel projet.",
+    "C'est l'envie de vivre cette expérience qui réunit les animateurs de CINEZIQ.",
+    "C'est aussi le soutien des institutions et des professionnels qui a rendu possible cette première édition du Festival. Nous les en remercions."
+   ],
+   "s": "Le collectif Cinéziq"
+  }
+ ],
+ "contact": "13 route de l'Aubisque, 65400 Argelès-Gazost · cineziq@gmail.com · Tél. 06 72 96 39 26"
+}

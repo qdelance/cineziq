@@ -1,0 +1,383 @@
+{
+ "year": 2024,
+ "edition": "9ᵉ édition",
+ "dates": "2, 3 et 4 février 2024",
+ "lead": "Neuvième édition : Gosses de Tokyo d'Ozu en ciné-concert, une large place aux documentaires, et un court métrage réalisé par les adolescents de l'Espace Jeunes.",
+ "accent": "#b86f00",
+ "cover": "img/2024/couverture.jpg",
+ "days": [
+  {
+   "d": "Vendredi 2 février",
+   "rows": [
+    [
+     "18h30",
+     "cha",
+     "Apéro mix musical"
+    ],
+    [
+     "20h",
+     "cas",
+     "Ciné-concert : Gosses de Tokyo"
+    ],
+    [
+     "20h",
+     "ptg",
+     "Inu-Oh"
+    ],
+    [
+     "22h",
+     "ptg",
+     "Concert avec TRUCS"
+    ]
+   ],
+   "note": "Restauration sur place le soir"
+  },
+  {
+   "d": "Samedi 3 février",
+   "rows": [
+    [
+     "11h",
+     "cas",
+     "Le Grand Bal"
+    ],
+    [
+     "11h",
+     "ptg",
+     "Hallelujah, les mots de Leonard Cohen"
+    ],
+    [
+     "14h",
+     "cas",
+     "Ernest et Célestine, le voyage en Charabie"
+    ],
+    [
+     "14h",
+     "ptg",
+     "Brigitte Fontaine, réveiller les vivants"
+    ],
+    [
+     "15h30",
+     "cas",
+     "La Grande Magie"
+    ],
+    [
+     "15h30",
+     "ptg",
+     "Rachid Taha, rockeur sans frontières (en présence du réalisateur, sous réserve)"
+    ],
+    [
+     "17h30",
+     "cas",
+     "Summertime"
+    ],
+    [
+     "17h30",
+     "ptg",
+     "Dans tes yeux, je vois mon pays (en présence du réalisateur)"
+    ],
+    [
+     "18h30",
+     "cha",
+     "Scène musicale locale"
+    ],
+    [
+     "20h30",
+     "cas",
+     "Divertimento"
+    ],
+    [
+     "20h30",
+     "ptg",
+     "Chasseuse de sons"
+    ],
+    [
+     "22h",
+     "cha",
+     "Concert avec La Fanfare de l'ours"
+    ]
+   ],
+   "note": "Restauration sur place midi et soir"
+  },
+  {
+   "d": "Dimanche 4 février",
+   "rows": [
+    [
+     "11h",
+     "cas",
+     "Cesária Évora, la diva aux pieds nus"
+    ],
+    [
+     "11h",
+     "ptg",
+     "The Girls in the Band"
+    ],
+    [
+     "14h",
+     "cas",
+     "Il Boemo"
+    ],
+    [
+     "14h",
+     "ptg",
+     "Ciné-concert : Gosses de Tokyo"
+    ],
+    [
+     "17h",
+     "cas",
+     "Moonage Daydream"
+    ],
+    [
+     "17h",
+     "ptg",
+     "Nothing Compares"
+    ],
+    [
+     "20h30",
+     "ptg",
+     "Concert avec Ougarit"
+    ]
+   ],
+   "note": "Restauration sur place midi et soir · Amène ton gobelet !"
+  }
+ ],
+ "films": [
+  {
+   "t": "Gosses de Tokyo",
+   "img": "img/2024/gossesdetokyo.jpg",
+   "b": "ciné-concert",
+   "m": "Film muet / Japon / 1932 / 1h40 · Réalisé par Yasujirō Ozu",
+   "w": "ven 02 fév 20h00 Cinéma le Casino / dim 04 fév 14h00 Petit Théâtre de la Gare",
+   "p": [
+    "Les enfants d'un employé de bureau entament une grève de la faim le jour où ils découvrent que leur père se conduit en véritable laquais devant son patron afin d'être bien vu.",
+    "Comédie enchanteresse de Yasujirô Ozu, Gosses de Tokyo contient en germe des thèmes qui irrigueront l'œuvre du cinéaste. Dernier film muet du réalisateur, Gosses de Tokyo frappe par sa maîtrise du burlesque mêlée à un sens aigu de l'observation."
+   ],
+   "c": "Mise en musique par Charlène Moura (saxophone, voix et objets sonores), Marek Kastelnik (piano), Fabien Duscombs (batterie), Sébastien « Bakus » Bacquias (contrebasse)",
+   "n": "Le ciné-concert sera précédé du court métrage « Alice au pays de Cinéziq ».",
+   "id": "gossesdetokyo"
+  },
+  {
+   "t": "Alice au pays de Cinéziq",
+   "img": "img/2024/aliceaupaysdecineziq.jpg",
+   "b": "fait par les jeunes",
+   "m": "Fiction / France / 2023 / court métrage, 8 min 30 · Réalisé avec les jeunes de l'Espace Jeunes d'Argelès-Gazost",
+   "p": "Tout à coup Alice et ses amis perdent toute connexion sur leur téléphone. Comment la retrouver ? En osant traverser le miroir avec l'aide de l'Esprit de Cinéziq…",
+   "id": "aliceaupaysdecineziq"
+  },
+  {
+   "t": "Divertimento",
+   "m": "Fiction / France / 2023 / 1h55 · Réalisé par Marie-Castille Mention-Schaar · avec Oulaya Amamra, Lina El Arabi, Niels Arestrup",
+   "w": "sam 03 fév 20h30 Cinéma le Casino",
+   "p": [
+    "À 17 ans, Zahia Ziouani rêve de devenir cheffe d'orchestre. Sa sœur jumelle, Fettouma, violoncelliste professionnelle. Bercées depuis leur plus tendre enfance par la musique symphonique classique, elles souhaitent à leur tour la rendre accessible à tous et dans tous les territoires. Alors comment peut-on accomplir ces rêves si ambitieux en 1995 quand on est une femme, d'origine algérienne et qu'on vient de Seine-Saint-Denis ? Ce film sera précédé du court-métrage « Alice au Pays de Cineziq »"
+   ],
+   "img": "img/2024/divertimento.jpg",
+   "b": "film des collégiens",
+   "id": "divertimento"
+  },
+  {
+   "t": "Summertime",
+   "m": "Fiction / États-Unis/ 2021/ 1h35 · Réalisé par Carlos Lopez Estrada · avec Tyris Winter, Marquesha Babers, Maia Mayor",
+   "p": [
+    "Les vies de 25 jeunes habitants de Los Angeles s'entrecroisent pendant une chaude journée d'été. Ce film sera précédé du court-métrage « Alice au Pays de Cineziq »"
+   ],
+   "img": "img/2024/summertime.jpg",
+   "b": "film des lycéens",
+   "id": "summertime"
+  },
+  {
+   "t": "Brigitte Fontaine, réveiller les vivants",
+   "m": "Documentaire / France / 2023 / 54 mn · Réalisé par Benoit Mouchart, Yann Orhan, Aurélien Guégan",
+   "w": "sam 03 fév 14h00 Petit Théâtre de la Gare",
+   "p": [
+    "Dés le début des années ‘60, Brigitte Fontaine écrit ses propres textes, chose rare pour une femme à cette époque. Son œuvre iconoclaste, toujours vivante et en mouvement, va nourrir l'admiration et suscitera de nombreuses collaborations : Daho, Arthur H, Grace Jones… Sans oublier la complicité de son compagnon de vie Areski Belkacem.Brigitte Fontaine, se raconte elle-même, toujours très vive et inspirée, tout au long de ce documentaire."
+   ],
+   "img": "img/2024/brigittefontainereveillerlesvivants.jpg",
+   "id": "brigittefontainereveillerlesvivants"
+  },
+  {
+   "t": "Moonage Daydream",
+   "m": "Documentaire / États-Unis, Allemagne / 2022 / 2h20 · Réalisé par Brett Morgen",
+   "w": "dim 04 fév 17h00 Cinéma le Casino",
+   "p": [
+    "Moonage Daydream offre un éclairage sur le génie qu'était David Bowie, l'un des artistes les plus prolifiques et les plus marquants de notre époque. Ce documentaire est une odyssée cinématographique à travers l'œuvre créative et musicale de David Bowie."
+   ],
+   "img": "img/2024/moonagedaydream.jpg",
+   "id": "moonagedaydream"
+  },
+  {
+   "t": "The Girls in the Band",
+   "m": "Documentaire / États-Unis/ 2010 / 1h21 · Réalisé par Judy Chaikin",
+   "w": "dim 04 fév 11h00 Petit Théâtre de la Gare",
+   "p": [
+    "Dans les années 1930 et 1940, des centaines de femmes musiciennes ont fait le tour des Etats- Unis dans des All-Girl Bands très glamours, tandis que d'autres jouaient côte à côte avec leurs homologues masculins. Pourtant, au milieu des années 50, les musiciennes de jazz avaient littéralement disparu de leurs lieux de travail, leurs noms, leurs contributions à la musique furent complètement oubliés. The Girls In the Band raconte leurs histoires poignantes et inédites de la fin des années 30 à nos jours."
+   ],
+   "img": "img/2024/thegirlsintheband.jpg",
+   "id": "thegirlsintheband"
+  },
+  {
+   "t": "Dans tes yeux, je vois mon pays",
+   "m": "Documentaire / France / Maroc / 2019 / 1h15 · Réalisé par Kamal Hachkar",
+   "w": "sam 03 fév 17h30 Petit Théâtre de la Gare",
+   "p": [
+    "Israéliens d'origine marocaine, les musiciens Neta Elkayam et Amit Haï Cohen explorent et revisitent en musique leur héritage judéo-marocain. À la scène comme dans la vie, ils explorent cette dualité identitaire, comme pour réparer les blessures de l'exil vécues par leurs parents.",
+    "Le film les suit durant un voyage au Maroc, jalonné de rencontres musicales, qui va transformer leur perception de ce qu'ils sont et de ce qu'ils veulent devenir. Se dessine alors le rêve de recréer des ponts avec le pays de leurs ancêtres."
+   ],
+   "n": "En présence du réalisateur Kamal Hachkar.",
+   "img": "img/2024/danstesyeuxjevoismonpays.jpg",
+   "id": "danstesyeuxjevoismonpays"
+  },
+  {
+   "t": "Chasseuse de sons",
+   "m": "Documentaire / Canada / 2022 / 1h30 · Réalisé par Tanya Tagaq, Chelsea McMullan",
+   "w": "sam 03 fév 20h30 Petit Théâtre de la Gare",
+   "p": [
+    "L'expérience immersive de Chasseuse de son convoque une musique et des images viscérales portées par l'interprète de chant guttural et figure d'avant-garde inuite Tanya Tagaq. Créé en collaboration avec Chelsea McMullan, cinéaste aux œuvres primées, ce documentaire examine la transformation sonore qu'exécute la chanteuse, sans pour autant s'éloigner des questions entourant les méfaits de la colonisation, la liberté naturelle et l'histoire du Canada."
+   ],
+   "img": "img/2024/chasseusedesons.jpg",
+   "id": "chasseusedesons"
+  },
+  {
+   "t": "Rachid Taha, rockeur sans frontières",
+   "m": "Documentaire / France / 2023 / 55 mn · Réalisé par Thierry Guedj",
+   "w": "sam 03 fév 15h30 Petit Théâtre de la Gare",
+   "p": [
+    "Déboulant sur la scène rock française des années 1980 avec une reprise d'un célèbre titre de Charles Trenet, « Douce France », dont il livre une version à l'ironie mordante, Rachid Taha a incarné pendant plus de 30 ans une musique métissée et euphorisante. Affirmant son identité d'enfant de l'immigration avec une énergie punk, il est resté rebelle à tous les déterminismes, déjouant les assignations. Libre penseur, le rockeur a tenu une place essentielle dans la vie musicale et politique française."
+   ],
+   "n": "En présence du réalisateur Thierry Guedj (sous réserve).",
+   "img": "img/2024/rachidtaharockeursansfrontieres.jpg",
+   "id": "rachidtaharockeursansfrontieres"
+  },
+  {
+   "t": "Hallelujah, les mots de Leonard Cohen",
+   "m": "Documentaire / États-Unis/ 2022/ 1h58 · Réalisé par Daniel Geller, Dayna Goldfine · avec Leonard Cohen, Bob Dylan, Jeff Buckley",
+   "w": "sam 03 fév 11h00 Petit Théâtre de la Gare",
+   "p": [
+    "Il a créé une des chansons les plus mythiques de l'histoire. À la fin des années 60, Leonard Cohen signe, comme Bob Dylan, chez Columbia, et devient une légende. Mais sa carrière prendra un tournant inattendu. Découvrez l'histoire qui l'amènera à se reconstruire et à s'affirmer comme l'un des artistes les plus importants de notre époque. Une inoubliable balade à travers la chanson qui a marqué nos vies."
+   ],
+   "img": "img/2024/hallelujahlesmotsdeleonardcohen.jpg",
+   "id": "hallelujahlesmotsdeleonardcohen"
+  },
+  {
+   "t": "Le Grand Bal",
+   "m": "Documentaire / France/2022/ 1h40 · Réalisé par Lætitia Carton",
+   "p": [
+    "C'est l'histoire d'un bal. D'un grand bal. Chaque été, plus de deux mille personnes affluent de toute l'Europe dans un coin de campagne française. Pendant 7 jours et 8 nuits, ils dansent encore et encore, perdent la notion du temps, bravent leur fatigue et transcendent leurs corps. Ça tourne, ça rit, ça virevolte, ça pleure, ça chante. Et la vie pulse."
+   ],
+   "img": "img/2024/legrandbal.jpg",
+   "id": "legrandbal"
+  },
+  {
+   "t": "La Grande Magie",
+   "m": "Fiction / France / 2023 / 1h50 · Réalisé par Noémie Lvovsky · avec Denis Podalydès, Sergi López, Noémie Lvovsky",
+   "w": "sam 03 fév 15h30 Cinéma le Casino",
+   "p": "France, les années 20. Dans un hôtel au bord de la mer, un spectacle de magie distrait les clients désœuvrés. Marta, une jeune femme malheureuse avec son mari jaloux, accepte de participer à un numéro de disparition et en profite pour disparaître pour de bon.",
+   "id": "lagrandemagie"
+  },
+  {
+   "t": "Nothing Compares",
+   "m": "Documentaire / Grande Bretagne / 2022 / 1h37 · Réalisé par Kathryn Ferguson",
+   "w": "dim 04 fév 17h00 Petit Théâtre de la Gare",
+   "p": [
+    "L'histoire de l'ascension phénoménale de Sinéad O'Connor vers la célébrité mondiale et la façon dont sa personnalité emblématique a entraîné son exclusion du courant pop. En se focalisant sur ses paroles et ses actions prophétiques de 1987 à 1993, et à travers un regard féministe contemporain, « Nothing Compares » se penche sur l'héritage de cette pionnière intrépide."
+   ],
+   "img": "img/2024/nothingcompares.jpg",
+   "id": "nothingcompares"
+  },
+  {
+   "t": "Il Boemo",
+   "m": "Fiction / Tchéquie, Slovaquie, Italie / 2023 / 2h20 · Réalisé par Petr Vaclav · avec Vojtěch Dyk, Barbara Ronchi, Elena Radonicich",
+   "w": "dim 04 fév 14h00 Cinéma le Casino",
+   "p": [
+    "1764. Dans une Venise libertine, le musicien et compositeur Josef Mysliveček, surnommé « Il Boemo », ne parvient pas à percer malgré son talent. Sa liaison avec une femme de la cour lui permet d'accéder à son rêve et de composer un opéra. Dès lors sa renommée grandit, mais jusqu'où ira-t-il ?"
+   ],
+   "img": "img/2024/ilboemo.jpg",
+   "id": "ilboemo"
+  },
+  {
+   "t": "Inu-Oh",
+   "m": "Animation/ Japon/2022/ 1h38 · Réalisé par Masaaki Yuasa · avec Rémi Caillebot, Avu-chan, Maxime Donnay",
+   "w": "ven 02 fév 20h00 Petit Théâtre de la Gare",
+   "p": [
+    "Inu-oh, créature maudite, est né avec une particularité physique l'obligeant à cacher chaque parcelle de son corps. Sa vie de paria solitaire change lorsqu'il rencontre Tomona, un joueur de Biwa aveugle. Ensemble, ils créent un duo singulier qui fascine les foules …"
+   ],
+   "img": "img/2024/inuoh.jpg",
+   "id": "inuoh"
+  },
+  {
+   "t": "Ernest et Célestine, le voyage en Charabie",
+   "m": "Animation / 2022 / 1h21 · Réalisé par Julien Chheng, Jean-Christophe Roger",
+   "w": "sam 03 fév 14h00 Cinéma le Casino",
+   "p": [],
+   "img": "img/2024/ernestetcelestinelevoyageencharabie.jpg",
+   "id": "ernestetcelestinelevoyageencharabie"
+  },
+  {
+   "t": "Cesária Évora, la diva aux pieds nus",
+   "m": "Documentaire / 2023 / 1h34 · Réalisé par Ana Sofia Fonseca",
+   "w": "dim 04 fév 11h00 Cinéma le Casino",
+   "p": [
+    "Ceséria Évora chante son titre Sodade en 1992, la faisant reconnaître internationalement à 51 ans. Longtemps simple chanteuse de bar au Cap-Vert, la légende que l'on connaît n'a pas toujours connu la gloire mais plutôt la pauvreté. Femme profondément libre, généreuse et bien entourée, la “Diva aux pieds nus” a su finalement faire briller sa musique à travers le monde tout en restant fidèle à son Cap-Vert, qui la consacre reine de la Morna et reine des coeurs. CASINO ju  LE GRAND BAL un  ERNEST ET CÉLESTINE, VOYI ET LA GRANDE MAGIE SAMEDI 03/02 nv  SUMMERTIME ET DIVERTIMENTO"
+   ],
+   "img": "img/2024/cesariaevoraladivaauxpiedsnus.jpg",
+   "id": "cesariaevoraladivaauxpiedsnus"
+  }
+ ],
+ "music": [
+  {
+   "t": "TRUCS",
+   "img": "img/2024/trucs.jpg",
+   "w": "Vendredi 2 février, 22h · Petit Théâtre de la Gare",
+   "p": "Les sonnailles que portent les bêtes d'un même troupeau autour de leur cou sont accordées entre elles. Cela pourrait s'apparenter à un tintamarre, il en découle une entité sonore très singulière permettant au berger de reconnaître son bétail dans les montagnes au son qu'il produit. Les sonnailles sont choisies et organisées entre elles pour créer un orchestre vivant. Ce sont ces objets à la fois culturels et patrimoniaux, qu'ont choisi Alexis Toussaint & Romain Colautti (batteur & bassiste du groupe Artüs) d'explorer dans TRUCS. Ils en exploitent la musicalité sans en oublier la portée symbolique.",
+   "c": "Alexis Toussaint et Romain Colautti : duo batterie, percussions et sonnailles",
+   "id": "trucs"
+  },
+  {
+   "t": "Scène musicale",
+   "img": "img/2024/scenemusicale.jpg",
+   "w": "Samedi 3 février, 18h30 · Chapiteau",
+   "p": "Essaie la scène (scène ouverte Chez Pierrot à Arcizans-Avant un dimanche par mois) se délocalise à Argelès-Gazost sous le chapiteau de Cineziq. Comme l'an dernier, rendez-vous est donné à des groupes locaux qui viendront nous ambiancer à l'heure de l'apéro.",
+   "id": "scenemusicale"
+  },
+  {
+   "t": "La Fanfare de l'ours",
+   "img": "img/2024/lafanfaredelours.jpg",
+   "w": "Samedi 3 février, 22h · Chapiteau",
+   "p": "La fanfare de l'ours n'hiberne jamais. Depuis sa tanière mal chauffée, gardienne du groove des montagnes pyrénées, elle pointe son bout de museau, danse sur ses deux pattes et se montre partout où on l'invite à jouer. Maraudeuse et mal léchée, elle grogne ses cuivres pour tous les événements de la vie et de l'au-delà. Baptêmes païens, mariages paillards, enterrements mécréants, joyeux divorces, luttes sociales perdues d'avance, fiestas villageoises, carnavals et transhumances, l'ours fanfaronne son vaudou afro-latino-balkan-funk sous toutes les constellations.",
+   "id": "lafanfaredelours"
+  },
+  {
+   "t": "Ougarit",
+   "img": "img/2024/ougarit.jpg",
+   "w": "Dimanche 4 février, 20h30 · Petit Théâtre de la Gare",
+   "p": [
+    "Ougarit est un duo Jazz qui s'approprie de surprenantes mélodies écrites il y a plus de 2000 ans en Grèce, en Egypte et en Mésopotamie.",
+    "À travers l'improvisation, s'établit un dialogue, un aller retour utilisant des instruments actuels et des arrangements modernes. Les concerts d'Ougarit sont ponctués d'échanges avec le public, de commentaires et d'anecdotes sur l'histoire de ces mélodies."
+   ],
+   "c": "Alain Angeli : saxophone · Cyrille Marche : basse acoustique",
+   "id": "ougarit"
+  }
+ ],
+ "texts": [
+  {
+   "t": "Édito",
+   "p": [
+    "Une bonne quinzaine de films constitue le pactole que souhaite partager CINEZIQ cette année. À part quelques-uns, la plupart de ces films n'auraient jamais été projetés à Argelès-Gazost car ils ont été peu distribués. C'est notre plaisir de vous les proposer. Ce programme résulte d'une lente maturation de plusieurs mois au cours desquels une équipe étoffée d'une douzaine de membres prospecte, partage, s'émeut, discute, bataille. Ce travail de sélection permet d'éprouver l'altérité dans la réception. Une personne seule ne peut imposer un film, mais une minorité enthousiaste dans le groupe, oui. Pour proposer une quinzaine de films, il faut bien en avoir vu une soixantaine. C'est tous les ans ainsi. Au fur et à mesure des années, le regard évolue, se modifie. Pour cette 9ème édition, nous avons sélectionné quelques documentaires qui n'auraient jamais été élus dans les premières années du festival, tant ils bousculent les codes établis. Nous n'hésitons plus à proposer davantage de films documentaires si la récolte de films de fiction n'est pas de qualité suffisante. Aujourd'hui plus personne ne pense que le cinéma documentaire représente un sous-cinéma. Sans ciné-concert CINEZIQ ne serait pas ce qu'il est. Pas si simple de trouver une équipe de musiciens prêts à relever le défi de composer un accompagnement musical original pour un grand film muet. Chapeau bas pour le quatuor qui s'est lancé dans l'accompagnement de « Gosses de Tokyo » du grand maître japonais OZU. Nombre de collégiens auront l'occasion de rencontrer les musiciens pendant leur résidence au Petit Théâtre de la Gare, avant l'ouverture du festival. Un précieux moment au cours duquel les élèves peuvent assister au travail en cours et échanger avec les artistes. Au-delà des actions auprès des scolaires menées chaque année et qui touchent de plus en plus d'élèves, CINEZIQ est à l'origine du court métrage « Alice au pays de CINEZIQ » qui sera présenté à l'ouverture du festival. Réalisé par huit adolescents de l'Espace Jeunes d'Argelès-Gazost encadrés par des intervenants professionnels, ce film inaugure la collaboration entre l'Espace Jeunes et CINEZIQ.",
+    "La programmation musicale sera cette année à plumes et à poils, à cloches et à cordes, convoquant tour à tour l'histoire et la tradition. TRUCS revisite la mélodie des transhumances pendant que la Fanfare de l'Ours nous ambiance au son des cuivres et percussions. Quant à Ougarit, ce duo nous invite à un voyage spatio-temporel aux origines de la musique. Cette année encore, il y aura scène ouverte aux groupes locaux. Voilà de quoi réjouir nos tympans.",
+    "Quant aux papilles elles seront régalées entre autres par Cynthia, Ben et Edwards bien connus des arpenteurs de marchés pyrénéens et autres amateurs de nourriture conviviale.",
+    "Comme chaque année, il n'y aurait pas de nouvelle édition sans les soutiens accordés par la Mairie d'Argelès-Gazost (qu'elle soit ici remerciée chaleureusement), le Conseil Départemental, le Conseil Régional, le FDVA, le Parvis Scène Nationale, la Communauté des Communes, les mécènes et tous les bénévoles.",
+    "Nous remercions également le Petit Théâtre de la Gare, le cinéma Le Casino, structures sans lesquelles le festival ne pourrait se tenir.",
+    "Et vive le festival 2024 "
+   ]
+  },
+  {
+   "t": "Les actions d'éducation à l'image",
+   "p": [
+    "Ils s'appellent Yunes, Enea, Romane, Gabriel, Ewena, Noam, Naëlle, Pema.",
+    "Ils fréquentent l'Espace Jeunes d'Argelès-Gazost qui tient son repaire dans les anciens locaux de la gare. Ils se sont inscrits au projet cinéma qui leur a été proposé : faire un court métrage pour la 9ᵉ édition de Cineziq. Mais pas n'importe quel court ! Un film muet en noir et blanc qui parle de musique sans parole ! Et la musique alors ? Celle que leur offre le groupe « L'Oiseau Ravage » en charge du ciné-concert de 2024. Un beau cadeau qui démarre le processus de réalisation à l'envers. La musique sollicite l'imagination. Une histoire naît à partir des différentes atmosphères du morceau choisi. Après, ce n'est plus qu'écriture du scénario, tournage, montage. Pour les guider : deux intervenants cinéma et théâtre prodiguent les bons conseils. Le tournage a lieu durant la première semaine des vacances de la Toussaint. Le film sera présenté à l'ouverture du festival : on y fait la rencontre du génie qui veille sur Cineziq !",
+    "Pour autant les collégiens de Pierrefitte-Nestalas et les lycéens d'Argelès-Gazost ne sont pas oubliés. Depuis plusieurs années Cineziq propose des interventions dans ces deux établissements. Trois films de la programmation à venir sont projetés et les élèves choisissent celui qui leur plait le plus. Expérience de la réception en commun, discussions à propos des thèmes abordés, éléments d'analyse filmique font partie de ces moments riches qu'animent des bénévoles de l'association.",
+    "En fin de cycle les élèves rencontrent les musiciens du ciné concert en résidence au Petit Théâtre. Une chance pour les jeunes d'échanger avec les musiciens sur leurs conceptions d'accompagnement d'un film. Les films muets retrouvent une seconde vie."
+   ]
+  }
+ ],
+ "contact": "13 route de l'Aubisque, 65400 Argelès-Gazost · cineziq@gmail.com · www.cineziq.com · Tél. 07 81 35 21 65"
+}

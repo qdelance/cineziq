@@ -1,0 +1,480 @@
+{
+ "year": 2020,
+ "edition": "5ᵉ édition",
+ "dates": "21, 22 et 23 février 2020",
+ "lead": "Une cinquième édition au féminin : réalisatrices, actrices et musiciennes, deux pionnières du muet en ciné-concert et un nouveau chapiteau, plus grand, dans le parc thermal.",
+ "accent": "#23845a",
+ "cover": "img/2020/couverture.jpg",
+ "days": [
+  {
+   "d": "Jeudi 16 janvier",
+   "rows": [
+    [
+     "20h30",
+     "Cinéma de Cauterets",
+     "Wild Rose (partenariat Cinéziq)"
+    ]
+   ]
+  },
+  {
+   "d": "Vendredi 21 février",
+   "rows": [
+    [
+     "19h",
+     "cha",
+     "Apéro-concert avec Got Weh !"
+    ],
+    [
+     "20h30",
+     "cas",
+     "Ciné-concert : La Cigarette"
+    ],
+    [
+     "20h30",
+     "ptg",
+     "Sonita, film des collégiens"
+    ]
+   ],
+   "note": "Restauration sous le chapiteau de 18h30 à 21h"
+  },
+  {
+   "d": "Samedi 22 février",
+   "rows": [
+    [
+     "11h",
+     "ptg",
+     "Sonate pour Roos"
+    ],
+    [
+     "14h30",
+     "cas",
+     "Wild Rose"
+    ],
+    [
+     "14h30",
+     "ptg",
+     "Joséphine Baker, accompagné par Ilana Navarro, réalisatrice"
+    ],
+    [
+     "14h30",
+     "Salle de la Terrasse",
+     "Pachamama"
+    ],
+    [
+     "17h",
+     "cas",
+     "Impulso"
+    ],
+    [
+     "17h",
+     "ptg",
+     "Martha et Niki"
+    ],
+    [
+     "17h",
+     "Farfadets",
+     "Courts métrages d'animation : Le Dragon et la musique, Frantz et le chef d'orchestre, Hamilton"
+    ],
+    [
+     "19h",
+     "cha",
+     "Apéro-concert avec Chet Nuneta"
+    ],
+    [
+     "20h30",
+     "cas",
+     "La Vie invisible d'Eurídice Gusmão"
+    ],
+    [
+     "20h30",
+     "ptg",
+     "Silvana"
+    ],
+    [
+     "20h30",
+     "Salle de la Terrasse",
+     "White God"
+    ],
+    [
+     "22h",
+     "cha",
+     "Concert avec Chet Nuneta"
+    ]
+   ],
+   "note": "Restauration sous le chapiteau de 12h à 14h et de 18h30 à 21h"
+  },
+  {
+   "d": "Dimanche 23 février",
+   "rows": [
+    [
+     "11h",
+     "ptg",
+     "Stella, femme libre"
+    ],
+    [
+     "14h30",
+     "cas",
+     "Knives and Skin"
+    ],
+    [
+     "14h30",
+     "ptg",
+     "Bixa Travesty, film accompagné par Sandra Forgues"
+    ],
+    [
+     "14h30",
+     "Salle de la Terrasse",
+     "They Will Have to Kill Us First"
+    ],
+    [
+     "14h30",
+     "Farfadets",
+     "Dilili à Paris"
+    ],
+    [
+     "17h",
+     "cas",
+     "Sibel"
+    ],
+    [
+     "17h",
+     "ptg",
+     "Ciné-concert : La Cigarette + Making an American Citizen"
+    ],
+    [
+     "17h",
+     "Salle de la Terrasse",
+     "Amar amando, accompagné par Laura Chatillon"
+    ],
+    [
+     "19h",
+     "cha",
+     "Apéro-concert avec Claire Gimatt"
+    ],
+    [
+     "20h30",
+     "cas",
+     "Haut les filles"
+    ]
+   ],
+   "note": "Restauration sous le chapiteau de 12h à 14h et de 18h30 à 21h · menus végétariens, produits locaux et bio dans la mesure du possible"
+  }
+ ],
+ "films": [
+  {
+   "t": "La Cigarette",
+   "img": "img/2020/lacigarette.jpg",
+   "b": "ciné-concert",
+   "m": "Film muet / France / 1919 / 50 min · Réalisé par Germaine Dulac",
+   "p": [
+    "M. et Mme Guérande s'aiment. Mais, lorsque M. Guérande voit sa jeune épouse prendre des leçons de golf avec un playboy, il se rend compte de la grande différence d'âge qu'il y a entre lui et sa femme. Il décide alors, pour la libérer, de se suicider, mais en laissant une place au hasard : il a empoisonné une des cigarettes qu'il a sur son bureau.",
+    "« Pourquoi avoir choisi « La cigarette » ? Ce film a instantanément évoqué pour nous un répertoire qui nous est familier, des airs que nous aimons et interprétons. Lorsque fût introduite la musique dans le muet, il était courant de s'appuyer sur des airs d'opéra voire d'opérette afin de mettre en valeur certaines scènes. Aussi avons-nous eu envie de ce retour aux sources en remettant à l'honneur cette période oubliée des débuts du muet qui entre en résonance avec nos pratiques musicales. Nous avons choisi d'évoquer en chantant le temps qui passe, la frivolité de l'époque avec Eric Satie comme fil conducteur de ce cinéconcert. »"
+   ],
+   "c": "Les musiciens du ciné-concert : Sylvia Miranda (chant) · Anne Burgaud (chant) · Gérard Seel (piano)",
+   "n": "Réservation conseillée pour les ciné-concerts : resacineziq@gmail.com (nom, nombre de personnes, jour souhaité).",
+   "id": "lacigarette"
+  },
+  {
+   "t": "Making an American Citizen",
+   "img": "img/2020/makinganamericancitizen.jpg",
+   "b": "ciné-concert",
+   "m": "Film muet / France / 1912 / 10 min · Réalisé par Alice Guy Blaché",
+   "p": "Nouvel immigrant en Amérique, Ivan a bien du mal à traiter sa malheureuse conjointe comme son égal. Un petit séjour en prison aura raison de sa brutalité et fera de lui un citoyen modèle.",
+   "n": "Ce court métrage sera accompagné musicalement par les enfants du centre de loisirs Les Farfadets.",
+   "id": "makinganamericancitizen"
+  },
+  {
+   "t": "La Vie invisible d'Eurídice Gusmão",
+   "m": "Fiction / Brésil, Allemagne / 2019 / 2h19 · Réalisé par Karim Aïnouz · avec Carol Duarte, Julia Stockler, Gregério Duvivier",
+   "w": "sam 22 fév 20h30 Cinéma le Casino",
+   "p": [
+    "Rio de Janeiro, 1950. Euridice, 18 ans, et Guida, 20 ans, sont deux soeurs inséparables. Elles vivent chez leurs parents et rêvent, l'une d'une carrière de pianiste, l'autre du grand amour. À cause de leur père, les deux soeurs vont devoir construire leurs vies l'une sans l'autre. Séparées, elles prendront en main leur destin, sans jamais renoncer à se retrouver."
+   ],
+   "img": "img/2020/lavieinvisibledeuridicegusmao.jpg",
+   "id": "lavieinvisibledeuridicegusmao"
+  },
+  {
+   "t": "Sonate pour Roos",
+   "m": "Fiction / Pays-Bas / 2017 / 1h30 · Réalisé par Boudewijn Koole · avec Rifka Lodeizen, Elsie de Brauw, Jakob Oftebro",
+   "w": "sam 22 fév 11h00 Petit Théâtre de la Gare",
+   "p": [
+    "Roos rejoint la Norvège tous les ans afin de rendre visite à son jeune frère et sa mère pianiste. Entre les deux femmes, d'anciennes tensions enfouies empêchent toute communication. Cette année, Roos souhaite pourtant partager une nouvelle essentielle."
+   ],
+   "img": "img/2020/sonatepourroos.jpg",
+   "id": "sonatepourroos"
+  },
+  {
+   "t": "Stella, femme libre",
+   "m": "Fiction / Grèce / 1953 / 1h40 · Réalisé par Michael Cacoyannis · avec Melina Mercouri, George Foundas",
+   "w": "dim 23 fév 11h00 Petit Théâtre de la Gare",
+   "p": [
+    "Stella, chanteuse populaire de cabaret, électrise chaque soir le public du Paradis. Femme fatale, elle ne sacrifie rien à sa liberté, ni sa vie, ni ses amours. Aleko, jeune homme de bonne famille, se meurt d'amour pour elle, mais Stella lui préfère un joueur de football, le fougueux Milto."
+   ],
+   "img": "img/2020/stellafemmelibre.jpg",
+   "id": "stellafemmelibre"
+  },
+  {
+   "t": "Sibel",
+   "m": "Fiction / Turquie - France - Allemagne / 2018 / 1h35 · Réalisé par Çagla Zencirci, Guillaume Giovanetti · avec Damla Sôünmez, Emin Gürsoy",
+   "w": "dim 23 fév 17h00 Cinéma le Casino",
+   "p": [
+    "Sibel, 25 ans, vit avec son père et sa sœur dans un village isolé des montagnes de la mer noire en Turquie. Sibel est muette mais communique grâce à la langue sifflée ancestrale de la région. Rejetée par les autres habitants, elle traque sans relâche un loup qui rôderait dans la forêt voisine, objet de fantasmes et de craintes des femmes du village. C'est là que sa route croise un fugitif. Blessé, menaçant et vulnérable, il pose, pour la première fois, un regard neuf sur elle."
+   ],
+   "img": "img/2020/sibel.jpg",
+   "id": "sibel"
+  },
+  {
+   "t": "Wild Rose",
+   "m": "Fiction / Grande-Bretagne / 2018 / 1h41 · Réalisé par Tom Harper · avec Jessie Buckley, Julie Walters, Sophie Okonedo",
+   "w": "dim 16 janv 20h30 Cinéma à Cauterets / sam 22 fév 14h30 Cinéma le Casino",
+   "p": [
+    "À peine sortie de prison et de retour auprès de ses deux enfants, Rose-Lynn n'a qu'une obsession : quitter Glasgow pour devenir chanteuse de country à Nashville. Tiraillée entre sa passion et ses obligations de mère, la jeune femme va devoir faire des choix."
+   ],
+   "img": "img/2020/wildrose.jpg",
+   "n": "Projection en avant-festival le 16 janvier à 20h30 au cinéma de Cauterets, dans le cadre du partenariat avec la ville de Cauterets.",
+   "id": "wildrose"
+  },
+  {
+   "t": "White God",
+   "m": "Fiction / Allemagne - Hongrie / 2014 / 2h · Réalisé par Kornél Mundruczó · avec Zsófia Psotta, Sándor Zsótér, Lili Horváth",
+   "w": "sam 22 fév 20h30 Salle de la Terrasse",
+   "p": [
+    "Pour favoriser les chiens de race, le gouvernement inflige à la population une lourde taxe sur les bâtards. Leurs propriétaires s'en débarrassent, les refuges sont surpeuplés. Lili, 13 ans, adore son chien Hagen, mais son père l'abandonne dans la rue. Tandis que Lili le cherche dans toute la ville, Hagen, livré à lui-même, découvre la cruauté des hommes. Il rejoint une bande de chiens errants prêts à fomenter une révolte contre les hommes. Leur vengeance sera sans pitié. Lili est la seule à pouvoir arrêter cette guerre."
+   ],
+   "n": "Avertissement : des scènes, des propos ou des images peuvent heurter la sensibilité des spectateurs.",
+   "img": "img/2020/whitegod.jpg",
+   "id": "whitegod"
+  },
+  {
+   "t": "Knives and Skin",
+   "m": "Fiction / Etats-Unis / 2019 / 1h52 · Réalisé par Jennifer Reeder · avec Marika Engelhardt, Raven Whitley, Tim Hopper",
+   "w": "dim 23 fév 14h30 Cinéma le Casino",
+   "p": [
+    "Suite à un rendez-vous nocturne, Carolyn Harper ne réapparaît pas chez elle dans sa petite ville bien tranquille de l'Illinois. Sa mère, qui dirige la chorale du lycée, est dévastée. Mais ses appels à l'aide ne sont entendus que par trois adolescentes et leurs familles, touchées par l'indifférence de la communauté - comme si cette jeune fille n'avait jamais compté. Une solidarité nouvelle va naître entre elles et les aider à surmonter le malaise que cette disparition révèle."
+   ],
+   "img": "img/2020/knivesandskin.jpg",
+   "id": "knivesandskin"
+  },
+  {
+   "t": "Sonita",
+   "m": "Documentaire / Allemagne / Iran/ Suisse / 2016/ 1h31 · Réalisé par Rokhsareh Ghaem Maghami · avec Sonita Alizadeh, Rokhsareh Ghaem Maghami",
+   "w": "ven 21 fév 20h30 Petit Théâtre de la Gare",
+   "p": [
+    "À 18 ans, Sonita, qui aurait aimé avoir Michael Jackson et Rihanna comme parents, se rêve en rappeuse. Mais la jeune fille est une réfugiée afghane clandestine en Iran et habite depuis dix ans dans la banlieue pauvre de Téhéran. Sa mère ne la soutient pas du tout et la vend pour un mariage forcé contre la somme de 9 000 dollars. Elle va tout faire pour échapper au joug familial."
+   ],
+   "img": "img/2020/sonita.jpg",
+   "b": "film des collégiens",
+   "id": "sonita"
+  },
+  {
+   "t": "Joséphine Baker, première icône noire",
+   "m": "Documentaire / France - Belgique / 2017 / 52min · Réalisé par Ilana Navaro",
+   "w": "sam 22 fév 14h30 Petit Théâtre de la Gare",
+   "p": [
+    "1925. Joséphine Baker, jeune danseuse noire de music-hall, laisse derrière elle l'Amérique ségrégationniste pour tenter sa chance à Paris et devient en une nuit, la coqueluche de la ville lumière. Sa « danse sauvage » bouscule la vieille Europe mais, à chacun de ses retours dans le pays de son enfance, Joséphine retrouve racisme et discrimination. Ce film raconte l'histoire de son éveil politique."
+   ],
+   "n": "Film accompagné par Ilana Navaro",
+   "img": "img/2020/josephinebakerpremiereiconenoire.jpg",
+   "id": "josephinebakerpremiereiconenoire"
+  },
+  {
+   "t": "Impulso",
+   "m": "Documentaire / France - Espagne / 2018 / 1h26 · Réalisé par Emilio Belmonte · avec Rocio Molina",
+   "w": "sam 22 fév17h00 Cinéma le Casino",
+   "p": [
+    "Impulso nous raconte l'un des défis les plus captivants de l'histoire du flamenco moderne : la création du nouveau spectacle de la danseuse et chorégraphe espagnole Rocio Molina pour le Théâtre National de Chaillot à Paris.",
+    "Premier Prix National de danse à l'âge de 26 ans et danseuse étoile mondialement reconnue à 30 ans, Rocio Molina repousse sans relâche les limites du Flamenco traditionnel. Impulso explore ce qui fait de Rocfo Molina une danseuse hors norme, l'enfant terrible du flamenco moderne : la transgression systématique des règles, sa recherche permanente du point de rupture y compris avec son corps, et sa façon très personnelle de questionner la condition féminine au XXIème siècle."
+   ],
+   "img": "img/2020/impulso.jpg",
+   "id": "impulso"
+  },
+  {
+   "t": "Martha et Niki",
+   "m": "Documentaire / Suède / 2015 / 1h32 · Réalisé par Tora Mkandawire Märtens",
+   "w": "sam 22 fév 17h00 Petit Théâtre de la Gare",
+   "p": [
+    "Martha et Niki s'expriment en dansant. Le hip",
+    "hop les rapproche, elles forment un duo gagnant",
+    "plein d'énergie. Mais leurs histoires personnelles",
+    "diffèrent et chacune devra trouver sa propre voie."
+   ],
+   "img": "img/2020/marthaetniki.jpg",
+   "id": "marthaetniki"
+  },
+  {
+   "t": "Silvana",
+   "m": "Documentaire / Suède / 2017 / 1h31 · Réalisé par Christina Tsiobanelis, Mika Gustafson, Olivia Kastebring",
+   "w": "sam 22 fév 20h30 Petit Théâtre de la Gare",
+   "p": [
+    "Icône du féminisme en Suède, Silvana Imam signe un rap engagé avec des textes contre le racisme et le machisme. Elle annonce une révolution lesbienne et devient la représentante d'une génération prête à se battre contre les injustices d'un pays qui commence à virer dangereusement à l'extrême-droite.",
+    "Ce beau documentaire fait le portrait d'une artiste en plein éclat qui n'a pas cherché à devenir un leader d'opinion, mais qui est assurément un étendard pour la communauté féministe et queer européenne."
+   ],
+   "img": "img/2020/silvana.jpg",
+   "id": "silvana"
+  },
+  {
+   "t": "They Will Have to Kill Us First",
+   "m": "Documentaire / Mali - Royaume-Uni / 2015 / 1h40 · Réalisé par Johanna Schwartz",
+   "w": "dim 23 fév 14h30 Salle de la Terrasse",
+   "p": [
+    "La musique est le cœur battant de la culture malienne, mais lorsque les jihadistes prennent le contrôle du nord du Mali en 2012, ils bannissent toutes formes de musique. Les stations de radios sont détruites, les instruments sont brûlés et les musiciens maliens sont torturés voire tués. Du jour au lendemain, les artistes iconiques du Mali sont forcés à partir et demeurent encore aujourd'hui en exil. Mais plutôt que de déposer les instruments, les musiciens résistent et luttent pour le maintien de leur culture."
+   ],
+   "img": "img/2020/theywillhavetokillusfirst.jpg",
+   "id": "theywillhavetokillusfirst"
+  },
+  {
+   "t": "Amar amando",
+   "m": "Documentaire / Argentine/ 2018 / 1h33 · Réalisé par Yael Szmulewicz",
+   "w": "dim 23 fév 17h00 Salle de la Terrasse",
+   "p": [
+    "Nidia décide de prendre des cours de chant à 80 ans, après une longue vie comme enseignante et femme au foyer.",
+    "Elle rencontre Juan Villarreal, un chanteur de tango âgé de 36 ans, qui tombe immédiatement sous son charme et sa personnalité. Nidia arpente les clubs de tango de Buenos Aires. Elle chante avec intensité sa vie, sa relation aux gens et à la musique. Tous les deux nouent un lien très unique et profond qui permet à Nidia de découvrir sa personnalité et à progresser chaque jour."
+   ],
+   "n": "Film accompagné par Laura Chatillon",
+   "img": "img/2020/amaramando.jpg",
+   "id": "amaramando"
+  },
+  {
+   "t": "Haut les filles",
+   "m": "Documentaire / France / 2019/ 1h19 · Réalisé par François Armanet · avec Jeanne Added, Jehnny Beth, Lou Doillon",
+   "w": "dim 23 fév 20h30 Cinéma le Casino",
+   "p": [
+    "En France, la révolution rock du jour se joue au féminin pluriel. Face aux clichés virils du rap et du rock, les femmes iconoclastes réinventent le corps, le désir, l'apparence, à rebours de tous les codes sur la beauté, le vêtement, la décence, le genre. Pourquoi et comment en est-on arrivé là ? Le rock usé, pour renaître, avait besoin d'une mue, de changer de rythme, de peau, de langue, de sexe. Le nouveau commando des filles a pris le pas, la parole, et joue la nouvelle manche. Au micro, sur scène ou dans la vie, dix chanteuses charismatiques tournent les pages de soixante ans de rock français."
+   ],
+   "img": "img/2020/hautlesfilles.jpg",
+   "id": "hautlesfilles"
+  },
+  {
+   "t": "Bixa Travesty",
+   "m": "Documentaire / Brésil / 2019/ 1h15 · Réalisé par Kiko Goifman, Claudia Priscilla",
+   "w": "dim 23 fév 14h30 Petit Théâtre de la Gare",
+   "p": [
+    "Portrait électrisant de Linn da Quebrada, artiste à la présence scénique extraordinaire qui réfléchit sur le genre et ose affronter avec un rare panache le machisme brésilien. Le corps féminin trans comme moyen d'expression politique."
+   ],
+   "n": "Film accompagné par Sandra Forgues. Avertissement : des scènes, des propos ou des images peuvent heurter la sensibilité des spectateurs.",
+   "img": "img/2020/bixatravesty.jpg",
+   "id": "bixatravesty"
+  },
+  {
+   "t": "Pachamama",
+   "m": "Animation / France - Canada - Luxembourg / 2018 / 1h12 · Réalisé par Juan Antin",
+   "w": "sam 22 fév 14h30 Salle de la Terrasse",
+   "p": [
+    "Tepulpaï et Naïra, deux petits indiens de la Cordillère des Andes, partent à la poursuite de la Huaca, totem protecteur de leur village, confisqué par les Incas. Leur quête les mènera jusqu'à Cuzco, capitale royale assiégée par les conquistadors."
+   ],
+   "img": "img/2020/pachamama.jpg",
+   "id": "pachamama"
+  },
+  {
+   "t": "Le Dragon et la musique",
+   "m": "Animation / Suisse / 2015 / 8mn · Réalisé par Camille Müller",
+   "w": "sam 22 fév 17h00 Les Farfadets",
+   "p": [
+    "Une petite fille se lie d'amitié avec un dragon dans les bois. Ensemble, ils jouent de la musique, mais cela ne va pas sans risque, car le roi n'autorise que les marches militaires."
+   ],
+   "img": "img/2020/ledragonetlamusique.jpg",
+   "id": "ledragonetlamusique"
+  },
+  {
+   "t": "Frantz et le chef d'orchestre",
+   "m": "Animation / Suède / 2006 / 46 mn · Réalisé par Uzi Geffenblad, Lotta Geffenblad",
+   "w": "sam 22 fév 17h00 Les Farfadets",
+   "p": [
+    "Dans une colonie musicale d'été, le petit Franz observe avec attention son père diriger un orchestre amateur. Lorsque le soliste perd un morceau de son instrument, Franz et son père lui viennent en aide pour sauver le concert…",
+    "Les histoires se nouent autour de leur trio, en musique et en passant du rire aux larmes."
+   ],
+   "img": "img/2020/frantzetlechefdorchestre.jpg",
+   "b": "à partir de 3 ans",
+   "id": "frantzetlechefdorchestre"
+  },
+  {
+   "t": "Dilili à Paris",
+   "m": "Animation / France - Allemagne - Belgique / 2018 / 1h35 · Réalisé par Michel Ocelot",
+   "w": "dim 23 fév 14h30 Les Farfadets",
+   "p": [
+    "Dans le Paris de la Belle Époque, en compagnie d'un jeune livreur en triporteur, la petite kanake Dilill mène une enquête sur des enlèvements mystérieux de fillettes. Elle rencontre des hommes et des femmes extraordinaires, qui lui donnent des indices. Elle découvre sous terre des méchants très particuliers, les Mâles-Maîtres. Les deux amis lutteront avec entrain pour une vie active dans la lumière et le vivre-ensemble…"
+   ],
+   "img": "img/2020/dililiaparis.jpg",
+   "id": "dililiaparis"
+  },
+  {
+   "t": "Hamilton, l'éléphant musicien",
+   "m": "Animation / Grande-Bretagne / 2012 · Réalisé par John Halas",
+   "p": "Dans « Hamilton l'éléphant musicien », c'est le jazz qui est mis à l'honneur. Employé dans un cirque, un éléphant souffrant de troubles de mémoire oublie tous les soirs les numéros qu'on lui apprend. C'est en revanche un génie de la trompette : dès qu'il entend une note de musique, il se sert de sa trompe pour jouer.",
+   "id": "hamiltonlelephantmusicien"
+  }
+ ],
+ "music": [
+  {
+   "t": "Got Weh !",
+   "img": "img/2020/gotweh.jpg",
+   "m": "New soul · Hautes-Pyrénées",
+   "w": "Vendredi 21 février, 19h · Chapiteau",
+   "p": "Entre France et Zimbabwe, entre transe et sensualité. Trio atypique né d'une rencontre musicale et humaine, GOTWEH ! installe un groove minimaliste et harmonieux par la basse et la batterie, sur lequel se pose avec délicatesse une voix douce et prenante à la teinte new-soul. Un concert de GOTWEH ! c'est vivre une expérience musicale étonnante et délicieuse pour qui sait l'apprécier.",
+   "c": "Gumiso Musendo : chant · Thierry Tiphaine : guitare basse · Olivier Pelfigues : batterie, samples",
+   "id": "gotweh"
+  },
+  {
+   "t": "Chet Nuneta",
+   "img": "img/2020/chetnuneta.jpg",
+   "m": "Chants migratoires · de partout",
+   "w": "Samedi 22 février, 19h et 22h · Chapiteau",
+   "p": [
+    "Chet Nuneta invite le spectateur dans un univers musical aux frontières des expressions théâtrales et dansées, car le groupe a depuis toujours une approche physique du chant et du rythme. Au delà de la voix, ce sont les corps qui résonnent, conviant le public à un véritable spectacle musical.",
+    "Chet Nuneta questionne ici l'attachement à un territoire et sa culture, la liberté ou la contrainte d'en partir, l'accueil et la curiosité de « l'autre ». Les origines de ses membres, leurs rencontres humaines, musicales et littéraires, leurs réactions au monde et à l'actualité ont nourri la création de chants en créole réunionnais, kurde, japonais, portugais, xhosa, anglais, berbère, napolitain, arabe, espagnol, bulgare."
+   ],
+   "c": "Fouad Achkir · Beatriz Salmerón Martín · Emanuela Perrupato · Anne Roy : chant, percussions",
+   "id": "chetnuneta"
+  },
+  {
+   "t": "Claire Gimatt",
+   "img": "img/2020/clairegimatt.jpg",
+   "m": "Chanson onirique · Toulouse",
+   "w": "Dimanche 23 février, 19h · Chapiteau",
+   "p": [
+    "« Elle écrit ses chansons comme elle ferait du cinéma : ambiance, profondeur des personnages, action. Son univers est magnétique, ses métaphores nettes et enlevées. Ses mélodies sont de celles qui trottent dans la tête. Elle est gaie, vive. Sa voix grave s'élance et captive : ça y est c'est parti ! » Télérama.fr",
+    "Un peu sorcière, baguettes à la main, Claire Gimatt convoque dans ses chansons des mondes peuplés d'héroïnes qui partent à la rencontre d'une nouvelle version d'elles-mêmes, sauvage, d'arbres qui se déracinent et tirent leur révérence, de tableaux surréalistes qui prennent vie.  Elle pose cette question : qu'est-ce que ça ferait si on allait jusqu'au bout ? Comme dans « un cauchemar voluptueux », quitter le chemin balisé, explorer nos rêves enfouis, nos monstres, nos peurs nos fantasmes. En venir à bout ou les laisser nous perdre."
+   ],
+   "c": "Claire Gimatt : chant, percussions, piano",
+   "id": "clairegimatt"
+  }
+ ],
+ "texts": [
+  {
+   "t": "Édito",
+   "p": [
+    "Deux hommes côte à côte face à une jeune femme charmante. L'un porte l'assurance de sa belle jeunesse, l'autre le doute du mari trop âgé. Et tout à coup le film se raye, les personnages s'effacent dans un tourbillon de lumière et d'ombre, la pellicule semble au bord de la rupture, avant de nous rendre la scène suivante plantée dans un autre décor. En 2019 les auteurs de la restauration du film muet « La cigarette » de Germaine Dulac (1919) ont choisi de magnifier les images centenaires du film tout en respectant les altérations du temps. A l'ère numérique il aurait pourtant été facile de recréer les courtes scènes manquantes. l'équipe qui sort le film de l'oubli propose une autre manière de voir, celle de l'ère d'aujourd'hui qui attribue au temps sa part dans l'oeuvre d'art. Le temps de la reconnaissance, celui qui évoque des pionnières du cinéma français dont le rôle fut minoré jusqu'à ce jour : Alice Guy Blaché et Germaine Dulac. Cineziq participe ainsi à leur remise en perspective. Pour l'édition 2020 le ciné-concert se met au féminin. Deux chanteuses lyriques et un pianiste accompagnent « La cigarette ». Le trio ouvre ce 5°\" festival qui va faire la part belle aux réalisatrices, actrices, personnages qui racontent leur parcours de femme. Femmes qui ont marqué leur époque : Mélina Mercouri, Joséphine Baker… Femmes d'aujourd'hui : Silvana Imam, Rocio Molina … Proposer aux enfants de participer au festival perpétue la ligne que trace Cineziq : l'éducation du regard. L'école d'Arras en Lavedan, le centre de Loisirs des Farfadets, le Collège du Haut Lavedan s'impliquent chacun à leur manière pour que le cinéma touche les jeunes. Formation du spectateur, participation à la programmation, création d'un accompagnement sonore pour un court métrage muet concrétisent ce goût du cinéma. Et si l'espace dédié au concert était devenu trop petit ? Pieds écrasés, écoute parasitée, musiciens à l'étroit. Cineziq 2020 prend du large et respire mieux. Nouveau chapiteau (plus grand), et changement de décor. Dans ce cadre renouvelé, le programme musical se chante au féminin et aux couleurs des musiques du monde avec le groove de GOT WEH , les voix plurielles de Chet Nuneta, et l'univers ensorcelant de Claire Gimatt.",
+    "Comme chaque année, nos sympathiques cochons en bois se baladent entre salles de projection et chapiteau, donnez ce que vous pouvez, ce que vous voulez. L'argent récolté nous sert à financer les droits de diffusion des films ainsi que les cachets des musiciens.",
+    "Cette année une adhésion est proposée à tous ceux qui souhaitent soutenir Cineziq et ses actions culturelles tout au long de l'année.",
+    "Il n'y aurait pas d'édition 2020 sans les soutiens accordés par la Mairie d'Argelès-Gazost, le Conseil Départemental, le Conseil Régional, le Parvis Scène Nationale, la Communauté des Communes, les mécènes et tous les bénévoles.",
+    "Nous remercions également le Petit Théâtre de la Gare, mesdames Balandier et Valette du Casino d'Argelès Gazost, ainsi que Fréquence Luz qui couvre le festival.",
+    "Une projection aura également lieu à Cauterets, devenu depuis l'an dernier un de nos partenaires.",
+    "Cineziq Festival se prolonge toute l'année grâce à Cineziq Voyageur (programmation sur cineziq.com) Cineziq et Impact (partenaire historique) vous souhaitent un excellent festival."
+   ]
+  },
+  {
+   "t": "Le mot de la mairie",
+   "p": [
+    "Le festival CINEZIQ est devenu le rendez vous incontournable pour les amoureux de la musique et du cinéma. La Ville d' ARGELES-GAZOST soutient ce festival qui est un évènement culturel fédérateur, impliquant les enfants du centre aéré Les Farfadets, le collège du Haut Lavedan, le petit Théâtre de la Gare, mais aussi tous les experts de cette rencontre magique entre la musique de film et le cinéma. Je tiens à remercier toute l'équipe de CINEZIQ pour l'organisation de cette cinquième édition qui aura lieu, pour la première fois, dans le magnifique cadre de notre parc Thermal.",
+    "Dominique ROUX, maire d'Argelès-Gazost"
+   ]
+  },
+  {
+   "t": "Cinéziq jeune public",
+   "p": [
+    "Bien en amont du festival, des projections sont organisées à l'école, au centre de loisirs, au collège. On y partage des impressions, on parle des histoires vues et de la manière dont elles sont racontées.",
+    "Centre de loisirs des Farfadets d'Argelès-Gazost (5 séances en amont du festival) : Les enfants accompagnent eux-mêmes un court métrage. 5 séances préparatoires, le mercredi après midi, sur la scène du petit théâtre sont proposées aux enfants. Avec les conseils amicaux de 2 musiciens ils vont rechercher les sons capables d'exalter l'histoire que raconte « L'américanisé » (1912) un film d'Alice Guy, pionnière du cinéma en France. Explorer la gamme des possibles : bruitage, voix, percussions, instruments … trouver les sons qui racontent une atmosphère, la jouer tous ensemble. Enfin, ressentir l'accueil du public quand le Petit Théâtre se remplit de spectateurs. Les enfants font leur Cinéziq.",
+    "Collège du Haut Lavedan à Pierrefitte-Nestalas (5 séances en amont du festival) : Trois films proposés, trois projections, trois séances d'analyse filmique. A l'issue de ce parcours les collégiens votent pour le film qui sera labellisé « film des collégiens » pour l'édition 2020 de Cineziq. Le film choisi est d'abord présenté par les élèves et projeté en amont du festival dans la salle des fêtes de Pierrefitte-Nestalas. Les deux autres séances sont dédiées à la découverte des codes du ciné-concert : histoire du cinéma muet, rencontre avec les musiciens qui jouent le ciné-concert 2020.",
+    "École d'Arras-en-Lavedan (3 séances par an) : Trois séances dédiées à la découverte en classe de films dont on parle tout de suite après. Une façon de se préparer au programme enfant diffusé pendant Cineziq."
+   ]
+  },
+  {
+   "t": "Participation libre",
+   "p": [
+    "Le festival Cinéziq choisit la participation libre pour les projections et les concerts. Par définition, elle n'est pas obligatoire, c'est une démarche égalitaire. C'est donner à chacun la possibilité d'accéder aux spectacles selon ses moyens. Cinéziq paie des droits de diffusion et verse des cachets aux artistes. Merci de votre participation !",
+    "Adhésion à l'association : 15 € par chèque à l'ordre de l'Association Cinéziq, 13 route de l'Aubisque, 65400 Argelès-Gazost."
+   ]
+  }
+ ],
+ "contact": "13 route de l'Aubisque, 65400 Argelès-Gazost · cineziq@gmail.com · www.cineziq.com · Tél. 06 72 96 39 26"
+}

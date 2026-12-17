@@ -1,0 +1,297 @@
+{
+ "year": 2022,
+ "edition": "7ᵉ édition",
+ "dates": "11, 12 et 13 février 2022",
+ "lead": "L'édition du redémarrage après la crise sanitaire, placée sous le signe d'Harold Lloyd accroché à son horloge dans le ciné-concert Monte là-dessus !",
+ "accent": "#c0392b",
+ "cover": "img/2022/couverture.jpg",
+ "days": [
+  {
+   "d": "Vendredi 11 février",
+   "rows": [
+    [
+     "20h30",
+     "cas",
+     "Ciné-concert : Monte là-dessus !"
+    ]
+   ]
+  },
+  {
+   "d": "Samedi 12 février",
+   "rows": [
+    [
+     "11h",
+     "cas",
+     "Africa mia"
+    ],
+    [
+     "14h",
+     "ptg",
+     "Que l'amour, accompagné par Lætitia Mikles"
+    ],
+    [
+     "14h30",
+     "cas",
+     "Soul Kids"
+    ],
+    [
+     "14h30",
+     "Farfadets",
+     "Courts métrages d'animation : Sametka, La Pie voleuse, Contes musicaux animés"
+    ],
+    [
+     "17h30",
+     "cas",
+     "Haut et fort"
+    ],
+    [
+     "17h30",
+     "ptg",
+     "Ciné-concert : Monte là-dessus !"
+    ],
+    [
+     "20h30",
+     "cas",
+     "Tralala, accompagné (sous réserve) par J.-M. Larrieu"
+    ],
+    [
+     "21h",
+     "ptg",
+     "Concert avec Adamée"
+    ]
+   ]
+  },
+  {
+   "d": "Dimanche 13 février",
+   "rows": [
+    [
+     "11h",
+     "cas",
+     "Billie"
+    ],
+    [
+     "14h30",
+     "cas",
+     "Indes galantes"
+    ],
+    [
+     "14h30",
+     "ptg",
+     "Piano to Zanskar"
+    ],
+    [
+     "14h30",
+     "Farfadets",
+     "Coco"
+    ],
+    [
+     "17h30",
+     "cas",
+     "Annette"
+    ],
+    [
+     "17h30",
+     "ptg",
+     "Heavy Trip"
+    ],
+    [
+     "20h30",
+     "ptg",
+     "Concert avec Azawan"
+    ]
+   ],
+   "note": "Comptoir restauration et bar, formules à emporter, dans le respect des consignes sanitaires en vigueur."
+  }
+ ],
+ "films": [
+  {
+   "t": "Monte là-dessus !",
+   "img": "img/2022/monteladessus.jpg",
+   "b": "ciné-concert",
+   "m": "Film muet / États-Unis / 1923 / 1h07 · Réalisé par Fred Newmeyer et Sam Taylor",
+   "p": "Un jeune homme décide de quitter sa ville natale, où l'attend sa fiancée, pour faire fortune à Los Angeles. Mais ses espoirs sont vite réduits à néant, car le seul emploi qu'il trouve est celui de modeste vendeur dans un grand magasin. Il continue malgré tout à mentir à sa famille, leur faisant croire qu'il détient un poste à haute responsabilité. Un jour, il décide de jouer la carte de la dernière chance en proposant à son patron de monter un gros coup de publicité : l'escalade de la façade du magasin par l'un de ses amis, spécialiste des montées de gratte-ciels. Mais un concours de circonstances va l'amener à escalader lui-même le building…",
+   "c": "Mise en musique : Fouad Achkir et Michel Macias",
+   "n": "Pour les indécis, privilégiez la projection au Casino, il y a plus de places.",
+   "id": "monteladessus"
+  },
+  {
+   "t": "Heavy Trip",
+   "m": "Fiction / Belgique -Finlande - Norvège / 2019 / 1h30 · Réalisé par Jukka Vidgren et Juuso Laatio · avec Johannes Holopainen, Samuli Jaskio et Antti Heikkinen",
+   "w": "dim 13 fév 17h30 Petit Théâtre de la Gare",
+   "p": [
+    "Turo et ses potes vivent dans un coin paumé au coeur d'une Finlande où le renne est roi et finit souvent dans votre assiette. À la tête d'un groupe de heavy metal tourné en dérision par les locaux imbibés, il va tenter de surmonter ses peurs en menant sa bande, baptisée pour l'occasion Impaled Rektum (tout un programme…) au plus grand festival métal de la Norvège. Devant eux se dressent une odyssée remplie de heavy métal, de Vikings et d'un conflit armé entre la Finlande et la Norvège. La présence de vikings et de policiers pointilleux n'est pas à exclure."
+   ],
+   "img": "img/2022/heavytrip.jpg",
+   "id": "heavytrip"
+  },
+  {
+   "t": "Annette",
+   "m": "Fiction / France- Allemagne-Belgique/ 2021/ 2h20 · Réalisé par Leos Carax · avec Adam Driver Marion Cotillard, Simon Helberg",
+   "w": "dim 13 fév 17h30 Cinéma le Casino",
+   "p": [
+    "Los Angeles, de nos jours. Henry est un comédien de stand-up à l'humour féroce. Ann, une cantatrice de renommée internationale. Ensemble, sous le feu des projecteurs, ils forment un couple épanoui et glamour. La naissance de leur premier enfant, Annette, une fillette mystérieuse au destin exceptionnel, va bouleverser leur vie."
+   ],
+   "img": "img/2022/annette.jpg",
+   "id": "annette"
+  },
+  {
+   "t": "Tralala",
+   "m": "Fiction / France/ 2021/ 2h00 · Réalisé par Arnaud Larrieu, Jean-Marie Larrieu · avec Mathieu Amalric, Josiane Balasko, Mélanie Thierry",
+   "w": "sam 12 fév 20h30 Cinéma le Casino",
+   "p": [
+    "Tralala, la quarantaine, chanteur dans les rues de Paris, croise un soir une jeune femme qui lui adresse un seul message avant de disparaitre : « Surtout ne soyez pas vous-même ». Tralala a t-il rêvé ? Il quitte la capitale et finit par retrouver à Lourdes celle dont il est déjà amoureux. Elle ne se souvient plus de lui. Mais une émouvante sexagénaire croit reconnaître en Tralala son propre fils, Pat, disparu vingt ans avant aux Etats- Unis. Tralala décide d'endosser le « rôle ». Il va se découvrir une nouvelle famille et trouver le génie qu'il n'a jamais eu."
+   ],
+   "n": "Accompagné (sous réserve) par Jean-Marie Larrieu.",
+   "img": "img/2022/tralala.jpg",
+   "id": "tralala"
+  },
+  {
+   "t": "Haut et fort",
+   "m": "Fiction / Maroc / 2021/ 2h20 · Réalisé par Nabil Ayouch · avec Anas Basbousi, Ismail Adouab, Nouhaila Arif",
+   "w": "sam 12 fév 17h30 Cinéma le Casino",
+   "p": [
+    "Anas, ancien rappeur, est engagé dans un centre culturel d'un quartier populaire de Casablanca. Encouragés par leur nouveau professeur, les jeunes vont tenter de se libérer du poids de certaines traditions pour vivre leur passion et s'exprimer à travers la culture hip hop…"
+   ],
+   "img": "img/2022/hautetfort.jpg",
+   "id": "hautetfort"
+  },
+  {
+   "t": "Africa mia",
+   "m": "Documentaire / France / 2020 / 1h18 · Réalisé par Richard Minier, Edouard Salier · avec Boncana Maïga",
+   "w": "sam 12 fév 11h00 Cinéma le Casino",
+   "p": [
+    "C'est une histoire qui commence en pleine guerre froide, en 1964, quand dix musiciens maliens débarquent dans la Havane de Castro pour y étudier la musique. En brassant les sonorités ils deviennent le premier groupe afro-cubain de l'histoire : les Maravillas de Mali. Cinquante ans plus tard, entre Bamako et la Havane, nous partons à la recherche du maestro Boncana Maïga, son chef d'orchestre, avec le projet fou de reformer ce groupe de légende !"
+   ],
+   "img": "img/2022/africamia.jpg",
+   "id": "africamia"
+  },
+  {
+   "t": "Billie",
+   "m": "Documentaire / Grande Bretagne / 2019 / 1h32 · Réalisé par James Erskine",
+   "w": "dim 13 fév 11h00 Cinéma le Casino",
+   "p": [
+    "Billie Holiday est l'une des plus grandes voix de tous les temps. Elle fut la première icône de la protestation contre le racisme ce qui lui a valu de puissants ennemis. À la fin des années 1960, la journaliste Linda Lipnack Kuehl commence une biographie officielle de l'artiste. Elle recueille 200 heures de témoignages incroyables… Mais le livre de Linda n'a jamais été terminé et les bandes sont restées inédites. jusqu'à présent."
+   ],
+   "img": "img/2022/billie.jpg",
+   "id": "billie"
+  },
+  {
+   "t": "Indes galantes",
+   "m": "Documentaire / France / 2021 / 1h48 · Réalisé par Philippe Béziat",
+   "w": "dim 13 fév 14h30 Cinéma le Casino",
+   "p": [
+    "C'est une première pour 30 danseurs de hip-hop, krump, break, voguing… Une première pour le metteur en scène Clément Cogitore et pour la chorégraphe Bintou Dembélé. Et une première pour l'Opéra de Paris. En faisant dialoguer danse urbaine et chant lyrique, ils réinventent ensemble le chef-d'œuvre baroque de Jean-Philippe Rameau, Les Indes Galantes.",
+    "Des répétitions aux représentations publiques, c'est une aventure humaine et une rencontre aux enjeux politiques que nous suivons : une nouvelle génération d'artistes peut-elle aujourd'hui prendre la Bastille ?"
+   ],
+   "img": "img/2022/indesgalantes.jpg",
+   "id": "indesgalantes"
+  },
+  {
+   "t": "Que l'amour",
+   "m": "Documentaire / France / 2019 / 1h20 · Réalisé par Lætitia Mikles",
+   "w": "sam 12 fév 14h00 Petit Théâtre de la Gare",
+   "p": [
+    "Abdel a deux amours, sa femme et Jacques Brel. Depuis qu'Abdel a écouté Jacques Brel, il ne l'a plus lâché, il est resté figé sur ses textes, ses mots et ses gestes. À tel point qu'Abdel s'est mis à chanter Jacques Brel sur scène. Non pas pour limiter mais pour devenir Jacques Brel. Dans les salles municipales ou dans les bars, Abdel a tout cet amour de Brel à offrir en partage… Si Brel était encore en vie, il aurait chanté Abdel."
+   ],
+   "n": "Accompagné par Lætitia Mikles.",
+   "img": "img/2022/quelamour.jpg",
+   "id": "quelamour"
+  },
+  {
+   "t": "Piano to Zanskar",
+   "m": "Documentaire / Royaume Uni / 2020 / 1h26 · Réalisé par Michal Sulima",
+   "w": "dim 13 fév 14h30 Petit Théâtre de la Gare",
+   "p": [
+    "Face à son avenir de retraité, Desmond O'Keeffe, un accordeur de piano de 65 ans, décide de relever le défi le plus difficile de sa carrière : transporter un piano « Broadwood & Sons », âgé de 100 ans et ce de Londres jusqu'à une école située dans un lointain village bouddhiste, au cœur de l'Himalaya indien, à près de 4 300 m d'altitude. L'expédition le mènera dans un monde en pleine mutation, où règne à la fois, sérénité et conditions de vie précaires. Ce qui pourrait bien être le plus grand récital de piano de l'histoire, pourrait aussi devenir le geste ultime de la puissance universelle de la musique : rapprocher les cultures, inspirer la force et apporter la joie."
+   ],
+   "img": "img/2022/pianotozanskar.jpg",
+   "id": "pianotozanskar"
+  },
+  {
+   "t": "Soul Kids",
+   "m": "Documentaire / France / 2021 / 1h17 · Réalisé par Hugo Sobelman",
+   "w": "sam 12 fév 14h30 Cinéma le Casino",
+   "p": [
+    "À Memphis, la Stax Music Academy fait figure d'oasis. Fondée sur l'héritage du label légendaire des années 60 qui accompagna la lutte pour les Droits Civiques, cette école de musique permet à des adolescents passionnés de comprendre l'Histoire noire américaine à travers la Soul."
+   ],
+   "img": "img/2022/soulkids.jpg",
+   "id": "soulkids"
+  },
+  {
+   "t": "Coco",
+   "m": "Animation / 2017 / 1h45 · Réalisé par Lee Unkrich, Adrian Molina",
+   "w": "dim 13 fév 14h30 Les Farfadets",
+   "p": [
+    "Depuis déjà plusieurs générations, la musique est bannie dans la famille de Miguel. Un vrai déchirement pour le jeune garçon dont le rêve ultime est de devenir un musicien aussi accompli que son idole, Ernesto de la Cruz.",
+    "Bien décidé à prouver son talent, Miguel, par un étrange concours de circonstances, se retrouve propulsé dans un endroit aussi étonnant que coloré : le Pays des Morts. Là, il se lie d'amitié avec Hector, un gentil garçon mais un peu filou sur les bords. Ensemble, ils vont accomplir un voyage extraordinaire qui leur révèlera la véritable histoire qui se cache derrière celle de la famille de Miguel."
+   ],
+   "img": "img/2022/coco.jpg",
+   "b": "à partir de 7 ans",
+   "id": "coco"
+  },
+  {
+   "t": "Sametka, la chenille qui danse",
+   "img": "img/2022/sametkalachenillequidanse.jpg",
+   "m": "Animation / 2015 / 39 min · Réalisé par Zdenek Miler, Fiodor Khitruk",
+   "p": "Le rideau se lève et laisse découvrir sur scène de drôles d'animaux ! Alors que le lion Boniface travaille dur au cirque et décide de prendre des vacances, la chenille concertiste Sametka va, quant à elle, découvrir la route du succès et de la gloire. Tous en piste !",
+   "id": "sametkalachenillequidanse"
+  },
+  {
+   "t": "La Pie voleuse",
+   "m": "Animation / 2015 / 35 min · Réalisé par Emanuele Luzzati, Giulio Gianini",
+   "p": "Programme de courts métrages d'animation : « l'italienne à Alger », « Polichinelle » et « La pie voleuse » où trois rois partent en guerre contre les oiseaux. Une pie leur résiste et sauve leur droit à demeurer dans la forêt.",
+   "id": "lapievoleuse"
+  },
+  {
+   "t": "Contes musicaux animés",
+   "m": "Animation / 7 min · Réalisé par l'atelier de création de l'école de Poznan, Pologne",
+   "p": "Quand Vivaldi, Bach et Mozart rencontrent les maîtres de l'animation de Poznan, il en résulte une confrontation majeure et magique. Extraits choisis pour Cineziq : Petite musique de nuit et La reine de la nuit.",
+   "id": "contesmusicauxanimes"
+  }
+ ],
+ "music": [
+  {
+   "t": "Adamée",
+   "img": "img/2022/adamee.jpg",
+   "w": "Samedi 12 février, 21h · Petit Théâtre de la Gare",
+   "p": [
+    "Adamée unit trois identités sonores pour réarranger un son avec une esthétique bien à elle. Ses voix singulières et son répertoire rythmé vous transportent aux quatre coins du monde ",
+    "Elle vous invite à voyager, allant de la folk mexicaine de Vivir Quintana, aux chants engagés colombiens de La Muchacha, sans oublier la musique RnB de Beyoncé ou encore des chansons plus pop revisitées façon Adamée. Des vibrations au service d'un maintenant dans lequel on savoure traditions, émotions et revendications.",
+    "Ces trois chanteuses sauront vous emmener en voyage le temps d'une soirée."
+   ],
+   "c": "Lisa, Margot et Mylène : chant",
+   "id": "adamee"
+  },
+  {
+   "t": "Azawan",
+   "img": "img/2022/azawan.jpg",
+   "w": "Dimanche 13 février, 20h30 · Petit Théâtre de la Gare",
+   "p": "Avec ses compositions, Azawan propose une musique généreuse et dynamique qui se chante en langues multiples.",
+   "c": "Fouad Achkir : voix, percussions · Pierre Michel Grade : guitares, bouzouki · Jean Jadaud : basse, drums pedals",
+   "id": "azawan"
+  }
+ ],
+ "texts": [
+  {
+   "t": "Édito",
+   "p": [
+    "l'image a fait le tour du monde : un petit homme en canotier et lunettes rondes, accroché à la grande aiguille d'une horloge monumentale située au sommet d'un gratte-ciel new-yorkais. La situation est périlleuse. L'horloge indique trois heures moins le quart. Une foule massée au pied du bâtiment frissonne d'inquiétude, le petit homme va-t-il réussir à se sortir de ce mauvais pas, ne pas chuter, être capable d'un rétablissement salvateur ? Les amateurs de cinéma muet auront reconnu ici la figure d'Harold Lloyd dans le film « Monte là-dessus ». Harold Lloyd aussi célèbre à l'époque que Chaplin ou Keaton interprète ici le rôle de ce personnage qui ne recule devant rien pour réussir dans la vie. L'interprétation propulsera l'acteur comique au zénith du cinéma muet. C'est ce film que proposera CINEZIQ pour le ciné-concert de sa septième édition. Pouvait-on souhaiter meilleur signe propice pour le redémarrage du festival ? Il faut s'accrocher, tenir bon. CINEZIQ demeure fidèle à ses principes. Les films présentés ont tous à voir avec la musique. À voir et aussi à entendre. Entendre des musiciens jouer de leurs instruments à l'écran dans des films de fiction ou des documentaires. Entre les projections des concerts donneront au festival son atmosphère joyeuse. Comme chaque année CINEZIQ tient à associer les jeunes enfants des Farfadets, ceux plus âgés du collège du Haut Lavedan ainsi que ceux de l'Espace Jeune à la programmation. Diverses actions de sensibilisation au programme 2022 leur seront proposées. Comme chaque année également, nos sympathiques cochons en bois (les tirelires de CINEZIQ) se baladent entre les salles de projection et sous le chapiteau des concerts. Donnez ce que vous voulez, ce que vous pouvez. l'argent récolté sert à financer les droits de diffusion des films ainsi que le cachet des musiciens. Une adhésion est proposée à tous ceux qui souhaitent soutenir CINEZIQ. Comme chaque année, il n'y aurait pas de nouvelle édition sans les soutiens accordés par la Mairie d'Argelès-Gazost, le Conseil Départemental, le Conseil Régional, le Parvis Scène Nationale, la communauté des Communes, les mécènes et tous les bénévoles. Nous remercions également le Petit Théâtre de la Gare, le cinéma Le Casino, structures sans lesquelles le festival ne pourrait se tenir. Par un rétablissement acrobatique le petit homme reprend pied au sommet de l'immeuble. Décoiffé il a perdu son célèbre canotier. Mais il a gagné le défi."
+   ]
+  },
+  {
+   "t": "Cinéziq jeune public",
+   "p": [
+    "Bien en amont du festival, des projections sont organisées à l'école, au centre de loisirs, au collège. On y partage des impressions, on parle des histoires vues et de la manière dont elles sont racontées.",
+    "Le centre de loisirs des Farfadets et le Foyer des Jeunes à Argelès-Gazost : En 2021, les enfants du centre de loisirs des Farfadets ont travaillé sous la houlette d'Eric Chafer, musicien, et de Jean Pacholder (notre Monsieur Cinéma) et ont réalisé des petits courts métrages à la manière des frères Lumière, courts métrages qu'ils ont ensuite mis en musique et présenté au public. Cette année, une après-midi sera consacrée à la présentation du festival et à une rencontre avec les musiciens du ciné-concert 2022.",
+    "Le collège du Haut Lavedan à Pierrefitte-Nestalas (5 séances en amont du festival) : Trois films proposés, trois projections, trois séances d'analyse filmique. A l'issue de ce parcours les collégiens votent pour le film qui sera labellisé « film des collégiens » pour l'édition 2022 de Cineziq. Le film choisi est d'abord présenté par les élèves et projeté en amont du festival dans la salle des fêtes de Pierrefitte-Nestalas. Les deux autres séances sont dédiées à la découverte des codes du ciné-concert : histoire du cinéma muet, rencontre avec les musiciens qui jouent le ciné-concert 2022."
+   ]
+  }
+ ],
+ "extra_imgs": [
+  {
+   "img": "img/2022/haroldlloydaccrochealhorloge.jpg",
+   "alt": "Harold Lloyd accroché à l'horloge"
+  }
+ ],
+ "contact": "13 route de l'Aubisque, 65400 Argelès-Gazost · cineziq@gmail.com · www.cineziq.com · Tél. 06 72 96 39 26"
+}

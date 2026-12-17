@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinéziq 2024 – Programme</title>
+<meta name="claude:search" content="Page d'archive du festival Cinéziq 2024 à Argelès-Gazost, festival cinéma et musique. On y parcourt le programme jour par jour, les films avec résumés, filtrables par jour, par lieu ou par mot-clé, les concerts et les textes de l'édition. Style affiche de festival, fond sombre, titres condensés et couleurs vives par lieu.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Barlow:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: festif, affiche de festival de village, chaleureux — même charte que la page 2026.
+   IDEA: le programme papier de l'année devenu site, mêmes couleurs par lieu.
+   PICTURE: la couverture d'origine en grand sur son propre fond flouté, puis les photos des films.
+   COLOUR and TYPE: nuit profonde, orange Casino, cyan Petit Théâtre, violet Chapiteau ; Antonio + Barlow.
+   LAYOUT: barre des années, hero, nav collante, grille horaire, cartes filtrables, musique, textes. */
+:root{color-scheme:light dark;--bg:light-dark(#f6f4f0,#101014);--card:light-dark(#fff,#1b1b22);--ink:light-dark(#16161a,#f2f0ec);--mute:light-dark(#5a5a63,#a9a8b2);--line:light-dark(#dedad2,#2c2c36);--cas:#e8901a;--ptg:#1ba3dc;--cha:#9a2f93;--grn:#2f9a52;--oth:#6f6f7a;--acc:#b86f00}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Antonio,"Arial Narrow",sans-serif;font-weight:700;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(34px,5vw,52px)}h3{font-size:24px}
+a{color:inherit}img{display:block;max-width:100%}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>.yrs{background:#0b0b0f;color:#fff}.yrs .s{display:flex;gap:2px;max-width:1240px;margin:0 auto;padding:0 max(5vw,16px);overflow-x:auto;scrollbar-width:none;align-items:center}.yrs .h{font:700 18px Antonio,sans-serif;text-decoration:none;padding:12px 14px 12px 0;flex:none;color:#f6b321}.yrs a.y{flex:none;padding:12px 10px;font:600 15px Barlow,sans-serif;text-decoration:none;opacity:.7;color:#fff}.yrs a.y:hover{opacity:1}.yrs a[aria-current]{opacity:1;box-shadow:inset 0 -3px 0 #f6b321}</style>
+<nav class="yrs" aria-label="Éditions"><div class="s"><a class="h" href="index.html">Cinéziq · archives</a><a class="y" href="2026.html">2026</a><a class="y" href="2025.html">2025</a><a class="y" href="2024.html" aria-current=page>2024</a><a class="y" href="2023.html">2023</a><a class="y" href="2022.html">2022</a><a class="y" href="2021.html">2021</a><a class="y" href="2020.html">2020</a><a class="y" href="2019.html">2019</a><a class="y" href="2018.html">2018</a><a class="y" href="2017.html">2017</a><a class="y" href="2016.html">2016</a></div></nav><script>{const a=document.querySelector(".yrs [aria-current]");if(a){const s=a.parentElement;s.scrollLeft=a.offsetLeft-s.clientWidth/2+a.offsetWidth/2}}</script>
+
+<style>
+.hero{position:relative;min-height:min(92vh,820px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);background:#0b0b0f;color:#fff;overflow:hidden}
+.hero .bg{position:absolute;z-index:0;inset:-60px;background:url(img/2024/couverture.jpg) center/cover;filter:blur(28px) saturate(1.3);opacity:.75}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,8,12,.88) 0%,rgba(8,8,12,.5) 55%,rgba(8,8,12,.15))}
+.hero .txt{position:relative;z-index:1;padding:clamp(32px,6vw,80px) max(5vw,16px);display:flex;flex-direction:column;justify-content:flex-end;gap:18px}
+.hero .ed{font:600 15px Barlow;opacity:.85}
+.hero h1{font-size:clamp(64px,11vw,148px);letter-spacing:-.01em;color:#f6b321}
+.hero h1 span{display:block;font-size:.38em;font-weight:400;color:#cfe86a}
+.hero .dates{font:700 clamp(28px,4vw,52px)/1.1 Antonio;color:#fff}
+.hero .dates b{color:var(--cas)}
+.hero p{max-width:34em;margin:0;font-size:18px}
+.hero .covid{background:rgba(255,255,255,.12);border-left:4px solid #f6b321;padding:12px 16px;max-width:34em;font-size:16px}
+.hero .poster{position:relative;z-index:1;align-self:center;justify-self:center;padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.hero .poster img{width:min(100%,440px);max-height:78vh;object-fit:contain;box-shadow:0 30px 70px rgba(0,0,0,.6);transform:rotate(2deg);background:#fff}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font:600 16px Barlow;text-decoration:none;background:#fff;color:#111}
+.btn.o{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.7)}
+.btn:focus-visible{outline:3px solid var(--ptg);outline-offset:2px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.hero .poster{order:-1;padding-bottom:0}.hero .poster img{width:min(70vw,300px)}}
+</style>
+<header class="hero">
+  <div class="bg" aria-hidden="true"></div>
+  <div class="txt">
+    <div class="ed" id="ed"></div>
+    <h1>Cinéziq<span>programme 2024</span></h1>
+    <div class="dates" id="dates"></div>
+    <p id="lead"></p>
+    <div id="covid"></div>
+    <div class="cta" id="cta"></div>
+  </div>
+  <div class="poster"><img src="img/2024/couverture.jpg" alt="Couverture du programme Cinéziq 2024"></div>
+</header>
+
+<style>
+nav.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.top .scroll{display:flex;gap:4px;max-width:1240px;margin:0 auto;padding:0 max(5vw,16px);overflow-x:auto;scrollbar-width:none}
+nav.top a{flex:none;padding:16px 12px;font:600 16px Barlow;text-decoration:none;color:var(--mute)}
+nav.top a:hover,nav.top a:focus-visible{color:var(--ink)}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll" id="secnav"></div></nav>
+
+<style>
+#programme .head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:28px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:15px;color:var(--mute)}
+.legend i,.tag i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:1px}
+.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.day h3{padding:16px 20px;color:#fff;font-size:30px;background:var(--cha)}
+.day ul{list-style:none;margin:0;padding:8px 0}
+.day li{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:4px 12px;padding:10px 20px;border-top:1px solid var(--line)}
+.day li:first-child{border-top:0}
+.day .t{font:700 20px Antonio;white-space:nowrap}
+.day .w a{font-weight:600;text-decoration:none}.day .w a:hover{text-decoration:underline}
+.tag{font-size:14px;color:var(--mute);display:block}
+.resto{margin:0;padding:12px 20px;font-size:14px;color:var(--mute);border-top:1px dashed var(--line)}
+</style>
+<section class="band" id="programme"><div class="wrap">
+  <div class="head"><h2>En résumé</h2><div class="legend" id="legend"></div></div>
+  <div class="days" id="days"></div>
+</div></section>
+
+<style>
+#films{background:light-dark(#efe9df,#16161c)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 10px}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Barlow;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:focus-visible,.search input:focus-visible{outline:3px solid var(--ptg);outline-offset:2px}
+.search{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:0 0 28px}
+.search input{font:16px Barlow;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);width:min(100%,380px)}
+.count{color:var(--mute);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:22px}
+.film{background:var(--card);border-radius:14px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;scroll-margin-top:80px}
+.film .ph{position:relative;aspect-ratio:16/8.6;background:#222}
+.film .ph img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;left:12px;bottom:12px;background:var(--cha);color:#fff;font:700 16px Antonio;padding:4px 10px;transform:rotate(-3deg)}
+.film .bd{padding:18px 20px 22px;display:flex;flex-direction:column;gap:8px}
+.film .nob{position:static;align-self:flex-start;transform:rotate(-2deg)}
+.film h3{font-size:28px}
+.film.cas h3{color:var(--cas)}.film.ptg h3{color:var(--ptg)}.film.oth h3{color:light-dark(#7a3d97,#c58ad8)}
+.meta{font-style:italic;font-size:15px;color:var(--mute);margin:0}
+.when{font:700 18px Antonio;margin:2px 0 0}
+.film p{margin:0;font-size:16px}
+.note{color:#c0247a;font-style:italic}
+:root[data-theme=dark] .note{color:#ff6fb0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .note{color:#ff6fb0}}
+.crew{font-size:15px}
+.empty{color:var(--mute);margin:0}
+</style>
+<section class="band" id="films"><div class="wrap">
+  <h2>Les films au programme</h2>
+  <div class="filters" role="group" aria-label="Filtrer les films par jour ou par lieu" id="chips"></div>
+  <div class="search"><input id="q" type="search" placeholder="Rechercher un film, un réalisateur, un mot…" aria-label="Rechercher un film"><span class="count" id="count" aria-live="polite"></span></div>
+  <div class="grid" id="fgrid"></div>
+  <p class="empty" id="empty" hidden>Aucun film ne correspond à ces critères.</p>
+</div></section>
+
+<style>
+#musique{background:var(--cha);color:#fff}
+#musique h2{margin-bottom:28px}
+.gigs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:22px}
+.gig{background:rgba(0,0,0,.22);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;scroll-margin-top:80px}
+.gig .when{background:var(--ptg);padding:10px 18px;margin:0;font-size:19px}
+.gig img{width:100%;aspect-ratio:16/8.6;object-fit:cover;background:#fff}
+.gig .bd{padding:18px 20px 22px;display:flex;flex-direction:column;gap:10px}
+.gig h3{font-size:30px}.gig p{margin:0;font-size:16px}
+.gig .meta{color:#f0dcef}
+.gig .crew{opacity:.92}
+.gig .note{color:#ffd0ea}
+</style>
+<section class="band" id="musique"><div class="wrap"><h2>Musique</h2><div class="gigs" id="gigs"></div></div></section>
+
+<style>
+#textes{background:var(--grn);color:#fff}
+#textes h2{margin-bottom:22px}
+.texts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(24px,4vw,56px)}
+.txt h3{font-size:30px;margin-bottom:12px;color:#fff}
+.txt p{margin:0 0 14px;max-width:68ch}
+.txt .sig{font:700 24px Antonio}
+.photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px;margin-top:30px}
+.photos img{border-radius:14px;width:100%;aspect-ratio:4/3;object-fit:cover}
+</style>
+<section class="band" id="textes"><div class="wrap"><h2>Les textes de l'édition</h2><div class="texts" id="texts"></div><div class="photos" id="photos"></div></div></section>
+
+<style>
+footer{background:#08080b;color:#8d8c95;font-size:14px;padding:22px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between}
+footer strong{color:#fff}
+</style>
+<footer><div class="wrap"><span><strong>Cinéziq · festival cinéma musique · Argelès-Gazost · 2024</strong><br><span id="contact"></span></span><span>Contenu retranscrit du programme papier 2024 ; quelques coquilles de retranscription peuvent subsister.</span></div></footer>
+
+<script type="application/json" id="data">{"year": 2024, "edition": "9ᵉ édition", "dates": "2, 3 et 4 février 2024", "lead": "Neuvième édition : Gosses de Tokyo d'Ozu en ciné-concert, une large place aux documentaires, et un court métrage réalisé par les adolescents de l'Espace Jeunes.", "accent": "#b86f00", "cover": "img/2024/couverture.jpg", "days": [{"d": "Vendredi 2 février", "rows": [["18h30", "cha", "Apéro mix musical", null, []], ["20h", "cas", "Ciné-concert : Gosses de Tokyo", "gossesdetokyo", ["gossesdetokyo"]], ["20h", "ptg", "Inu-Oh", "inuoh", ["inuoh"]], ["22h", "ptg", "Concert avec TRUCS", "trucs", ["trucs"]]], "note": "Restauration sur place le soir"}, {"d": "Samedi 3 février", "rows": [["11h", "cas", "Le Grand Bal", "legrandbal", ["legrandbal"]], ["11h", "ptg", "Hallelujah, les mots de Leonard Cohen", "hallelujahlesmotsdeleonardcohen", ["hallelujahlesmotsdeleonardcohen"]], ["14h", "cas", "Ernest et Célestine, le voyage en Charabie", "ernestetcelestinelevoyageencharabie", ["ernestetcelestinelevoyageencharabie"]], ["14h", "ptg", "Brigitte Fontaine, réveiller les vivants", "brigittefontainereveillerlesvivants", ["brigittefontainereveillerlesvivants"]], ["15h30", "cas", "La Grande Magie", "lagrandemagie", ["lagrandemagie"]], ["15h30", "ptg", "Rachid Taha, rockeur sans frontières (en présence du réalisateur, sous réserve)", "rachidtaharockeursansfrontieres", ["rachidtaharockeursansfrontieres"]], ["17h30", "cas", "Summertime", "summertime", ["summertime"]], ["17h30", "ptg", "Dans tes yeux, je vois mon pays (en présence du réalisateur)", "danstesyeuxjevoismonpays", ["danstesyeuxjevoismonpays"]], ["18h30", "cha", "Scène musicale locale", "scenemusicale", ["scenemusicale"]], ["20h30", "cas", "Divertimento", "divertimento", ["divertimento"]], ["20h30", "ptg", "Chasseuse de sons", "chasseusedesons", ["chasseusedesons"]], ["22h", "cha", "Concert avec La Fanfare de l'ours", "lafanfaredelours", ["lafanfaredelours"]]], "note": "Restauration sur place midi et soir"}, {"d": "Dimanche 4 février", "rows": [["11h", "cas", "Cesária Évora, la diva aux pieds nus", "cesariaevoraladivaauxpiedsnus", ["cesariaevoraladivaauxpiedsnus"]], ["11h", "ptg", "The Girls in the Band", "thegirlsintheband", ["thegirlsintheband"]], ["14h", "cas", "Il Boemo", "ilboemo", ["ilboemo"]], ["14h", "ptg", "Ciné-concert : Gosses de Tokyo", "gossesdetokyo", ["gossesdetokyo"]], ["17h", "cas", "Moonage Daydream", "moonagedaydream", ["moonagedaydream"]], ["17h", "ptg", "Nothing Compares", "nothingcompares", ["nothingcompares"]], ["20h30", "ptg", "Concert avec Ougarit", "ougarit", ["ougarit"]]], "note": "Restauration sur place midi et soir · Amène ton gobelet !"}], "films": [{"t": "Gosses de Tokyo", "img": "img/2024/gossesdetokyo.jpg", "b": "ciné-concert", "m": "Film muet / Japon / 1932 / 1h40 · Réalisé par Yasujirō Ozu", "w": "ven 02 fév 20h00 Cinéma le Casino / dim 04 fév 14h00 Petit Théâtre de la Gare", "p": ["Les enfants d'un employé de bureau entament une grève de la faim le jour où ils découvrent que leur père se conduit en véritable laquais devant son patron afin d'être bien vu.", "Comédie enchanteresse de Yasujirô Ozu, Gosses de Tokyo contient en germe des thèmes qui irrigueront l'œuvre du cinéaste. Dernier film muet du réalisateur, Gosses de Tokyo frappe par sa maîtrise du burlesque mêlée à un sens aigu de l'observation."], "c": "Mise en musique par Charlène Moura (saxophone, voix et objets sonores), Marek Kastelnik (piano), Fabien Duscombs (batterie), Sébastien « Bakus » Bacquias (contrebasse)", "n": "Le ciné-concert sera précédé du court métrage « Alice au pays de Cinéziq ».", "id": "gossesdetokyo"}, {"t": "Alice au pays de Cinéziq", "img": "img/2024/aliceaupaysdecineziq.jpg", "b": "fait par les jeunes", "m": "Fiction / France / 2023 / court métrage, 8 min 30 · Réalisé avec les jeunes de l'Espace Jeunes d'Argelès-Gazost", "p": "Tout à coup Alice et ses amis perdent toute connexion sur leur téléphone. Comment la retrouver ? En osant traverser le miroir avec l'aide de l'Esprit de Cinéziq…", "id": "aliceaupaysdecineziq"}, {"t": "Divertimento", "m": "Fiction / France / 2023 / 1h55 · Réalisé par Marie-Castille Mention-Schaar · avec Oulaya Amamra, Lina El Arabi, Niels Arestrup", "w": "sam 03 fév 20h30 Cinéma le Casino", "p": ["À 17 ans, Zahia Ziouani rêve de devenir cheffe d'orchestre. Sa sœur jumelle, Fettouma, violoncelliste professionnelle. Bercées depuis leur plus tendre enfance par la musique symphonique classique, elles souhaitent à leur tour la rendre accessible à tous et dans tous les territoires. Alors comment peut-on accomplir ces rêves si ambitieux en 1995 quand on est une femme, d'origine algérienne et qu'on vient de Seine-Saint-Denis ? Ce film sera précédé du court-métrage « Alice au Pays de Cineziq »"], "img": "img/2024/divertimento.jpg", "b": "film des collégiens", "id": "divertimento"}, {"t": "Summertime", "m": "Fiction / États-Unis/ 2021/ 1h35 · Réalisé par Carlos Lopez Estrada · avec Tyris Winter, Marquesha Babers, Maia Mayor", "p": ["Les vies de 25 jeunes habitants de Los Angeles s'entrecroisent pendant une chaude journée d'été. Ce film sera précédé du court-métrage « Alice au Pays de Cineziq »"], "img": "img/2024/summertime.jpg", "b": "film des lycéens", "id": "summertime", "w": "Samedi 3 février · 17h30 · Cinéma Le Casino"}, {"t": "Brigitte Fontaine, réveiller les vivants", "m": "Documentaire / France / 2023 / 54 mn · Réalisé par Benoit Mouchart, Yann Orhan, Aurélien Guégan", "w": "sam 03 fév 14h00 Petit Théâtre de la Gare", "p": ["Dés le début des années ‘60, Brigitte Fontaine écrit ses propres textes, chose rare pour une femme à cette époque. Son œuvre iconoclaste, toujours vivante et en mouvement, va nourrir l'admiration et suscitera de nombreuses collaborations : Daho, Arthur H, Grace Jones… Sans oublier la complicité de son compagnon de vie Areski Belkacem.Brigitte Fontaine, se raconte elle-même, toujours très vive et inspirée, tout au long de ce documentaire."], "img": "img/2024/brigittefontainereveillerlesvivants.jpg", "id": "brigittefontainereveillerlesvivants"}, {"t": "Moonage Daydream", "m": "Documentaire / États-Unis, Allemagne / 2022 / 2h20 · Réalisé par Brett Morgen", "w": "dim 04 fév 17h00 Cinéma le Casino", "p": ["Moonage Daydream offre un éclairage sur le génie qu'était David Bowie, l'un des artistes les plus prolifiques et les plus marquants de notre époque. Ce documentaire est une odyssée cinématographique à travers l'œuvre créative et musicale de David Bowie."], "img": "img/2024/moonagedaydream.jpg", "id": "moonagedaydream"}, {"t": "The Girls in the Band", "m": "Documentaire / États-Unis/ 2010 / 1h21 · Réalisé par Judy Chaikin", "w": "dim 04 fév 11h00 Petit Théâtre de la Gare", "p": ["Dans les années 1930 et 1940, des centaines de femmes musiciennes ont fait le tour des Etats- Unis dans des All-Girl Bands très glamours, tandis que d'autres jouaient côte à côte avec leurs homologues masculins. Pourtant, au milieu des années 50, les musiciennes de jazz avaient littéralement disparu de leurs lieux de travail, leurs noms, leurs contributions à la musique furent complètement oubliés. The Girls In the Band raconte leurs histoires poignantes et inédites de la fin des années 30 à nos jours."], "img": "img/2024/thegirlsintheband.jpg", "id": "thegirlsintheband"}, {"t": "Dans tes yeux, je vois mon pays", "m": "Documentaire / France / Maroc / 2019 / 1h15 · Réalisé par Kamal Hachkar", "w": "sam 03 fév 17h30 Petit Théâtre de la Gare", "p": ["Israéliens d'origine marocaine, les musiciens Neta Elkayam et Amit Haï Cohen explorent et revisitent en musique leur héritage judéo-marocain. À la scène comme dans la vie, ils explorent cette dualité identitaire, comme pour réparer les blessures de l'exil vécues par leurs parents.", "Le film les suit durant un voyage au Maroc, jalonné de rencontres musicales, qui va transformer leur perception de ce qu'ils sont et de ce qu'ils veulent devenir. Se dessine alors le rêve de recréer des ponts avec le pays de leurs ancêtres."], "n": "En présence du réalisateur Kamal Hachkar.", "img": "img/2024/danstesyeuxjevoismonpays.jpg", "id": "danstesyeuxjevoismonpays"}, {"t": "Chasseuse de sons", "m": "Documentaire / Canada / 2022 / 1h30 · Réalisé par Tanya Tagaq, Chelsea McMullan", "w": "sam 03 fév 20h30 Petit Théâtre de la Gare", "p": ["L'expérience immersive de Chasseuse de son convoque une musique et des images viscérales portées par l'interprète de chant guttural et figure d'avant-garde inuite Tanya Tagaq. Créé en collaboration avec Chelsea McMullan, cinéaste aux œuvres primées, ce documentaire examine la transformation sonore qu'exécute la chanteuse, sans pour autant s'éloigner des questions entourant les méfaits de la colonisation, la liberté naturelle et l'histoire du Canada."], "img": "img/2024/chasseusedesons.jpg", "id": "chasseusedesons"}, {"t": "Rachid Taha, rockeur sans frontières", "m": "Documentaire / France / 2023 / 55 mn · Réalisé par Thierry Guedj", "w": "sam 03 fév 15h30 Petit Théâtre de la Gare", "p": ["Déboulant sur la scène rock française des années 1980 avec une reprise d'un célèbre titre de Charles Trenet, « Douce France », dont il livre une version à l'ironie mordante, Rachid Taha a incarné pendant plus de 30 ans une musique métissée et euphorisante. Affirmant son identité d'enfant de l'immigration avec une énergie punk, il est resté rebelle à tous les déterminismes, déjouant les assignations. Libre penseur, le rockeur a tenu une place essentielle dans la vie musicale et politique française."], "n": "En présence du réalisateur Thierry Guedj (sous réserve).", "img": "img/2024/rachidtaharockeursansfrontieres.jpg", "id": "rachidtaharockeursansfrontieres"}, {"t": "Hallelujah, les mots de Leonard Cohen", "m": "Documentaire / États-Unis/ 2022/ 1h58 · Réalisé par Daniel Geller, Dayna Goldfine · avec Leonard Cohen, Bob Dylan, Jeff Buckley", "w": "sam 03 fév 11h00 Petit Théâtre de la Gare", "p": ["Il a créé une des chansons les plus mythiques de l'histoire. À la fin des années 60, Leonard Cohen signe, comme Bob Dylan, chez Columbia, et devient une légende. Mais sa carrière prendra un tournant inattendu. Découvrez l'histoire qui l'amènera à se reconstruire et à s'affirmer comme l'un des artistes les plus importants de notre époque. Une inoubliable balade à travers la chanson qui a marqué nos vies."], "img": "img/2024/hallelujahlesmotsdeleonardcohen.jpg", "id": "hallelujahlesmotsdeleonardcohen"}, {"t": "Le Grand Bal", "m": "Documentaire / France/2022/ 1h40 · Réalisé par Lætitia Carton", "p": ["C'est l'histoire d'un bal. D'un grand bal. Chaque été, plus de deux mille personnes affluent de toute l'Europe dans un coin de campagne française. Pendant 7 jours et 8 nuits, ils dansent encore et encore, perdent la notion du temps, bravent leur fatigue et transcendent leurs corps. Ça tourne, ça rit, ça virevolte, ça pleure, ça chante. Et la vie pulse."], "img": "img/2024/legrandbal.jpg", "id": "legrandbal", "w": "Samedi 3 février · 11h · Cinéma Le Casino"}, {"t": "La Grande Magie", "m": "Fiction / France / 2023 / 1h50 · Réalisé par Noémie Lvovsky · avec Denis Podalydès, Sergi López, Noémie Lvovsky", "w": "sam 03 fév 15h30 Cinéma le Casino", "p": "France, les années 20. Dans un hôtel au bord de la mer, un spectacle de magie distrait les clients désœuvrés. Marta, une jeune femme malheureuse avec son mari jaloux, accepte de participer à un numéro de disparition et en profite pour disparaître pour de bon.", "id": "lagrandemagie"}, {"t": "Nothing Compares", "m": "Documentaire / Grande Bretagne / 2022 / 1h37 · Réalisé par Kathryn Ferguson", "w": "dim 04 fév 17h00 Petit Théâtre de la Gare", "p": ["L'histoire de l'ascension phénoménale de Sinéad O'Connor vers la célébrité mondiale et la façon dont sa personnalité emblématique a entraîné son exclusion du courant pop. En se focalisant sur ses paroles et ses actions prophétiques de 1987 à 1993, et à travers un regard féministe contemporain, « Nothing Compares » se penche sur l'héritage de cette pionnière intrépide."], "img": "img/2024/nothingcompares.jpg", "id": "nothingcompares"}, {"t": "Il Boemo", "m": "Fiction / Tchéquie, Slovaquie, Italie / 2023 / 2h20 · Réalisé par Petr Vaclav · avec Vojtěch Dyk, Barbara Ronchi, Elena Radonicich", "w": "dim 04 fév 14h00 Cinéma le Casino", "p": ["1764. Dans une Venise libertine, le musicien et compositeur Josef Mysliveček, surnommé « Il Boemo », ne parvient pas à percer malgré son talent. Sa liaison avec une femme de la cour lui permet d'accéder à son rêve et de composer un opéra. Dès lors sa renommée grandit, mais jusqu'où ira-t-il ?"], "img": "img/2024/ilboemo.jpg", "id": "ilboemo"}, {"t": "Inu-Oh", "m": "Animation/ Japon/2022/ 1h38 · Réalisé par Masaaki Yuasa · avec Rémi Caillebot, Avu-chan, Maxime Donnay", "w": "ven 02 fév 20h00 Petit Théâtre de la Gare", "p": ["Inu-oh, créature maudite, est né avec une particularité physique l'obligeant à cacher chaque parcelle de son corps. Sa vie de paria solitaire change lorsqu'il rencontre Tomona, un joueur de Biwa aveugle. Ensemble, ils créent un duo singulier qui fascine les foules …"], "img": "img/2024/inuoh.jpg", "id": "inuoh"}, {"t": "Ernest et Célestine, le voyage en Charabie", "m": "Animation / 2022 / 1h21 · Réalisé par Julien Chheng, Jean-Christophe Roger", "w": "sam 03 fév 14h00 Cinéma le Casino", "p": [], "img": "img/2024/ernestetcelestinelevoyageencharabie.jpg", "id": "ernestetcelestinelevoyageencharabie"}, {"t": "Cesária Évora, la diva aux pieds nus", "m": "Documentaire / 2023 / 1h34 · Réalisé par Ana Sofia Fonseca", "w": "dim 04 fév 11h00 Cinéma le Casino", "p": ["Ceséria Évora chante son titre Sodade en 1992, la faisant reconnaître internationalement à 51 ans. Longtemps simple chanteuse de bar au Cap-Vert, la légende que l'on connaît n'a pas toujours connu la gloire mais plutôt la pauvreté. Femme profondément libre, généreuse et bien entourée, la “Diva aux pieds nus” a su finalement faire briller sa musique à travers le monde tout en restant fidèle à son Cap-Vert, qui la consacre reine de la Morna et reine des coeurs. CASINO ju  LE GRAND BAL un  ERNEST ET CÉLESTINE, VOYI ET LA GRANDE MAGIE SAMEDI 03/02 nv  SUMMERTIME ET DIVERTIMENTO"], "img": "img/2024/cesariaevoraladivaauxpiedsnus.jpg", "id": "cesariaevoraladivaauxpiedsnus"}], "music": [{"t": "TRUCS", "img": "img/2024/trucs.jpg", "w": "Vendredi 2 février, 22h · Petit Théâtre de la Gare", "p": "Les sonnailles que portent les bêtes d'un même troupeau autour de leur cou sont accordées entre elles. Cela pourrait s'apparenter à un tintamarre, il en découle une entité sonore très singulière permettant au berger de reconnaître son bétail dans les montagnes au son qu'il produit. Les sonnailles sont choisies et organisées entre elles pour créer un orchestre vivant. Ce sont ces objets à la fois culturels et patrimoniaux, qu'ont choisi Alexis Toussaint & Romain Colautti (batteur & bassiste du groupe Artüs) d'explorer dans TRUCS. Ils en exploitent la musicalité sans en oublier la portée symbolique.", "c": "Alexis Toussaint et Romain Colautti : duo batterie, percussions et sonnailles", "id": "trucs"}, {"t": "Scène musicale", "img": "img/2024/scenemusicale.jpg", "w": "Samedi 3 février, 18h30 · Chapiteau", "p": "Essaie la scène (scène ouverte Chez Pierrot à Arcizans-Avant un dimanche par mois) se délocalise à Argelès-Gazost sous le chapiteau de Cineziq. Comme l'an dernier, rendez-vous est donné à des groupes locaux qui viendront nous ambiancer à l'heure de l'apéro.", "id": "scenemusicale"}, {"t": "La Fanfare de l'ours", "img": "img/2024/lafanfaredelours.jpg", "w": "Samedi 3 février, 22h · Chapiteau", "p": "La fanfare de l'ours n'hiberne jamais. Depuis sa tanière mal chauffée, gardienne du groove des montagnes pyrénées, elle pointe son bout de museau, danse sur ses deux pattes et se montre partout où on l'invite à jouer. Maraudeuse et mal léchée, elle grogne ses cuivres pour tous les événements de la vie et de l'au-delà. Baptêmes païens, mariages paillards, enterrements mécréants, joyeux divorces, luttes sociales perdues d'avance, fiestas villageoises, carnavals et transhumances, l'ours fanfaronne son vaudou afro-latino-balkan-funk sous toutes les constellations.", "id": "lafanfaredelours"}, {"t": "Ougarit", "img": "img/2024/ougarit.jpg", "w": "Dimanche 4 février, 20h30 · Petit Théâtre de la Gare", "p": ["Ougarit est un duo Jazz qui s'approprie de surprenantes mélodies écrites il y a plus de 2000 ans en Grèce, en Egypte et en Mésopotamie.", "À travers l'improvisation, s'établit un dialogue, un aller retour utilisant des instruments actuels et des arrangements modernes. Les concerts d'Ougarit sont ponctués d'échanges avec le public, de commentaires et d'anecdotes sur l'histoire de ces mélodies."], "c": "Alain Angeli : saxophone · Cyrille Marche : basse acoustique", "id": "ougarit"}], "texts": [{"t": "Édito", "p": ["Une bonne quinzaine de films constitue le pactole que souhaite partager CINEZIQ cette année. À part quelques-uns, la plupart de ces films n'auraient jamais été projetés à Argelès-Gazost car ils ont été peu distribués. C'est notre plaisir de vous les proposer. Ce programme résulte d'une lente maturation de plusieurs mois au cours desquels une équipe étoffée d'une douzaine de membres prospecte, partage, s'émeut, discute, bataille. Ce travail de sélection permet d'éprouver l'altérité dans la réception. Une personne seule ne peut imposer un film, mais une minorité enthousiaste dans le groupe, oui. Pour proposer une quinzaine de films, il faut bien en avoir vu une soixantaine. C'est tous les ans ainsi. Au fur et à mesure des années, le regard évolue, se modifie. Pour cette 9ème édition, nous avons sélectionné quelques documentaires qui n'auraient jamais été élus dans les premières années du festival, tant ils bousculent les codes établis. Nous n'hésitons plus à proposer davantage de films documentaires si la récolte de films de fiction n'est pas de qualité suffisante. Aujourd'hui plus personne ne pense que le cinéma documentaire représente un sous-cinéma. Sans ciné-concert CINEZIQ ne serait pas ce qu'il est. Pas si simple de trouver une équipe de musiciens prêts à relever le défi de composer un accompagnement musical original pour un grand film muet. Chapeau bas pour le quatuor qui s'est lancé dans l'accompagnement de « Gosses de Tokyo » du grand maître japonais OZU. Nombre de collégiens auront l'occasion de rencontrer les musiciens pendant leur résidence au Petit Théâtre de la Gare, avant l'ouverture du festival. Un précieux moment au cours duquel les élèves peuvent assister au travail en cours et échanger avec les artistes. Au-delà des actions auprès des scolaires menées chaque année et qui touchent de plus en plus d'élèves, CINEZIQ est à l'origine du court métrage « Alice au pays de CINEZIQ » qui sera présenté à l'ouverture du festival. Réalisé par huit adolescents de l'Espace Jeunes d'Argelès-Gazost encadrés par des intervenants professionnels, ce film inaugure la collaboration entre l'Espace Jeunes et CINEZIQ.", "La programmation musicale sera cette année à plumes et à poils, à cloches et à cordes, convoquant tour à tour l'histoire et la tradition. TRUCS revisite la mélodie des transhumances pendant que la Fanfare de l'Ours nous ambiance au son des cuivres et percussions. Quant à Ougarit, ce duo nous invite à un voyage spatio-temporel aux origines de la musique. Cette année encore, il y aura scène ouverte aux groupes locaux. Voilà de quoi réjouir nos tympans.", "Quant aux papilles elles seront régalées entre autres par Cynthia, Ben et Edwards bien connus des arpenteurs de marchés pyrénéens et autres amateurs de nourriture conviviale.", "Comme chaque année, il n'y aurait pas de nouvelle édition sans les soutiens accordés par la Mairie d'Argelès-Gazost (qu'elle soit ici remerciée chaleureusement), le Conseil Départemental, le Conseil Régional, le FDVA, le Parvis Scène Nationale, la Communauté des Communes, les mécènes et tous les bénévoles.", "Nous remercions également le Petit Théâtre de la Gare, le cinéma Le Casino, structures sans lesquelles le festival ne pourrait se tenir.", "Et vive le festival 2024 "]}, {"t": "Les actions d'éducation à l'image", "p": ["Ils s'appellent Yunes, Enea, Romane, Gabriel, Ewena, Noam, Naëlle, Pema.", "Ils fréquentent l'Espace Jeunes d'Argelès-Gazost qui tient son repaire dans les anciens locaux de la gare. Ils se sont inscrits au projet cinéma qui leur a été proposé : faire un court métrage pour la 9ᵉ édition de Cineziq. Mais pas n'importe quel court ! Un film muet en noir et blanc qui parle de musique sans parole ! Et la musique alors ? Celle que leur offre le groupe « L'Oiseau Ravage » en charge du ciné-concert de 2024. Un beau cadeau qui démarre le processus de réalisation à l'envers. La musique sollicite l'imagination. Une histoire naît à partir des différentes atmosphères du morceau choisi. Après, ce n'est plus qu'écriture du scénario, tournage, montage. Pour les guider : deux intervenants cinéma et théâtre prodiguent les bons conseils. Le tournage a lieu durant la première semaine des vacances de la Toussaint. Le film sera présenté à l'ouverture du festival : on y fait la rencontre du génie qui veille sur Cineziq !", "Pour autant les collégiens de Pierrefitte-Nestalas et les lycéens d'Argelès-Gazost ne sont pas oubliés. Depuis plusieurs années Cineziq propose des interventions dans ces deux établissements. Trois films de la programmation à venir sont projetés et les élèves choisissent celui qui leur plait le plus. Expérience de la réception en commun, discussions à propos des thèmes abordés, éléments d'analyse filmique font partie de ces moments riches qu'animent des bénévoles de l'association.", "En fin de cycle les élèves rencontrent les musiciens du ciné concert en résidence au Petit Théâtre. Une chance pour les jeunes d'échanger avec les musiciens sur leurs conceptions d'accompagnement d'un film. Les films muets retrouvent une seconde vie."]}], "contact": "13 route de l'Aubisque, 65400 Argelès-Gazost · cineziq@gmail.com · www.cineziq.com · Tél. 07 81 35 21 65"}</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent);
+const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const VN={ptg:'Petit Théâtre de la Gare',cas:'Cinéma Le Casino',cha:'Chapiteau'};
+const VC={ptg:'var(--ptg)',cas:'var(--cas)',cha:'var(--cha)'};
+const vname=v=>VN[v]||v, vcol=v=>VC[v]||'var(--oth)';
+const vkey=v=>'v-'+String(v).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-');
+
+/* hero */
+$('ed').textContent='Festival cinéma musique · '+(D.edition||'')+' · Argelès-Gazost';
+{const m=String(D.dates||'').match(/^(.*?)\s+([a-zéû]+\s+\d{4})$/i);
+ if(m){$('dates').innerHTML=E(m[1].replace(/,\s*| et /g,' · '))+' <b>'+E(m[2])+'</b>'}else $('dates').textContent=D.dates||'';}
+$('lead').textContent=D.lead||'';
+if(D.covid)$('covid').innerHTML=`<div class="covid">${E(D.covid)}</div>`;
+$('contact').textContent=D.contact||'';
+
+const secs=[];
+const days=D.days||[];
+const hm=h=>{const m=String(h).match(/(\d+)h(\d*)/i);return m?+m[1]*60+(+m[2]||0):0};
+days.forEach(d=>d.rows.sort((a,b)=>hm(a[0])-hm(b[0])));
+if(days.length){
+  secs.push(['programme','Programme']);
+  const used=[...new Set(days.flatMap(d=>d.rows.map(r=>r[1])))];
+  const order=['cas','ptg','cha'];used.sort((a,b)=>(order.indexOf(a)+1||9)-(order.indexOf(b)+1||9));
+  $('legend').innerHTML=used.map(v=>`<span><i style="background:${vcol(v)}"></i>${E(vname(v))}</span>`).join('');
+  $('days').innerHTML=days.map(d=>{const p=d.d.split(' ');return `<div class="day"><h3>${E(p[0])} <span style="font-weight:400">${E(p.slice(1).join(' '))}</span></h3><ul>${
+    d.rows.map(r=>`<li><span class="t">${E(r[0])}</span><span class="w">${r[3]?`<a href="#${E(r[3])}">${E(r[2])}</a>`:E(r[2])}<span class="tag"><i style="background:${vcol(r[1])}"></i>${E(vname(r[1]))}</span></span></li>`).join('')
+  }</ul>${d.note?`<p class="resto">${E(d.note)}</p>`:''}</div>`}).join('');
+} else $('programme').remove();
+
+/* jours et lieux de chaque film, tirés de la grille */
+const where={};
+days.forEach((d,i)=>d.rows.forEach(r=>(r[4]||[]).forEach(id=>{(where[id]??={d:new Set(),v:new Set()});where[id].d.add('d'+i);where[id].v.add(r[1])})));
+
+const paras=p=>(Array.isArray(p)?p:[p]).filter(Boolean).map(x=>`<p>${E(x)}</p>`).join('');
+const films=D.films||[];
+if(films.length){
+  secs.push(['films','Films']);
+  $('fgrid').innerHTML=films.map(f=>{
+    const w=where[f.id]||{d:new Set(),v:new Set()};const vs=[...w.v];
+    const cls=vs.includes('cas')?'cas':vs.includes('ptg')?'ptg':vs.length?'oth':'';
+    const hay=[f.t,f.m,f.w,f.n,f.c,f.b,...(Array.isArray(f.p)?f.p:[f.p])].join(' ').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+    return `<article class="film ${cls}" id="${E(f.id)}" data-d="${E([...w.d].join(' '))}" data-v="${E(vs.map(vkey).join(' '))}" data-s="${E(hay)}">
+     ${f.img?`<div class="ph"><img src="${E(f.img)}" alt="${E(f.t)}" loading="lazy">${f.b?`<span class="badge">${E(f.b)}</span>`:''}</div>`:''}
+     <div class="bd">${!f.img&&f.b?`<span class="badge nob">${E(f.b)}</span>`:''}<h3>${E(f.t)}</h3>${f.m?`<p class="meta">${E(f.m)}</p>`:''}
+     ${f.w?`<p class="when">${E(f.w)}</p>`:''}${paras(f.p)}${f.n?`<p class="note">${E(f.n)}</p>`:''}${f.c?`<p class="crew"><strong>${E(f.c)}</strong></p>`:''}</div></article>`}).join('');
+
+  /* boutons de filtre : jours puis lieux réellement utilisés par les films */
+  const dayChips=days.map((d,i)=>[ 'd'+i, d.d.split(' ').slice(0,2).join(' ') ]).filter(([k])=>films.some(f=>where[f.id]?.d.has(k)));
+  const vset=[...new Set(films.flatMap(f=>[...(where[f.id]?.v||[])]))].filter(v=>v!=='cha');
+  vset.sort((a,b)=>(['cas','ptg'].indexOf(a)+1||9)-(['cas','ptg'].indexOf(b)+1||9));
+  const chips=[['all','Tous']].concat(dayChips.length>1?dayChips:[], vset.length>1?vset.map(v=>[vkey(v),vname(v)]):[]);
+  $('chips').innerHTML=chips.length>1?chips.map(([k,l],i)=>`<button type="button" class="chip" data-f="${E(k)}" aria-pressed="${i===0}">${E(l)}</button>`).join(''):'';
+  if(chips.length<=1)$('chips').remove();
+
+  let cur='all';
+  const cards=[...document.querySelectorAll('#fgrid .film')];
+  const apply=()=>{
+    const q=$('q').value.trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+    const words=q.split(/\s+/).filter(Boolean);
+    let n=0;
+    cards.forEach(c=>{
+      const okF=cur==='all'||(cur[0]==='d'?c.dataset.d.split(' ').includes(cur):c.dataset.v.split(' ').includes(cur));
+      const okQ=words.every(w=>c.dataset.s.includes(w));
+      c.hidden=!(okF&&okQ); if(!c.hidden)n++;
+    });
+    $('count').textContent=n+' film'+(n>1?'s':'')+(n<cards.length?' sur '+cards.length:'');
+    $('empty').hidden=n>0;
+  };
+  document.querySelectorAll('#chips .chip').forEach(b=>b.addEventListener('click',()=>{
+    cur=b.dataset.f;document.querySelectorAll('#chips .chip').forEach(x=>x.setAttribute('aria-pressed',x===b));apply();}));
+  $('q').addEventListener('input',apply);
+  apply();
+  /* un lien de la grille vers un film masqué remet les filtres à zéro */
+  document.querySelectorAll('.day a').forEach(a=>a.addEventListener('click',()=>{
+    const el=document.getElementById(a.getAttribute('href').slice(1));
+    if(el&&el.hidden){cur='all';$('q').value='';document.querySelectorAll('#chips .chip').forEach((x,i)=>x.setAttribute('aria-pressed',x.dataset.f==='all'));apply();}
+  }));
+} else $('films').remove();
+
+const mus=D.music||[];
+if(mus.length){
+  secs.push(['musique','Musique']);
+  $('gigs').innerHTML=mus.map(g=>`<article class="gig" id="${E(g.id)}">${g.w?`<p class="when">${E(g.w)}</p>`:''}
+   ${g.img?`<img src="${E(g.img)}" alt="${E(g.t)}" loading="lazy">`:''}<div class="bd"><h3>${E(g.t)}</h3>${g.m?`<p class="meta">${E(g.m)}</p>`:''}${paras(g.p)}
+   ${g.c?`<p class="crew"><strong>${E(g.c)}</strong></p>`:''}${g.n?`<p class="note">${E(g.n)}</p>`:''}</div></article>`).join('');
+} else $('musique').remove();
+
+const tx=D.texts||[],ph=D.extra_imgs||[];
+if(tx.length||ph.length){
+  secs.push(['textes','Textes']);
+  $('texts').innerHTML=tx.map(t=>`<div class="txt"><h3>${E(t.t)}</h3>${t.p.map(p=>`<p>${E(p)}</p>`).join('')}${t.s?`<p class="sig">${E(t.s)}</p>`:''}</div>`).join('');
+  $('photos').innerHTML=ph.map(p=>`<img src="${E(p.img)}" alt="${E(p.alt||'')}" loading="lazy">`).join('');
+} else $('textes').remove();
+
+$('secnav').innerHTML=secs.map(s=>`<a href="#${s[0]}">${s[1]}</a>`).join('');
+$('cta').innerHTML=(days.length?'<a class="btn" href="#programme">Voir le programme</a>':'')+(films.length?`<a class="btn${days.length?' o':''}" href="#films">Les films</a>`:'');
+}
+</script>
+</body>
+</html>

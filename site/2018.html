@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinéziq 2018 – Programme</title>
+<meta name="claude:search" content="Page d'archive du festival Cinéziq 2018 à Argelès-Gazost, festival cinéma et musique. On y parcourt le programme jour par jour, les films avec résumés, filtrables par jour, par lieu ou par mot-clé, les concerts et les textes de l'édition. Style affiche de festival, fond sombre, titres condensés et couleurs vives par lieu.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Barlow:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: festif, affiche de festival de village, chaleureux — même charte que la page 2026.
+   IDEA: le programme papier de l'année devenu site, mêmes couleurs par lieu.
+   PICTURE: la couverture d'origine en grand sur son propre fond flouté, puis les photos des films.
+   COLOUR and TYPE: nuit profonde, orange Casino, cyan Petit Théâtre, violet Chapiteau ; Antonio + Barlow.
+   LAYOUT: barre des années, hero, nav collante, grille horaire, cartes filtrables, musique, textes. */
+:root{color-scheme:light dark;--bg:light-dark(#f6f4f0,#101014);--card:light-dark(#fff,#1b1b22);--ink:light-dark(#16161a,#f2f0ec);--mute:light-dark(#5a5a63,#a9a8b2);--line:light-dark(#dedad2,#2c2c36);--cas:#e8901a;--ptg:#1ba3dc;--cha:#9a2f93;--grn:#2f9a52;--oth:#6f6f7a;--acc:#7a3d97}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Antonio,"Arial Narrow",sans-serif;font-weight:700;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(34px,5vw,52px)}h3{font-size:24px}
+a{color:inherit}img{display:block;max-width:100%}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>.yrs{background:#0b0b0f;color:#fff}.yrs .s{display:flex;gap:2px;max-width:1240px;margin:0 auto;padding:0 max(5vw,16px);overflow-x:auto;scrollbar-width:none;align-items:center}.yrs .h{font:700 18px Antonio,sans-serif;text-decoration:none;padding:12px 14px 12px 0;flex:none;color:#f6b321}.yrs a.y{flex:none;padding:12px 10px;font:600 15px Barlow,sans-serif;text-decoration:none;opacity:.7;color:#fff}.yrs a.y:hover{opacity:1}.yrs a[aria-current]{opacity:1;box-shadow:inset 0 -3px 0 #f6b321}</style>
+<nav class="yrs" aria-label="Éditions"><div class="s"><a class="h" href="index.html">Cinéziq · archives</a><a class="y" href="2026.html">2026</a><a class="y" href="2025.html">2025</a><a class="y" href="2024.html">2024</a><a class="y" href="2023.html">2023</a><a class="y" href="2022.html">2022</a><a class="y" href="2021.html">2021</a><a class="y" href="2020.html">2020</a><a class="y" href="2019.html">2019</a><a class="y" href="2018.html" aria-current=page>2018</a><a class="y" href="2017.html">2017</a><a class="y" href="2016.html">2016</a></div></nav><script>{const a=document.querySelector(".yrs [aria-current]");if(a){const s=a.parentElement;s.scrollLeft=a.offsetLeft-s.clientWidth/2+a.offsetWidth/2}}</script>
+
+<style>
+.hero{position:relative;min-height:min(92vh,820px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);background:#0b0b0f;color:#fff;overflow:hidden}
+.hero .bg{position:absolute;z-index:0;inset:-60px;background:url(img/2018/couverture.jpg) center/cover;filter:blur(28px) saturate(1.3);opacity:.75}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,8,12,.88) 0%,rgba(8,8,12,.5) 55%,rgba(8,8,12,.15))}
+.hero .txt{position:relative;z-index:1;padding:clamp(32px,6vw,80px) max(5vw,16px);display:flex;flex-direction:column;justify-content:flex-end;gap:18px}
+.hero .ed{font:600 15px Barlow;opacity:.85}
+.hero h1{font-size:clamp(64px,11vw,148px);letter-spacing:-.01em;color:#f6b321}
+.hero h1 span{display:block;font-size:.38em;font-weight:400;color:#cfe86a}
+.hero .dates{font:700 clamp(28px,4vw,52px)/1.1 Antonio;color:#fff}
+.hero .dates b{color:var(--cas)}
+.hero p{max-width:34em;margin:0;font-size:18px}
+.hero .covid{background:rgba(255,255,255,.12);border-left:4px solid #f6b321;padding:12px 16px;max-width:34em;font-size:16px}
+.hero .poster{position:relative;z-index:1;align-self:center;justify-self:center;padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.hero .poster img{width:min(100%,440px);max-height:78vh;object-fit:contain;box-shadow:0 30px 70px rgba(0,0,0,.6);transform:rotate(2deg);background:#fff}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font:600 16px Barlow;text-decoration:none;background:#fff;color:#111}
+.btn.o{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.7)}
+.btn:focus-visible{outline:3px solid var(--ptg);outline-offset:2px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.hero .poster{order:-1;padding-bottom:0}.hero .poster img{width:min(70vw,300px)}}
+</style>
+<header class="hero">
+  <div class="bg" aria-hidden="true"></div>
+  <div class="txt">
+    <div class="ed" id="ed"></div>
+    <h1>Cinéziq<span>programme 2018</span></h1>
+    <div class="dates" id="dates"></div>
+    <p id="lead"></p>
+    <div id="covid"></div>
+    <div class="cta" id="cta"></div>
+  </div>
+  <div class="poster"><img src="img/2018/couverture.jpg" alt="Couverture du programme Cinéziq 2018"></div>
+</header>
+
+<style>
+nav.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.top .scroll{display:flex;gap:4px;max-width:1240px;margin:0 auto;padding:0 max(5vw,16px);overflow-x:auto;scrollbar-width:none}
+nav.top a{flex:none;padding:16px 12px;font:600 16px Barlow;text-decoration:none;color:var(--mute)}
+nav.top a:hover,nav.top a:focus-visible{color:var(--ink)}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll" id="secnav"></div></nav>
+
+<style>
+#programme .head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:28px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:15px;color:var(--mute)}
+.legend i,.tag i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:1px}
+.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.day h3{padding:16px 20px;color:#fff;font-size:30px;background:var(--cha)}
+.day ul{list-style:none;margin:0;padding:8px 0}
+.day li{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:4px 12px;padding:10px 20px;border-top:1px solid var(--line)}
+.day li:first-child{border-top:0}
+.day .t{font:700 20px Antonio;white-space:nowrap}
+.day .w a{font-weight:600;text-decoration:none}.day .w a:hover{text-decoration:underline}
+.tag{font-size:14px;color:var(--mute);display:block}
+.resto{margin:0;padding:12px 20px;font-size:14px;color:var(--mute);border-top:1px dashed var(--line)}
+</style>
+<section class="band" id="programme"><div class="wrap">
+  <div class="head"><h2>En résumé</h2><div class="legend" id="legend"></div></div>
+  <div class="days" id="days"></div>
+</div></section>
+
+<style>
+#films{background:light-dark(#efe9df,#16161c)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 10px}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Barlow;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:focus-visible,.search input:focus-visible{outline:3px solid var(--ptg);outline-offset:2px}
+.search{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:0 0 28px}
+.search input{font:16px Barlow;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);width:min(100%,380px)}
+.count{color:var(--mute);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:22px}
+.film{background:var(--card);border-radius:14px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;scroll-margin-top:80px}
+.film .ph{position:relative;aspect-ratio:16/8.6;background:#222}
+.film .ph img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;left:12px;bottom:12px;background:var(--cha);color:#fff;font:700 16px Antonio;padding:4px 10px;transform:rotate(-3deg)}
+.film .bd{padding:18px 20px 22px;display:flex;flex-direction:column;gap:8px}
+.film .nob{position:static;align-self:flex-start;transform:rotate(-2deg)}
+.film h3{font-size:28px}
+.film.cas h3{color:var(--cas)}.film.ptg h3{color:var(--ptg)}.film.oth h3{color:light-dark(#7a3d97,#c58ad8)}
+.meta{font-style:italic;font-size:15px;color:var(--mute);margin:0}
+.when{font:700 18px Antonio;margin:2px 0 0}
+.film p{margin:0;font-size:16px}
+.note{color:#c0247a;font-style:italic}
+:root[data-theme=dark] .note{color:#ff6fb0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .note{color:#ff6fb0}}
+.crew{font-size:15px}
+.empty{color:var(--mute);margin:0}
+</style>
+<section class="band" id="films"><div class="wrap">
+  <h2>Les films au programme</h2>
+  <div class="filters" role="group" aria-label="Filtrer les films par jour ou par lieu" id="chips"></div>
+  <div class="search"><input id="q" type="search" placeholder="Rechercher un film, un réalisateur, un mot…" aria-label="Rechercher un film"><span class="count" id="count" aria-live="polite"></span></div>
+  <div class="grid" id="fgrid"></div>
+  <p class="empty" id="empty" hidden>Aucun film ne correspond à ces critères.</p>
+</div></section>
+
+<style>
+#musique{background:var(--cha);color:#fff}
+#musique h2{margin-bottom:28px}
+.gigs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:22px}
+.gig{background:rgba(0,0,0,.22);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;scroll-margin-top:80px}
+.gig .when{background:var(--ptg);padding:10px 18px;margin:0;font-size:19px}
+.gig img{width:100%;aspect-ratio:16/8.6;object-fit:cover;background:#fff}
+.gig .bd{padding:18px 20px 22px;display:flex;flex-direction:column;gap:10px}
+.gig h3{font-size:30px}.gig p{margin:0;font-size:16px}
+.gig .meta{color:#f0dcef}
+.gig .crew{opacity:.92}
+.gig .note{color:#ffd0ea}
+</style>
+<section class="band" id="musique"><div class="wrap"><h2>Musique</h2><div class="gigs" id="gigs"></div></div></section>
+
+<style>
+#textes{background:var(--grn);color:#fff}
+#textes h2{margin-bottom:22px}
+.texts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(24px,4vw,56px)}
+.txt h3{font-size:30px;margin-bottom:12px;color:#fff}
+.txt p{margin:0 0 14px;max-width:68ch}
+.txt .sig{font:700 24px Antonio}
+.photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px;margin-top:30px}
+.photos img{border-radius:14px;width:100%;aspect-ratio:4/3;object-fit:cover}
+</style>
+<section class="band" id="textes"><div class="wrap"><h2>Les textes de l'édition</h2><div class="texts" id="texts"></div><div class="photos" id="photos"></div></div></section>
+
+<style>
+footer{background:#08080b;color:#8d8c95;font-size:14px;padding:22px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between}
+footer strong{color:#fff}
+</style>
+<footer><div class="wrap"><span><strong>Cinéziq · festival cinéma musique · Argelès-Gazost · 2018</strong><br><span id="contact"></span></span><span>Contenu retranscrit du programme papier 2018 ; quelques coquilles de retranscription peuvent subsister.</span></div></footer>
+
+<script type="application/json" id="data">{"year": 2018, "edition": "3ᵉ édition", "dates": "23, 24 et 25 février 2018", "lead": "« Musique et amour au cinéma » : la troisième édition rouvre l'ancienne salle de la Terrasse, propose un dimanche à Bollywood et le ciné-concert Les Hommes le dimanche.", "accent": "#7a3d97", "cover": "img/2018/couverture.jpg", "days": [{"d": "Vendredi 23 février", "rows": [["19h", "cha", "Ouverture du festival avec La Fanfare du fond du bus et plus si affinités", "lafanfaredufonddubus", ["lafanfaredufonddubus"]], ["20h30", "cas", "Patti Cake$", "patticake", ["patticake"]], ["21h", "ptg", "Ciné-concert : Les Hommes le dimanche", "leshommesledimanche", ["leshommesledimanche"]]], "note": "Restauration sous le chapiteau au Petit Théâtre"}, {"d": "Samedi 24 février", "rows": [["11h", "cas", "Don Giovanni", "dongiovanni", ["dongiovanni"]], ["14h30", "cas", "Coco", "coco", ["coco"]], ["17h", "cas", "Félicité", "felicite", ["felicite"]], ["20h30", "cas", "Barbara", "barbara", ["barbara"]], ["11h", "ptg", "Walk the Line", "walktheline", ["walktheline"]], ["14h30", "ptg", "A Film About Kids and Music, Sant Andreu Jazz Band", "afilmaboutkidsandmusicsantandreujazzband", ["afilmaboutkidsandmusicsantandreujazzband"]], ["17h", "ptg", "Le Salon de musique", "lesalondemusique", ["lesalondemusique"]], ["21h", "ptg", "Bagarres au King Créole", "bagarresaukingcreole", ["bagarresaukingcreole"]], ["11h", "Salle de la Terrasse", "I Go Back Home : Jimmy Scott", "igobackhomejimmyscott", ["igobackhomejimmyscott"]], ["14h30", "Salle de la Terrasse", "Valse pour Monica", "valsepourmonica", ["valsepourmonica"]], ["17h", "Salle de la Terrasse", "Confession d'un disparu", "confessiondundisparu", ["confessiondundisparu"]], ["20h30", "Salle de la Terrasse", "Le Tango des nuits finlandaises", "letangodesnuitsfinlandaises", ["letangodesnuitsfinlandaises"]], ["17h", "Farfadets", "Le Vent dans les roseaux et Cie", "leventdanslesroseauxetcie", ["leventdanslesroseauxetcie"]], ["19h", "cha", "Concert avec Le Mystère des éléphants", "lemysteredeselephants", ["lemysteredeselephants"]], ["23h", "cha", "Concert avec Legraux Tobrogoï", "legrauxtobrogoi", ["legrauxtobrogoi"]]], "note": "Restauration sous le chapiteau au Petit Théâtre, midi et soir"}, {"d": "Dimanche 25 février", "rows": [["11h", "cas", "Trois couleurs : Bleu", "troiscouleursbleu", ["troiscouleursbleu"]], ["14h30", "cas", "Éclairage intime", "eclairageintime", ["eclairageintime"]], ["17h", "cas", "La Leçon de piano", "lalecondepiano", ["lalecondepiano"]], ["20h30", "cas", "Chavela Vargas", "chavelavargas", ["chavelavargas"]], ["11h", "ptg", "Pianomania", "pianomania", ["pianomania"]], ["14h30", "ptg", "Le Chanteur de Gaza", "lechanteurdegaza", ["lechanteurdegaza"]], ["17h", "ptg", "Ciné-concert : Les Hommes le dimanche", "leshommesledimanche", ["leshommesledimanche"]], ["11h", "Salle de la Terrasse", "Om Shanti Om, partie 1", "omshantiom", ["omshantiom"]], ["12h30", "Salle de la Terrasse", "Entracte : repas indien", null, []], ["13h30", "Salle de la Terrasse", "Om Shanti Om, partie 2", "omshantiom", ["omshantiom"]], ["17h", "Salle de la Terrasse", "Free Dance", "freedance", ["freedance"]], ["14h30", "Farfadets", "Rubato et autres courts de l'ESMA", "rubatoetautrescourtsdelesma", ["rubatoetautrescourtsdelesma"]], ["19h", "cha", "Concert avec Turbo Niglo", "turboniglo", ["turboniglo"]]], "note": "Restauration sous le chapiteau au Petit Théâtre, midi et soir"}], "films": [{"t": "Les Hommes le dimanche", "img": "img/2018/leshommesledimanche.jpg", "b": "ciné-concert", "m": "Fiction réalisée par Robert Siodmak (1929) · Durée : 1h16 · Avec Brigitte Borchert, Christl Ehlers, Annie Schreyer", "p": ["Cineziq a proposé à une belle équipe de musiciens de choisir parmi un panel de films très différents celui qui leur plairait le plus.", "« Les hommes, le Dimanche » de Robert Siodmak (1929) s'est imposé. À cela rien d'étonnant.", "Le film est d'une liberté formelle qui s'accorde bien avec l'art de l'improvisation. Il fait l'éloge d'un Berlin insouciant au faîte des années folles. C'est une ville machine où chacun vaque, empressé, à ses occupations et fonce vers son avenir.", "Sauf le dimanche, jour de repos.", "Temps des amourettes qui se nouent près des lacs qui jouxtent la capitale.", "Le film suit les déambulations amoureuses de deux couples et capte en finesse les différentes attentes.", "A mi chemin entre « L'homme et la caméra » de Vertov et « Partie de campagne de Renoir » le film se prête on ne peut mieux à l'esprit d'une ballade subtile.", "Cinq personnages jouent dans ce film les mêmes rôles qu'ils tiennent dans la vie : chauffeur de taxi, vendeuse de chaussures, vendeuse de disques, représentant en vin, figurant. Ils sont simplement des hommes et des femmes de la ville. Wolfgang fait la connaissance de Christl et l'invite à l'accompagner à un pique-nique, le lendemain, à la plage du Wannsee, haut lieu de loisirs berlinois. Le même soir, un ami, Erwin, et sa femme, Annie, se disputent alors qu'ils avaient prévu d'aller au cinéma. Le jour d'après, Erwin se lève et rejoint seul Wolfgang. Christl est là, avec son amie Brigitte. Le quatuor se rend à la plage…"], "c": "Mise en musique par Eric Avondo (guitare électrique), Colin Jore (basse, contrebasse), Fabien Vergez (sax ténor), Fabien Duscombs (batterie)", "id": "leshommesledimanche", "w": "Vendredi 23 février · 21h · Petit Théâtre de la Gare / Dimanche 25 février · 17h · Petit Théâtre de la Gare"}, {"t": "Om Shanti Om", "img": "img/2018/omshantiom.jpg", "b": "un dimanche à Bollywood", "m": "Fiction réalisée par Farah Khan (2007) · Durée : 2h42 · Avec Shah Rukh Khan, Arjun Rampal, Kiron Kher", "p": ["Dans les années 1970, Om Prakash Makhija est un junior artist, c'est à dire un figurant. Il court les castings avec son copain Pappu et discute chaque jour avec son rêve : Shanti, la merveilleuse star dont le visage orne d'immenses panneaux publicitaires. Au passage, il croise Rishi Kapoor, Dharmendra et autres héros populaires. Ses espoirs fleurissent. Pour finir réduits en cendre par l'ignoble producteur Mukesh Mehra.", "envisager le thème Musique et Amour du Cineziq 2018 sans projeter un film de Bollywood dont l'amour et la musique constituent le fond de commerce ?", "Mais il fallait oser. Oser un film de 2h40, issu de la plus pure industrie du cinéma de Bombay qui sacrifie à tous les codes du genre. Cineziq l'a fait. Que ceux qui détestent ce cinéma, son aspect kitsch, sa frénésie, sa débauche, ses outrances, se rassurent, nous ne les obligerons pas à assister à la projection de Om Shanti Om, d'autres films seront projetés pendant ce moment.", "Que les fans de ce type de cinéma y trouvent leur compte est un plaisir que Cineziq souhaite offrir au public amateur. Il retrouvera sous la direction d'une réalisatrice chevronnée, Farah Khan, un film culte qui fascine les indiens. Ils vivent souvent par procuration des histoires d'amour que la survivance des castes freine encore beaucoup.", "Mais Cineziq souhaite surtout faire découvrir ce cinéma à ceux qui ne le connaissent pas, qui en ont entendu parler et qui éprouveraient une curiosité. « Om Shanti Om » est tout à la fois un hommage et une satire du cinéma indien. Les acteurs Shahrukh Khan et Deepika Padukone font partie du panthéon des acteurs. Ils se prêtent aux méandres du scénario qui tout à la fois érige une mythologie tout en la pastichant.", "Le film « Om Shanti Om » parle d'un film dont le tournage a été interrompu et qui reprend trente", "ans après, en nous montrant l'envers du décor. Pour encourager les curieux et tous les autres Cineziq suggère une diffusion qui tienne compte des deux parties officielles du film. Nous rendrons concrète cette coupure par un entracte d'une heure au cours duquel sera proposé une restauration indienne. Histoire de déguster tout en prenant son temps."], "n": "Projection dimanche 25 février à 11h salle de la Terrasse. Repas indien à 12h30 suivi de la 2ᵉ partie du film à 13h30. Réservation pour le repas auprès de l'équipe de Cinéziq jusqu'au samedi 24/02 au soir.", "id": "omshantiom", "w": "Dimanche 25 février · 11h · Salle de la Terrasse / Dimanche 25 février · 13h30 · Salle de la Terrasse"}, {"t": "Éclairage intime", "m": "Fiction réalisée par Ivan Passer (1965). Durée : 1h11 · Avec Zdenek Bezusek, Karel Blazek, Vera Kresadlova", "p": "Petr et Bambas sont d'anciens camarades de conservatoire. Petr, aujourd'hui soliste violoncelliste à Prague, vient donner un concert dans la ville de province où Bambas, directeur d'une école de musique, l'a invité pour compléter l'orchestre local. Petr est accompagné de sa jeune amie. Bambas les accueille dans sa maison, où il vit avec sa femme, ses enfants et.… ses beauxparents.", "img": "img/2018/eclairageintime.jpg", "id": "eclairageintime", "w": "Dimanche 25 février · 14h30 · Cinéma Le Casino"}, {"t": "Le Salon de musique", "m": "Fiction réalisée par Satyajit Ray (1958). Durée : 1h40 · Avec Chabbi Biswas, Padma Devi, Ganda Pada Basu", "p": "Dans l'Inde colonisée. Un vieux maharadjah solitaire, vivant dans son palais délabré, est tiré de sa rêverie par un air de musique qui vient de la maison voisine. Le propriétaire, un usurier, fête l'ainitiation » de son jeune fils. Le maharadjah se souvient alors de celle de son prope fils, Kohoka. À cette époque, il connaissait le bonheur parfait, galopant sur des pur-sang, s'adonnant à la musique et choyant son épouse et son petit garçon. Il avait organisé une grande fête pour le jour de l'an. C'est alors que sa femme et son fils ont péri dans un naufrage. Il s'était alors replié sur lui-même, n'ayant plus goût à la fête. Sa rivalité avec le propriétaire va ranimer sa ferveur artistique.", "img": "img/2018/lesalondemusique.jpg", "id": "lesalondemusique", "w": "Samedi 24 février · 17h · Petit Théâtre de la Gare"}, {"t": "La Leçon de piano", "m": "Fiction réalisée par Jane Campion (1993). Durée : 2h01 · Avec Holly Hunter Harvey Keïtel, Sam Neill", "p": "Au XIXe siècle, Ada, une pianiste muette, quitte l'Écosse avec sa fille Flora pour la NouvelleZélande, où elle doit épouser un homme qu'elle n'a jamais vu, Alistair Stewart. En dépit des difficultés de l'entreprise, la jeune femme n'a pas voulu se séparer de son piano. Mais sur la plage où elle débarque, Stewart refuse d'assurer le transport de l'instrument, qu'Ada, dépitée, est obligée d'abandonner. Stewart finit par vendre l'encombrant piano à Baines, un autre colon, pratiquement aussi fruste que lui. Baines fait à Ada une proposition incongrue, que la jeune femme accepte pourtant. En échange de privautés de plus en plus poussées, elle regagnera touche par touche son piano.", "img": "img/2018/lalecondepiano.jpg", "id": "lalecondepiano", "w": "Dimanche 25 février · 17h · Cinéma Le Casino"}, {"t": "Patti Cake$", "m": "Fiction réalisée par Geremy Jasper (2017) Durée : 2h48 · Avec Danielle Macdonald, Bridget Everett, Siddharth Dhananjay", "p": "Patricia Dombrowski, alias Patti Cake$, a 23 ans. Elle rêve de devenir la star du hip-hop, rencontrer O-Z, son dieu du rap et surtout fuir sa petite ville du New Jersey et son job de serveuse dans un bar miteux. Elle doit cependant s'occuper de Nana, sa grand-mère qu'elle adore, et de Barb, sa mère, une chanteuse ratée et totalement instable. Un soir, au cours d'un « battle » sur un parking, elle révèle tout son talent de slammeuse. Elle s'embarque alors dans une aventure musicale avec Jheri, son meilleur ami et Basterd, un musicien mutique et asocial.", "img": "img/2018/patticake.jpg", "id": "patticake", "w": "Vendredi 23 février · 20h30 · Cinéma Le Casino"}, {"t": "Don Giovanni", "m": "Fiction réalisée par Joseph Losey (1979). Durée : 2h50 · Avec Ruggero Raimondi, José Van Dam, Kiri Te Kanawa", "p": "Don Giovanni, grand seigneur, entend faire siennes toutes les femmes dont il s'éprend. Ce coureur de jupons invétéré n'aura été fidèle que trois petits jours à donna Elvira, son épouse légitime, avant de s'intéresser à d'autres conquêtes. Pour l'heure, don Giovanni cherche à séduire donna Anna. Alors que Leporello, son valet, fait le guet, il s'introduit dans sa demeure, mais est surpris en flagrant délit par le père de la jeune femme. Souhaitant laver l'honneur de sa fille, ce dernier provoque don Giovanni en duel, et meurt. Folle de douleur, donna Anna jure de venger son père par la main de son amant, don Ottavio. Mais don Giovanni s'est déjà épris de Zerlina, une paysanne, le jour même de ses noces…", "img": "img/2018/dongiovanni.jpg", "id": "dongiovanni", "w": "Samedi 24 février · 11h · Cinéma Le Casino"}, {"t": "Walk the Line", "m": "Fiction réalisée par James Mangold (2005) Durée : 2h16 · Avec Joaquin Phoenix, Reese Witherspoon", "p": "Lors d'un concert à la prison de Folsom, Johnny Cash se souvient de son enfance. Il est tout jeune quand un accident provoque la mort de Jack, son frère aîné, le préféré de son père. Celui-ci en voudra toute sa vie au jeune Johnny. A l'armée, il compose ses premières chansons, puis épouse un amour de jeunesse dont il aura quatre filles. Il tente de gagner sa vie en se produisant avec son groupe. Un jour, il passe une audition devant Sam Phillips, le redoutable patron de Sun Records, célèbre pour avoir lancé Elvis Presley. Phillips décide de prendre Johnny sous contrat. Peu après, Johnny rencontre une jeune et ravissante chanteuse : June Carter…", "img": "img/2018/walktheline.jpg", "id": "walktheline", "w": "Samedi 24 février · 11h · Petit Théâtre de la Gare"}, {"t": "Bagarres au King Créole", "m": "Fiction réalisée par Michael Curtiz (1958) Durée : 1h 56 · Avec Carolyn Jones, Paul Stewart, Elvis Presley", "p": "Danny Fisher, jeune rebelle, travaille la nuit comme serveur dans un night-club qui devient très vite un endroit à la mode. Jaloux de ce succès, Maxie Fields, un chef de gang local, ordonne à Danny d'oeuvrer pour lui et de chanter dans son établissement : le King Créole. Mais, Danny refuse.", "img": "img/2018/bagarresaukingcreole.jpg", "id": "bagarresaukingcreole", "w": "Samedi 24 février · 21h · Petit Théâtre de la Gare"}, {"t": "Trois couleurs : Bleu", "m": "Fiction réalisée par Krzysztof Kieslowski (1993) · Durée : 1h30 · Avec Juliette Binoche, Benoît Régent, Florence Pernel", "p": "Julie se réveille à l'hôpital après le terrible accident de voiture qui a coûté la vie à son mari, Patrice, un compositeur célèbre, et à sa fille, la petite Anna. Elle essaie de se suicider mais n'y parvient pas. Olivier, l'ami des bons comme des mauvais jours, se précipite à son chevet…", "img": "img/2018/troiscouleursbleu.jpg", "id": "troiscouleursbleu", "w": "Dimanche 25 février · 11h · Cinéma Le Casino"}, {"t": "Barbara", "m": "Fiction réalisée par Mathieu Amalric (2017). Durée : 1h38 · Avec Jeanne Balibar Mathieu Amalric, Vincent Peirani", "p": "Une actrice va jouer Barbara, le tournage commencer bientôt. Elle travaille son personnage, la voix, les chansons, les partitions, les gestes, le tricot, les scènes à apprendre, ça va, ça avance, ça grandit, ça l'envahit même. Le réalisateur aussi travaille, par ses rencontres, par les archives, la musique, il se laisse submerger, envahir comme elle, par elle.", "img": "img/2018/barbara.jpg", "id": "barbara", "w": "Samedi 24 février · 20h30 · Cinéma Le Casino"}, {"t": "Valse pour Monica", "m": "Fiction réalisée par Per Fly (2013). Durée : 1h45 · Avec Edda Magnason, Sverrir Gudnason", "p": "Au début des années 1960, Monica Zetterlund est une jeune suédoise de caractère et ambitieuse, déterminée à devenir une célèbre chanteuse de jazz de son époque. Pour ce faire, elle n'hésite pas à se lancer pleinement dans la carrière de ses rêves en se produisant dans les clubs de jazz les plus animés de Stockholm avant de conquérir ceux de New York. C'est là même qu'elle rencontre les légendes du jazz comme Miles Davis, Bill Evans ou encore Ella Fitzgerald. Mais pour accomplir ses rêves de gloire, Monica ne laisse plus de place à sa vie de famille, à son rôle de mère ni même à sa vie amoureuse. Exigeante et rigoureuse, en quête perpétuelle de reconnaissance, elle se sent désemparée face à ses sacrifices, prix à payer de sa formidable réussite…", "img": "img/2018/valsepourmonica.jpg", "id": "valsepourmonica", "w": "Samedi 24 février · 14h30 · Salle de la Terrasse"}, {"t": "Félicité", "m": "Fiction réalisée par Alain Gomis (2017). Durée : 2h03 · Avec Véronique Beya Mputu, Gaetan Claudia, Papi Mpaka", "p": "Entourée de musiciens, Félicité chante le soir dans un bar de Kinshasa. Cette femme libre et fière voit soudain sa vie basculer lorsqu'elle apprend que son fils Samo a eu un accident de moto. l'adolescent de 14 ans doit être rapidement opéré sinon il risque d'être amputé d'une jambe. Mais pour que le chirurgien consente à l'opérer, il faut que Félicité réunisse une somme d'argent conséquente. Commence alors pour la jeune femme une course contre la montre dans les rues pauvres de ville afin de réunir la somme. Mais, entre les arnaqueurs, les mauvais payeurs et la désapprobation familiale, la quête de Félicité s'annonce très difficile.", "img": "img/2018/felicite.jpg", "id": "felicite", "w": "Samedi 24 février · 17h · Cinéma Le Casino"}, {"t": "Le Chanteur de Gaza", "m": "Fiction réalisée par Hany Abu-Assad (2015) Durée : 1h35 · Avec Tawfeek Barhom, Kais Attalah, Hiba Attalah", "p": "Elevé dans un camp de réfugiés à Gaza, le jeune Mohammed Assaf est passionné par le charme de la musique depuis son enfance lorsqu'il chantait déjà dans les mariages ou autres réceptions privées. Mais aujourd'hui âgé de vingt-cinq ans, le jeune homme ambitieux souhaïte plus que tout réussir à concrétiser son plus grand rêve : devenir un grand chanteur. Aussi décide-t-il de voyager de la bande de Gaza jusqu'en Egypte afin de participer à l'émission télévisée « Arab Idol ». Sans passeport, il parvient à passer la frontière au cours d'un dangereux périple et à atteindre l'hôtel où se déroulent les auditions…", "img": "img/2018/lechanteurdegaza.jpg", "id": "lechanteurdegaza", "w": "Dimanche 25 février · 14h30 · Petit Théâtre de la Gare"}, {"t": "Free Dance", "m": "Fiction réalisée par Michael Damian (2016). Durée : 1h37 · Avec Keenan Kampa, Nicholas Galitzine, Jane Seymour", "p": "Originaire du Midwest, la jeune ballerine Ruby Adams arrive à New York avec des rêves plein la tête. Alors qu'elle tente de trouver son style dans son école, elle recontre Johnnie Blackwell, un violoniste anglais talentueux, dans le métro. Bien que tout les oppose, ils décident d'unir leurs forces pour gagner un concours. L'enjeu ? Une bourse d'un montant de 25 000 dollars et la promesse d'intégrer un prestigieux conservatoire. Pour se démarquer et donner de la modernité à leur prestation, ils font appel à la troupe de danse The SwitchSteps. Le compte à rebours a commencé…", "img": "img/2018/freedance.jpg", "id": "freedance", "w": "Dimanche 25 février · 17h · Salle de la Terrasse"}, {"t": "Le Tango des nuits finlandaises", "m": "Documentaire réalisé par Viviane Blumenschein (2014) · Durée : 1h22", "p": "Du tango finlandais? Chino Laborde, Diego Kvitko et Pablo Greco sont des musiciens argentins, expansifs, passionnés, et convaincus d'incarner le véritable tango. Au cours d'un voyage en Finlande, ils découvrent un monde de forêts, de lacs, de lumineuses nuits d'été, et de musiciens taiseux amateurs de tango. Ce road movie musical capture avec tendresse et humour la rencontre de deux mondes, qui au-delà de leurs différences, partagent le même amour de la musique.", "img": "img/2018/letangodesnuitsfinlandaises.jpg", "id": "letangodesnuitsfinlandaises", "w": "Samedi 24 février · 20h30 · Salle de la Terrasse"}, {"t": "Confession d'un disparu", "m": "Documentaire réalisé par Petr Václav (2015) Durée : 1h19", "p": "On sait peu de choses sur Josef Mysliveček (1737 — 1781), un des compositeurs les plus prolifiques de l'opéra italien du XVIIIe siècle. C'est dans la correspondance avec son ami Mozart que se trouve le seul véritable « portrait » de celuici. Organisé autour des répétitions orchestrales de l'opéra Olimpiade, et de pérégrinations en Italie, ce film documentaire, de l'ancien pensionnaire à la Villa Medicis Petr Vaclav, retrace le destin de ce grand artiste d'opéra italien aujourd'hui quasiment oublié.", "img": "img/2018/confessiondundisparu.jpg", "id": "confessiondundisparu", "w": "Samedi 24 février · 17h · Salle de la Terrasse"}, {"t": "A Film About Kids and Music, Sant Andreu Jazz Band", "m": "Documentaire réalisé par Ramon Tort (2012). Durée : 1h41", "p": "Joan Chamorro, jazzman espagnol, forme depuis des années des jeunes musiciens et musiciennes à un jazz joyeux, festif et communicatif. Il a sous sa responsabilité une flambée de talents : Andrea Motis bien sûr mais aussi Eva Fernandez et d'autres musiciens, tous très jeunes, qu'il met en valeur dans son Sant Andreu Jazz Band. Il faut les écouter pour se convaincre du bonheur que transmet cet homme et ses jeunes musiciennes et musiciens.", "img": "img/2018/afilmaboutkidsandmusicsantandreujazzband.jpg", "id": "afilmaboutkidsandmusicsantandreujazzband", "w": "Samedi 24 février · 14h30 · Petit Théâtre de la Gare"}, {"t": "Chavela Vargas", "m": "Documentaire réalisé par Catherine Gund Daresha (2017). Durée : 1h33", "p": "Figure de proue de la musique mexicaine Ranchera, Chavela Vargas, restera à jamais empreinte de récits et de légendes. Vêtue comme un homme, fumant et buvant comme un homme, portant un pistolet, « la dame au poncho rouge, cheveux d'argent et chair brune » comme la décrivait le chanteur espagnol Joaquin Sabina, n'a cessé d'affirmer sa singularité, son identité et sa passion pour la musique et les textes engagés. De Frida Kahlo à Pedro Almodovar, artiste inspirante et inspirée, ce récit composé d'images rares nous révèle une femme à la vie iconoclaste et éternelle.", "img": "img/2018/chavelavargas.jpg", "id": "chavelavargas", "w": "Dimanche 25 février · 20h30 · Cinéma Le Casino"}, {"t": "Pianomania", "m": "Documentaire réalisé par Robert Cibis Lilian Franck (2010). Durée : 1h30", "p": "Stefan Knüpfer est passé maître dans l'art délicat d'accorder les pianos. Un an avant l'enregistrement qu'il veut historique de « L'Art de la fugue » de Bach, le pianiste Pierre-Laurent Aimard lui demande de préparer le piano à queue numéro 109. Stefan Knüpfer se plonge dans l'étude des instruments à l'époque du compositeur de Leipzig et y introduit des expériences à base d'absorbeurs de son en feutre et de réflecteurs en verre. Pour Lang Lang, perturbé par le décalage horaire, Stefan Knüpfer recherche un tabouret capable de résister à son jeu vigoureux. Alfred Brendel lui fait part de ses demandes spécifiques.", "img": "img/2018/pianomania.jpg", "id": "pianomania", "w": "Dimanche 25 février · 11h · Petit Théâtre de la Gare"}, {"t": "I Go Back Home : Jimmy Scott", "m": "Documentaire réalisé par Yoon-ha Chang (2016) · Durée : 1h38", "p": "Producteur et compositeur Ralf Kemper a une obsession: remettre sur le devant de la scène une légende du jazz complètement oubliée. Quand il le retrouve, Jimmy Scott a 85 ans et est quasiment grabataire. Aidé de ses anciens amis, Quincy Jones, Joe Pesci et James Moody, Kemper veut réaliser son rêve. Il ne reculera devant aucune dépense et mettra tout en œuvre pour enregistrer la voix unique de Scott avant qu'il ne soit trop tard.", "img": "img/2018/igobackhomejimmyscott.jpg", "id": "igobackhomejimmyscott", "w": "Samedi 24 février · 11h · Salle de la Terrasse"}, {"t": "Le Vent dans les roseaux et Cie", "m": "Film d'animation réalisé par Arnaud Demuynck, Nicolas Liguori, Anaïs Sorrentino, Madina Iskhakova, Rémi Durin (2016). Durée : 1h02", "p": "Un troubadour venu d'Orient se fait confisquer ses instruments dans un pays où le roi a interdit la musique. Îl y rencontre Eliette, une jeune fille de 8 ans, qui a sculpté en cachette une flûte dans un roseau sauvage… Cette jolie collection de courts métrages sur le thème de la liberté, reliés par les présentations d'une chouette parlante, recèle au moins deux pépites. Le film qui donne son titre au programme, d'abord, sur l'amitié, dans un royaume imaginaire où la musique est interdite, entre un troubadour privé d'instruments et une fillette qui a sculpté une flûte dans un roseau. La technique (du papier découpénumérisé), les personnages géométriques, les pastels tout en douceur servent un message qui fait écho à l'actualité la plus sombre. Inspiré d'un conte de la toundra du nord de l'Asie, La Petite Fille et la Nuit, de Madina Iskhakova, est le plus poétique et métaphorique du lot, avec son oiseau qui redonne le sourire à Madame, la nuit, en lui mettant des étoiles dans les cheveux.", "img": "img/2018/leventdanslesroseauxetcie.jpg", "b": "à partir de 4 ans", "id": "leventdanslesroseauxetcie", "w": "Samedi 24 février · 17h · Farfadets"}, {"t": "Rubato et autres courts de l'ESMA", "m": "Film d'animation réalisé par Félix Ferrand, Florian Magnin, Jordan Mercredi, Corentin Provost, Marjolaine Robin (2015) · Durée : 1h45", "p": "Alors qu'un musicien pauvre tente tant bien que mal de vivre dans la rue de sa musique, il se fait voler l'un de ses deux instruments, son métronome. Triste et désemparé, il va rapidement pouvoir compter sur une amitié inattendue : celle d'un chien aussi seul que lui.", "img": "img/2018/rubatoetautrescourtsdelesma.jpg", "b": "à partir de 7 ans", "id": "rubatoetautrescourtsdelesma", "w": "Dimanche 25 février · 14h30 · Farfadets"}, {"t": "Coco", "m": "Film d'animation réalisé par Lee Unkrich, Adrian Molina (2017) Durée : 1h45", "p": "Depuis déjà plusieurs générations, la musique est bannie dans la famille de Miguel. Un vrai déchirement pour le jeune garçon dont le rêve ultime est de devenir un musicien aussi accompli que son idole, Ernesto de la Cruz. Bien décidé à prouver son talent, Miguel, par un étrange concours de circonstances, se retrouve propulsé dans un endroit aussi étonnant que coloré : le Pays des Morts. Là, il se lie d'amitié avec Hector, un gentil garçon mais un peu filou sur les bords. Ensemble, ils vont accomplir un voyage extraordinaire qui leur révèlera la véritable histoire qui se cache derrière celle de la famille de Miguel.", "img": "img/2018/coco.jpg", "b": "à partir de 6 ans", "id": "coco", "w": "Samedi 24 février · 14h30 · Cinéma Le Casino"}], "music": [{"t": "La Fanfare du fond du bus", "img": "img/2018/lafanfaredufonddubus.jpg", "w": "Vendredi 23 février, 19h · Chapiteau", "p": "La Fanfare du fond du bus, c'est un collectif de musique en tout genre qui reprend des thèmes incontournables de la musique de l'Est, du ska, du rock ou encore du reggae calypso. Des cuivres, des anches, des percussions, quelques cordes, un mégaphone (ou pas !)… Ouvrons cette troisième édition de Cinéziq en fanfare !", "id": "lafanfaredufonddubus"}, {"t": "Le Mystère des éléphants", "img": "img/2018/lemysteredeselephants.jpg", "w": "Samedi 24 février, 19h · Chapiteau", "p": "Le Mystère des éléphants se balade de l'Europe du nord à celle du sud, puis partant par les Balkans nous rejoignons l'Orient. Une halte s'impose. Nous repartons pour le Maghreb et l'Afrique noire. Là forcément quelques influences aquatiques nous imprègnent, le temps de rejoindre les Amériques. Ouvrez grandes vos oreilles, voici Le Mystère des Eléphants! Ne vous attendez pas à de la trompinette puisque, cornaqué par leur percussionniste, c'est aux Saxophones qu'ils vont faire sonner leurs airs de fête, puisés dans la mémoire collective des peuples de la terre. Et tous les éléphants chanteront sous les étoiles et laisseront aller leurs corps lourds à la danse et la rêverie. Fanfare de poche diablement mutine !", "c": "Florian Triby : batterie · Christophe Dandieu : batterie · David Mimey : sax baryton · Laurent Hateau : sax alto · Loïc Papillon : sax ténor et soprano", "id": "lemysteredeselephants"}, {"t": "Legraux Tobrogoï", "img": "img/2018/legrauxtobrogoi.jpg", "w": "Samedi 24 février, 23h · Chapiteau", "p": "« Legraux Tobrogoï » est une émanation de la célèbre fanfare « Tziganafreecaine » à mobylette de l'an 2000. C'est un sextet vigoureux qui ne manque jamais de déployer toute son énergie avec des Jeunes talentueux et des vieux très expérimentés, qui pétarade sur des thèmes d'Europe de l'est avec un carburateur rythmique fonctionnant à l'essence afro-beat, funk.", "c": "Jeff Manuel : guitare · Colin Jore : contrebasse · Pablo Valat : trompette · Fabien Duscombs : batterie · Ritok Piko : sax ténor, flûte traversière · Yak Pouib : sax baryton", "id": "legrauxtobrogoi"}, {"t": "Turbo Niglo", "img": "img/2018/turboniglo.jpg", "w": "Dimanche 25 février, 19h · Chapiteau", "p": "Libre et impétueux, le « Power Manouche » de Turbo Niglo s'affirme comme un JazzRockElectro, mutant et endiablé, sorte d'hybride qui brouille les pistes et explose les formats. Du rock progressif à l'électro, du jazz manouche à la musique orientale, des « Doigts de l'Homme » à « Sonic Youth », autant d'influences digérées et réintroduites dans la musique du Turbo Niglo.", "c": "Sami Chaibi et Mike Davis : guitares", "id": "turboniglo"}], "texts": [{"t": "Le mot du collectif Cinéziq", "p": ["« Musique et Amour au cinéma », thème Cineziq 2018… Un peu « tarte à la crème » ce thème Cineziq cette année, non ?", "À Cineziq, la tarte à la crème, on aime. La pâte ferme des histoires, la crème de la musique. Des films d'amour et de musique, il n'en manque pas. Mais des qui tiennent de haut en bas sur la portée, des films qui nous symphonisent les méninges ? Nous en avons trouvé suffisamment pour que la salle de la Terrasse en haut d'Argelès puisse jouer sa partition. L'ancienne salle de cinéma reprend du service pour ce troisième Cineziq. On va y atteindre des hauteurs en projetant « Om Shanti Om » un des plus fameux films de Bollywood, séparé en deux parties par un repas indien.", "Sans ciné-concert, Cineziq ne serait pas ce qu'il est : une ode aux films muets, aux musiciens qui les accompagnent et composent pour eux.", "Avec « Les hommes, le dimanche » ça ne chôme pas. Quand percussionne un rythme neuf sur le film de 1929 en noir et blanc, ça nous émulsionne.", "Le temps file comme le ciné. Oser le retour en arrière, manivelle à fond.", "Elvis nous cajole, Satyajit Ray nous offre le thé dans son salon. Le fil du ciné aujourd'hui se nomme Félicité, Barbara, ou Patty Cakes.", "Le cinéma documentaire se passionne pour ceux qui soufflent grattent chantent des notes. Chez les « Kids and music », ça commence très tôt l'amour de la musique. On se régale, une vraie « Pianomania »!", "Enfin, Cineziq, ce sont des films pour les enfants, des nouveautés bien nées, des concerts apéro, une cuisine sincère à base de produits du pays.", "Ambitieuse dans sa variété la programmation donne le « la ». Toute l'équipe de Cineziq espère qu'elle va vous plaire.", "Pour être au diapason n'oubliez pas de mettre votre participation dans nos tirelires en bois. Pour chaque projection, chaque concert, le festival acquitte des droits. Ils ont bien augmenté depuis trois ans seulement. Que celui qui peut donner peu donne peu, que celui qui peut donner plus donne plus. Que Cineziq vive longtemps.", "Vous reprendrez bien un peu de tarte ?", "L'édition 2018 de Cineziq existe grâce aux soutiens accordés par la Mairie d'Argelès-Gazost, le Conseil Départemental, le Parvis Scène Nationale, les mécènes et tous les bénévoles. Nous les en remercions.", "Les deux associations Ecran Voyageur et Impact qui constituent le collectif qui porte Cineziq vous souhaitent un bon festival."]}, {"t": "Le mot de la mairie", "p": ["Provoquer des instants d'échange et de communication qui cimentent notre vie locale n'est pas chose facile. Vous avez connu le succès avec les deux premières éditions du festival Cineziq.", "Nous associons à votre réussite l'ensemble des bénévoles qui contribuent à faire de cette création des journées cinématographiques et musicales uniques et originales.", "La ville d'Argelès-Gazost a fait comme vous le pari de la progression et de la maturité de votre projet culturel. Vous êtes sur la bonne voie et c'est pourquoi nous sommes à nouveau à vos côtés pour cette 3ᵉ édition. Nous vous souhaitons un bon festival “musique et amour”.", "Xavier DECOMBLE, adjoint au maire, en charge de la culture."]}], "contact": "13 route de l'Aubisque, 65400 Argelès-Gazost · cineziq@gmail.com · Tél. 06 72 96 39 26"}</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent);
+const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const VN={ptg:'Petit Théâtre de la Gare',cas:'Cinéma Le Casino',cha:'Chapiteau'};
+const VC={ptg:'var(--ptg)',cas:'var(--cas)',cha:'var(--cha)'};
+const vname=v=>VN[v]||v, vcol=v=>VC[v]||'var(--oth)';
+const vkey=v=>'v-'+String(v).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-');
+
+/* hero */
+$('ed').textContent='Festival cinéma musique · '+(D.edition||'')+' · Argelès-Gazost';
+{const m=String(D.dates||'').match(/^(.*?)\s+([a-zéû]+\s+\d{4})$/i);
+ if(m){$('dates').innerHTML=E(m[1].replace(/,\s*| et /g,' · '))+' <b>'+E(m[2])+'</b>'}else $('dates').textContent=D.dates||'';}
+$('lead').textContent=D.lead||'';
+if(D.covid)$('covid').innerHTML=`<div class="covid">${E(D.covid)}</div>`;
+$('contact').textContent=D.contact||'';
+
+const secs=[];
+const days=D.days||[];
+const hm=h=>{const m=String(h).match(/(\d+)h(\d*)/i);return m?+m[1]*60+(+m[2]||0):0};
+days.forEach(d=>d.rows.sort((a,b)=>hm(a[0])-hm(b[0])));
+if(days.length){
+  secs.push(['programme','Programme']);
+  const used=[...new Set(days.flatMap(d=>d.rows.map(r=>r[1])))];
+  const order=['cas','ptg','cha'];used.sort((a,b)=>(order.indexOf(a)+1||9)-(order.indexOf(b)+1||9));
+  $('legend').innerHTML=used.map(v=>`<span><i style="background:${vcol(v)}"></i>${E(vname(v))}</span>`).join('');
+  $('days').innerHTML=days.map(d=>{const p=d.d.split(' ');return `<div class="day"><h3>${E(p[0])} <span style="font-weight:400">${E(p.slice(1).join(' '))}</span></h3><ul>${
+    d.rows.map(r=>`<li><span class="t">${E(r[0])}</span><span class="w">${r[3]?`<a href="#${E(r[3])}">${E(r[2])}</a>`:E(r[2])}<span class="tag"><i style="background:${vcol(r[1])}"></i>${E(vname(r[1]))}</span></span></li>`).join('')
+  }</ul>${d.note?`<p class="resto">${E(d.note)}</p>`:''}</div>`}).join('');
+} else $('programme').remove();
+
+/* jours et lieux de chaque film, tirés de la grille */
+const where={};
+days.forEach((d,i)=>d.rows.forEach(r=>(r[4]||[]).forEach(id=>{(where[id]??={d:new Set(),v:new Set()});where[id].d.add('d'+i);where[id].v.add(r[1])})));
+
+const paras=p=>(Array.isArray(p)?p:[p]).filter(Boolean).map(x=>`<p>${E(x)}</p>`).join('');
+const films=D.films||[];
+if(films.length){
+  secs.push(['films','Films']);
+  $('fgrid').innerHTML=films.map(f=>{
+    const w=where[f.id]||{d:new Set(),v:new Set()};const vs=[...w.v];
+    const cls=vs.includes('cas')?'cas':vs.includes('ptg')?'ptg':vs.length?'oth':'';
+    const hay=[f.t,f.m,f.w,f.n,f.c,f.b,...(Array.isArray(f.p)?f.p:[f.p])].join(' ').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+    return `<article class="film ${cls}" id="${E(f.id)}" data-d="${E([...w.d].join(' '))}" data-v="${E(vs.map(vkey).join(' '))}" data-s="${E(hay)}">
+     ${f.img?`<div class="ph"><img src="${E(f.img)}" alt="${E(f.t)}" loading="lazy">${f.b?`<span class="badge">${E(f.b)}</span>`:''}</div>`:''}
+     <div class="bd">${!f.img&&f.b?`<span class="badge nob">${E(f.b)}</span>`:''}<h3>${E(f.t)}</h3>${f.m?`<p class="meta">${E(f.m)}</p>`:''}
+     ${f.w?`<p class="when">${E(f.w)}</p>`:''}${paras(f.p)}${f.n?`<p class="note">${E(f.n)}</p>`:''}${f.c?`<p class="crew"><strong>${E(f.c)}</strong></p>`:''}</div></article>`}).join('');
+
+  /* boutons de filtre : jours puis lieux réellement utilisés par les films */
+  const dayChips=days.map((d,i)=>[ 'd'+i, d.d.split(' ').slice(0,2).join(' ') ]).filter(([k])=>films.some(f=>where[f.id]?.d.has(k)));
+  const vset=[...new Set(films.flatMap(f=>[...(where[f.id]?.v||[])]))].filter(v=>v!=='cha');
+  vset.sort((a,b)=>(['cas','ptg'].indexOf(a)+1||9)-(['cas','ptg'].indexOf(b)+1||9));
+  const chips=[['all','Tous']].concat(dayChips.length>1?dayChips:[], vset.length>1?vset.map(v=>[vkey(v),vname(v)]):[]);
+  $('chips').innerHTML=chips.length>1?chips.map(([k,l],i)=>`<button type="button" class="chip" data-f="${E(k)}" aria-pressed="${i===0}">${E(l)}</button>`).join(''):'';
+  if(chips.length<=1)$('chips').remove();
+
+  let cur='all';
+  const cards=[...document.querySelectorAll('#fgrid .film')];
+  const apply=()=>{
+    const q=$('q').value.trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+    const words=q.split(/\s+/).filter(Boolean);
+    let n=0;
+    cards.forEach(c=>{
+      const okF=cur==='all'||(cur[0]==='d'?c.dataset.d.split(' ').includes(cur):c.dataset.v.split(' ').includes(cur));
+      const okQ=words.every(w=>c.dataset.s.includes(w));
+      c.hidden=!(okF&&okQ); if(!c.hidden)n++;
+    });
+    $('count').textContent=n+' film'+(n>1?'s':'')+(n<cards.length?' sur '+cards.length:'');
+    $('empty').hidden=n>0;
+  };
+  document.querySelectorAll('#chips .chip').forEach(b=>b.addEventListener('click',()=>{
+    cur=b.dataset.f;document.querySelectorAll('#chips .chip').forEach(x=>x.setAttribute('aria-pressed',x===b));apply();}));
+  $('q').addEventListener('input',apply);
+  apply();
+  /* un lien de la grille vers un film masqué remet les filtres à zéro */
+  document.querySelectorAll('.day a').forEach(a=>a.addEventListener('click',()=>{
+    const el=document.getElementById(a.getAttribute('href').slice(1));
+    if(el&&el.hidden){cur='all';$('q').value='';document.querySelectorAll('#chips .chip').forEach((x,i)=>x.setAttribute('aria-pressed',x.dataset.f==='all'));apply();}
+  }));
+} else $('films').remove();
+
+const mus=D.music||[];
+if(mus.length){
+  secs.push(['musique','Musique']);
+  $('gigs').innerHTML=mus.map(g=>`<article class="gig" id="${E(g.id)}">${g.w?`<p class="when">${E(g.w)}</p>`:''}
+   ${g.img?`<img src="${E(g.img)}" alt="${E(g.t)}" loading="lazy">`:''}<div class="bd"><h3>${E(g.t)}</h3>${g.m?`<p class="meta">${E(g.m)}</p>`:''}${paras(g.p)}
+   ${g.c?`<p class="crew"><strong>${E(g.c)}</strong></p>`:''}${g.n?`<p class="note">${E(g.n)}</p>`:''}</div></article>`).join('');
+} else $('musique').remove();
+
+const tx=D.texts||[],ph=D.extra_imgs||[];
+if(tx.length||ph.length){
+  secs.push(['textes','Textes']);
+  $('texts').innerHTML=tx.map(t=>`<div class="txt"><h3>${E(t.t)}</h3>${t.p.map(p=>`<p>${E(p)}</p>`).join('')}${t.s?`<p class="sig">${E(t.s)}</p>`:''}</div>`).join('');
+  $('photos').innerHTML=ph.map(p=>`<img src="${E(p.img)}" alt="${E(p.alt||'')}" loading="lazy">`).join('');
+} else $('textes').remove();
+
+$('secnav').innerHTML=secs.map(s=>`<a href="#${s[0]}">${s[1]}</a>`).join('');
+$('cta').innerHTML=(days.length?'<a class="btn" href="#programme">Voir le programme</a>':'')+(films.length?`<a class="btn${days.length?' o':''}" href="#films">Les films</a>`:'');
+}
+</script>
+</body>
+</html>

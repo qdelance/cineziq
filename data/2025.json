@@ -1,0 +1,386 @@
+{
+ "year": 2025,
+ "edition": "10ᵉ édition",
+ "dates": "7, 8 et 9 mars 2025",
+ "lead": "Dixième édition : L'Aurore de Murnau mis en musique par Grande Ourse, une journée des droits des femmes avec le Chœur des Géantes, et le bal de clôture d'André Minvielle.",
+ "accent": "#1a86b8",
+ "cover": "img/2025/couverture.jpg",
+ "days": [
+  {
+   "d": "Vendredi 7 mars",
+   "rows": [
+    [
+     "19h",
+     "cha",
+     "Apéro fanfare"
+    ],
+    [
+     "20h30",
+     "cas",
+     "Ciné-concert : L'Aurore"
+    ],
+    [
+     "21h",
+     "cha",
+     "Scène musicale : Dead Men & the Bigordans, Blitz trio"
+    ]
+   ],
+   "note": "Restauration sur place le soir"
+  },
+  {
+   "d": "Samedi 8 mars",
+   "rows": [
+    [
+     "11h",
+     "cas",
+     "Gloria !"
+    ],
+    [
+     "11h",
+     "ptg",
+     "Little Richard : I Am Everything"
+    ],
+    [
+     "14h",
+     "cas",
+     "Géniales !"
+    ],
+    [
+     "14h",
+     "ptg",
+     "Maurice Baquet, l'accordé"
+    ],
+    [
+     "15h30",
+     "cas",
+     "Billie"
+    ],
+    [
+     "15h30",
+     "ptg",
+     "Una canción para mi tierra"
+    ],
+    [
+     "17h30",
+     "cas",
+     "En fanfare"
+    ],
+    [
+     "17h30",
+     "ptg",
+     "Concert : Trio Sazon"
+    ],
+    [
+     "19h",
+     "cha",
+     "Le Chœur des Géantes, suivi de L'Autre Chahut"
+    ],
+    [
+     "20h30",
+     "cas",
+     "Emilia Pérez"
+    ],
+    [
+     "20h30",
+     "ptg",
+     "Fanny, l'autre Mendelssohn"
+    ],
+    [
+     "22h",
+     "cha",
+     "Concert avec La Mal Coiffée"
+    ]
+   ],
+   "note": "Restauration sur place midi et soir"
+  },
+  {
+   "d": "Dimanche 9 mars",
+   "rows": [
+    [
+     "11h",
+     "cas",
+     "Crock of Gold"
+    ],
+    [
+     "11h",
+     "ptg",
+     "Maxime Le Forestier l'enchanteur"
+    ],
+    [
+     "14h",
+     "cas",
+     "Sirocco et le royaume des courants d'air"
+    ],
+    [
+     "14h",
+     "ptg",
+     "Ciné-concert : L'Aurore"
+    ],
+    [
+     "17h30",
+     "cas",
+     "Blue Giant"
+    ],
+    [
+     "17h30",
+     "ptg",
+     "L'Homme à la manivelle"
+    ],
+    [
+     "19h",
+     "cha",
+     "Ti'bal Tribal avec André Minvielle"
+    ]
+   ],
+   "note": "Restauration sur place midi et soir"
+  }
+ ],
+ "films": [
+  {
+   "t": "L'Aurore",
+   "img": "img/2025/laurore.jpg",
+   "b": "ciné-concert",
+   "m": "Film muet / États-Unis / 1928 / 1h34 · Réalisé par Friedrich Wilhelm Murnau",
+   "w": "ven 07 mars 20h30 Cinéma le Casino / dim 09 mars 14h00 Petit Théâtre de la Gare",
+   "p": [
+    "Un pêcheur s'éprend d'une citadine aux allures de vamp. Sous l'influence de celle-ci, il décide de noyer son épouse, mais change d'avis une fois sur la barque. Effrayée, la femme fuit en ville. Elle est bientôt rejointe par son mari, désireux de se faire pardonner.",
+    "Consacré « génie du cinéma allemand » après l'énorme succès du Dernier des hommes, Murnau est engagé par le producteur William Fox pour réaliser un film « infiniment cultivé, symbolique, bref tout à fait européen ». Le cinéaste rejoint Hollywood en juillet 1926, avec un sujet en tête et une totale liberté. L'Aurore, chant d'amour cosmique, va marquer l'histoire du cinéma à tout jamais. Avec son sens des plans et des mouvements de caméra, des éclairages et des valeurs de tons divins, un don unique pour créer une atmosphère et révéler toutes les facettes de l'âme, Murnau atteint une perfection formelle, inégalée, transformant les scènes les plus prosaïques en envolées hypnotiques et envoûtantes. Aux yeux de nombreux réalisateurs, critiques et cinéphiles, le plus beau film du monde.",
+    "Organique et brute, électronique et stellaire, l'univers onirique de Grande Ourse flirte avec la synthé pop, la chanson, le post rock et les musiques expérimentales."
+   ],
+   "c": "Mise en musique par Grande Ourse : Annoïe-Anne Roy (chant, autres) · Yoann Piovoso (claviers, chœurs) · Olivia Scemama (basse, chœurs)",
+   "n": "Réservation conseillée pour le concert de Trio Sazon (samedi 17h30 au PTG) et le ciné-concert (dimanche 14h au PTG) : resacineziq@gmail.com, en précisant votre nom, le nombre de personnes et le spectacle choisi.",
+   "id": "laurore"
+  },
+  {
+   "t": "Billie",
+   "m": "Documentaire / Royaume Uni / 2020 / 1h36 · Réalisé par James Erskine",
+   "w": "sam 08 mars 15h30 CASINO",
+   "p": [
+    "Billie Holiday est l'une des plus grandes voix de tous les temps. Elle fut la première icône de la protestation contre le racisme ce qui lui a valu de puissants ennemis. À la fin des années 1960, la journaliste Linda Lipnack Kuehl commence une biographie officielle de l'artiste. Elle recueille 200 heures de témoignages incroyables : Charles Mingus Tony Bennett, Sylvia Syms, Count Basie, ses amants, ses avocats, ses proxénètes et même les agents du FBI qui l'ont arrêtée.Mais le livre de Linda n'a jamais été terminé et les bandes sont restées inédites … jusqu'à présent."
+   ],
+   "img": "img/2025/billie.jpg",
+   "id": "billie"
+  },
+  {
+   "t": "En fanfare",
+   "m": "Fiction / France/ 2024 / 1h43 · Réalisé par Emmanuel Courcol · avec Benjamin Lavernhe, Pierre Lottin, Sarah Suco",
+   "w": "sam 08 mars 17h30 CASINO",
+   "p": [
+    "Thibaut est un chef d'orchestre de renommée internationale qui parcourt le monde. Lorsqu'il apprend qu'il a été adopté, il découvre l'existence d'un frère, Jimmy, employé de cantine scolaire et qui joue du trombone dans une fanfare du nord de la France. En apparence tout les sépare, sauf l'amour de la musique. Détectant les capacités musicales exceptionnelles de son frère, Thibaut se donne pour mission de réparer l'injustice du destin. Jimmy se prend alors à rêver d'une autre vie."
+   ],
+   "img": "img/2025/enfanfare.jpg",
+   "b": "film des collégiens et des lycéens",
+   "id": "enfanfare"
+  },
+  {
+   "t": "Gloria !",
+   "m": "Fiction / France, Suisse / 2024/ 1h46 · Réalisé par Margherita Vicario",
+   "w": "sam 08 mars 11h00 CASINO",
+   "p": [
+    "Venise, au 18ème siècle. À l'Institut Sant'lgnazio, orphelinat et conservatoire pour jeunes filles, tout le monde s'agite en vue de la visite imminente du nouveau Pape et du grand concert qui sera donné en son honneur. Teresa, jeune domestique silencieuse et solitaire, fait alors une découverte exceptionnelle qui va révolutionner la vie du conservatoire : un piano-forte."
+   ],
+   "img": "img/2025/gloria.jpg",
+   "id": "gloria"
+  },
+  {
+   "t": "Géniales !",
+   "img": "img/2025/geniales.jpg",
+   "m": "Animation / 2024 / 52 min",
+   "w": "sam 08 mars 14h00 Cinéma le Casino",
+   "p": [
+    "Le programme Géniales ! regroupe 4 courts métrages dans lesquels les héroïnes vont user de leur intelligence et créativité pour améliorer la vie de ceux ou celles qu'elles aiment.",
+    "Lola et le piano à bruits, d'Augusto Zanovello (26 min) : Lola est la grande sœur de Simon, 5 ans, qui vit dans son monde. En l'observant, elle remarque sa grande sensibilité aux petits sons cachés du quotidien. Avec son ami Rolih, Lola décide de construire une machine à bruits pour communiquer avec lui.",
+    "Suivi de : Entre deux sœurs, d'Anne-Sophie Gousset et Clément Céard · Gonflées, d'Alžběta Macáková Misejková · Princesse aubergine, de Dina Velikovskaya."
+   ],
+   "id": "geniales"
+  },
+  {
+   "t": "Emilia Pérez",
+   "m": "Fiction / France -Mexique/ 2024 / 2h10 · Réalisé par Jacques Audiard",
+   "w": "sam 08 mars 20h30 CASINO",
+   "p": [
+    "Surqualifiée et surexploitée, Rita use de ses talents d'avocate au service d'un gros cabinet plus enclin à blanchir des criminels qu'à servir la justice. Mais une porte de sortie inespérée s'ouvre à elle : aider le chef de cartel Manitas à se retirer des affaires et réaliser le plan qu'il peaufine en secret depuis des années : devenir enfin la femme qu'il a toujours rêvé d'être."
+   ],
+   "img": "img/2025/emiliaperez.jpg",
+   "id": "emiliaperez"
+  },
+  {
+   "t": "Crock of Gold",
+   "m": "Documentaire / États-Unis, Royaume-Uni, Irlande / 2021 / 2h04 · Réalisé par Julien Temple",
+   "w": "dim 09 mars 11h00 CASINO",
+   "p": [
+    "Périple cinématographique dans la vie de Shane MacGowan, le film de Julien Temple « Crock of Gold » détaille l'existence explosive de Shane, de sa jeunesse en Irlande, aux rues mal famées de Londres jusqu'à la scène punk. Nous découvrons les passions de MacGowan, son humour et sa profonde connaissance de la musique, de l'histoire, de la spiritualité et de la culture populaire. Car c'est l'histoire de Shane. Une vision du monde à travers les yeux du grand poète punk lui-même et du cercle intime d'amis proches et de membres de la famille."
+   ],
+   "img": "img/2025/crockofgold.jpg",
+   "id": "crockofgold"
+  },
+  {
+   "t": "Blue Giant",
+   "m": "Animation 2024/1h59 · Réalisé par Yuzuru Tachikawa",
+   "w": "dim 09 mars 17h00 CASINO",
+   "p": [
+    "La vie de Dai Miyamoto change lorsqu'il découvre le jazz. Il se met alors au saxophone et s'entraîne tous les jours. Il quitte Sendai, sa ville natale, pour poursuivre sa carrière musicale à Tokyo avec l'aide de son ami Shuniji. Jouant avec passion, Dai arrive un jour à convaincre le talentueux pianiste Yukinori de monter un groupe avec lui. Accompagné de Shunji qui débute à la batterie, ils forment le trio JASS. Au fil des concerts, ils se rapprochent de leur but : se produire au So Blue, le club de jazz le plus célèbre du Japon, avec l'espoir de changer à jamais le monde du jazz."
+   ],
+   "img": "img/2025/bluegiant.jpg",
+   "id": "bluegiant"
+  },
+  {
+   "t": "Sirocco et le royaume des courants d'air",
+   "m": "Animation / France / 2023/ 1h20 · Réalisé par Benoît Chieux",
+   "w": "dim 09 mars 14h00 CASINO",
+   "p": [
+    "Juliette et Carmen, deux sœurs intrépides de 4 et 8 ans, découvrent un passage secret vers Le Royaume des Courants d'Air, leur livre favori. Transformées en chats et séparées l'une de l'autre, elles devront faire preuve de témérité et d'audace pour se retrouver. Avec l'aide de la cantatrice Selma, elles tenteront de rejoindre le monde réel en affrontant Sirocco, le maître des vents et des tempêtes. Mais ce dernier est-il aussi terrifiant qu'elles l'imaginent ?"
+   ],
+   "img": "img/2025/siroccoetleroyaumedescourantsdair.jpg",
+   "id": "siroccoetleroyaumedescourantsdair"
+  },
+  {
+   "t": "Maurice Baquet, l'accordé",
+   "m": "Documentaire / France / 2024 / 53 mn · Réalisé par Gilles Chappaz",
+   "w": "sam 08 mars 14h00 PTG",
+   "p": [
+    "À la fois musicien de haut niveau, fantaisiste, homme de théâtre, acteur de cinéma, alpiniste, skieur, Maurice Baquet, toujours en mouvement, articulait sa vie autour de deux fils rouges : le violoncelle et la montagne. Tout au long de sa carrière à la fois hétéroclite et cohérente, Baquet a participé à donner une image joyeuse et artistique à la montagne. Pour nous parler de Maurice et de toutes ses aventures, qui mieux que son alter-ego : Cérébos, ce fidèle violoncelle qui ne l'a jamais quitté. De Paris à Chamonix, des planches de théâtre aux dalles de granite et aux pentes enneigées, suivons Cérébos, traversons le siècle et surtout… sourions "
+   ],
+   "img": "img/2025/mauricebaquetlaccorde.jpg",
+   "id": "mauricebaquetlaccorde"
+  },
+  {
+   "t": "Fanny, l'autre Mendelssohn",
+   "m": "Documentaire / Grande Bretagne, États-Unis/ 2023 / 1h37 · Réalisé par Sheila Hayman",
+   "w": "sam 08 mars 20h30 PTG",
+   "p": [
+    "Pendant près de deux siècles, le compositeur Mendelssohn ne pouvait se prénommer que Felix. Sa sœur Fanny, compositrice elle aussi, s'est vu interdire toute carrière musicale publique, et sa musique a été perdue jusqu'à ce que des femmes déterminées exhument son histoire. Celle, universelle, de la lutte d'une femme pour exprimer son génie créatif sans perdre l'amour et l'approbation de sa famille et de la société."
+   ],
+   "img": "img/2025/fannylautremendelssohn.jpg",
+   "id": "fannylautremendelssohn"
+  },
+  {
+   "t": "Little Richard : I Am Everything",
+   "m": "Documentaire / États-Unis/ 2023 / 1h38 · Réalisé par Lisa Cortes",
+   "w": "sam 08 mars 11h00 PTG",
+   "p": [
+    "Dans les années 1950, une bourrasque nommée Little Richard décoiffe l'Amérique blanche et puritaine tout en ouvrant une voie nouvelle à un rock déluré et sexuellement ambigu. Un film vibrionnant sur un indomptable pionnier."
+   ],
+   "img": "img/2025/littlerichardiameverything.jpg",
+   "id": "littlerichardiameverything"
+  },
+  {
+   "t": "Una canción para mi tierra",
+   "m": "Documentaire / Argentine, Allemagne, Colombie / 2024 / 1h33 · Réalisé par Mauricio Albornoz",
+   "w": "sam 08 mars 15h30 PTG",
+   "p": [
+    "Ramiro Lezcano, professeur de musique dans une région rural d'Argentine, découvre avec effroi que des avions pulvérisent des pesticides près des écoles, mettant en danger la santé de ses élèves. En réponse, lui et les enfants composent des chansons pour dénoncer ce problème, mais leur initiative rencontre une vive résistance de la communauté locale. Pour faire entendre leur protestation, Ramiro décide d'organiser un concert en plein champ : un “Woodstock environnemental\""
+   ],
+   "img": "img/2025/unacancionparamitierra.jpg",
+   "id": "unacancionparamitierra"
+  },
+  {
+   "t": "L'Homme à la manivelle",
+   "m": "Documentaire / France / 2024 / 1h08 · Réalisé par Olivier Azam",
+   "w": "dim 09 mars 17h00 PTG",
+   "p": [
+    "Chanteur, batteur, collecteur, facteur d'accent, vocal'Chimiste, André Minvielle trimballe partout un instrument à manivelle pour produire des sons et projeter des images, à partir de tuyaux de toilettes. C'est la main-vielle à roue, conçue sur mesure, à la main, par Jacques Grandchamp, façon Marcel Duchamp. C'est un instrument public pour reprendre la main et retrouver, ensemble, l'enfance de l'art. Archaïque et moderne, grave et burlesque, la diabolique pendule à images révèle le mystérieux chemin perdu de nos rêves communs."
+   ],
+   "img": "img/2025/lhommealamanivelle.jpg",
+   "id": "lhommealamanivelle"
+  },
+  {
+   "t": "Maxime Le Forestier l'enchanteur",
+   "m": "Documentaire / France / 2024 / 1h30 · Réalisé par Benoît Vlietinck",
+   "w": "dim 09 mars 11h00 PTG",
+   "p": [
+    "Même pour le néophyte, il est peu probable que les mélodies de Maxime Le Forestier ne soient pas déjà passées par vos oreilles. San Francisco, Parachutiste, Né quelque part, autant de titres qui résonnent mélodieusement à l'évocation du chanteur. Et encore aujourd'hui, cet artiste enchante des dizaines de milliers de fans. Rencontre filmée par le cinéaste Benoît Vlietinck, sur fonds d'archives nombreuses et de témoignages doux et nostalgiques. Dans le cadre idyllique de la demeure du chanteur, adossée à la colline."
+   ],
+   "img": "img/2025/maximeleforestierlenchanteur.jpg",
+   "id": "maximeleforestierlenchanteur"
+  }
+ ],
+ "music": [
+  {
+   "t": "Dead Men & the Bigordans",
+   "img": "img/2025/deadmenthebigordans.jpg",
+   "w": "Vendredi 7 mars, 21h · scène musicale sous chapiteau",
+   "p": "Naviguant entre musique cajun, mélodies irlandaises et influences grecques, ils offrent un cocktail explosif de folk et de bonne humeur, imprégné de leurs racines bigourdanes. À la fois dansant, émouvant, festif et captivant, le monde des Dead Men transporte et hypnotise",
+   "id": "deadmenthebigordans"
+  },
+  {
+   "t": "Blitz trio",
+   "m": "Nu jazz",
+   "w": "Vendredi 7 mars, 21h · scène musicale sous chapiteau",
+   "p": "BLITZ est un trio des Hautes-Pyrénées formé en 2023. Leur musique est aussi variée que le sont leurs influences : Jazz, R&B, Soul, Rock, Funk, World music se mêlent et s'entremêlent autour des mots de Victor Hugo.",
+   "id": "blitztrio"
+  },
+  {
+   "t": "Trio Sazon",
+   "img": "img/2025/triosazon.jpg",
+   "w": "Samedi 8 mars, 17h30 · Petit Théâtre de la Gare",
+   "p": [
+    "Le Trio Sazon est né au printemps 2024, de la rencontre de Sara Brenier (chant, percussions, ukulélé), Nils Frechilla (guitare) et Stéphane Lopez (Contrebasse) autour d'un répertoire de chansons latino-américaines.",
+    "Ces trois musiciens mélangent leurs qualités instrumentales pour créer une musique personnelle, engagée, savoureuse et rythmée, toute en sensibilité.",
+    "Sur scène le plaisir du partage est là dans la générosité, l'émotion et un esprit d'universalité. Ils revisitent ensemble les valses péruviennes, boléros, llaneras du Vénézuela, et font revivre les perles de chanteurs mythiques de la grande Amérique Latine tels Atahualpa Yupanqui, Victor Jara, Simon Diaz, Mercedes Sosa. L'ensemble est coloré et foisonnant."
+   ],
+   "c": "Sara Brenier : chant, percussions, ukulélé · Nils Frechilla : guitare · Stéphane Lopez : contrebasse",
+   "id": "triosazon"
+  },
+  {
+   "t": "Le Chœur des Géantes et L'Autre Chahut",
+   "img": "img/2025/lechurdesgeantesetlautrechahut.jpg",
+   "w": "Samedi 8 mars, 19h · Chapiteau",
+   "p": "L'Autre Chahut chantent joies, colères, amours, luttes et beautés en puisant dans un répertoire sans frontière. Des chants russes de babouchkas dénonçant l'atrocité de la guerre aux chants espagnols de lutte contre le franquisme en passant par une ode à l'érotisme en arabe, L'Autre Chahut propose un voyage en humanité et porte avec ses chants une parole de solidarité, de résistance, d'empathie et d'espoir au féminin. À l'occasion de la Journée de lutte pour les droits des femmes, ce concert sera précédé par Le Choeur des Géantes, une folle performance vocale participative en improvisation dirigée ouverte à toustes.",
+   "id": "lechurdesgeantesetlautrechahut"
+  },
+  {
+   "t": "La Mal Coiffée",
+   "img": "img/2025/lamalcoiffee.jpg",
+   "w": "Samedi 8 mars, 22h · Chapiteau",
+   "p": "La Mal Coiffée reprend la parole contre toutes les dominations : les coloniales, les nationales, les économiques, les médiatiques… Avec sa polyphonie et ses percussions, elle nous raconte nous, gens d'ici, ou plutôt gens vivants ici, en Languedoc avec nos héritages, nos histoires particulières. Avec la langue occitane toujours debout, toujours chantante, toujours prête à clamer ses solidarités, et à se nourrir de toutes les émancipations et résistances populaires de par le monde.",
+   "c": "Karine Berny : chant, bombo legüero, pétadou, monocorde, balai malgache · Myriam Boisserie : chant, pétadou, monocordes · Marie Coumes : chant, monocorde · Laetitia Dutech : chant, adufe, bendir, tambourin, monocorde, bombo, pétadou, caisse claire",
+   "id": "lamalcoiffee"
+  },
+  {
+   "t": "Ti'bal Tribal",
+   "img": "img/2025/tibaltribal.jpg",
+   "w": "Dimanche 9 mars, 19h · Chapiteau, en clôture du festival",
+   "p": "Sur « Ti'bal Tribal », André Minvielle mène le bal avec la verve, l'humour et l'inventivité qui lui appartiennent en propre. Il propose un bal euphorique et effervescent où se télescopent valse et cumbia, cha-cha et fandango. Avec sa fille Juliette et son complice de longue date, Fernand « Nino » Ferrer, le batteur et chanteur gascon fait danser la vie et le jazz. La frénésie affleure !",
+   "c": "André Minvielle : voix, batterie · Juliette Minvielle : clavier, voix · Fernand « Nino » Ferrer : basse",
+   "n": "Navette Cultur'Bus pour le Ti'bal Tribal : départ 18h de Barèges, arrivée 19h à Argelès-Gazost (arrêts Luz et Pierrefitte) ; retour à 22h. Réservation sur ccpvg.fr.",
+   "id": "tibaltribal"
+  }
+ ],
+ "texts": [
+  {
+   "t": "Édito",
+   "p": [
+    "En l'année 1927, réputée comme celle de l'apogée du cinéma muet, F. W. Murnau, propulse « L'Aurore » son dernier film, dans la galaxie des chefs-d'œuvre. Les studios américains ont donné au réalisateur allemand une carte blanche qu'il n'a pas boudée. Le film entremêle folle histoire d'amour et audaces formelles inédites. Une partition dédiée, jouée par un orchestre accompagnait cette première version. En 2025 il fallait oser imaginer composer un nouvel accompagnement pour ce film, l'un des plus célèbres de l'histoire du cinéma. Mais le défi a stimulé les musiciens de Grande Ourse qui ont choisi « L'Aurore » dont la durée (1h30) ne les a pas effrayés. Pour cette dixième édition du festival, le ciné-concert sera une magnifique cerise sur le gâteau. Combien de collégiens ont entendu parler de L'Aurore ? À Cineziq nous sommes fiers de participer à l'éveil des jeunes pour les monuments du patrimoine. Ils verront comment il y a presque cent ans des artistes ont participé à la création du cinéma. Ils sont loin d'être dépassés. Pour intéresser durablement les jeunes au festival de nombreuses actions se sont tenues en amont (voir page 2). Pour rester à la hauteur de sa réputation l'équipe de programmation a réuni une brassée de films invisibles dans les circuits ordinaires . Mais nous souhaitons aussi qu'il y en ait pour tous les goûts, des films grand public et d'autres plus rares, afin que chacun d'entre vous puisse composer son programme à partir de la riche variété des propositions.",
+    "Est-ce un hasard ? Cette année les dates de Cineziq englobent le 8 mars, journée internationale des droits des femmes. De nombreux films projetés tissent des liens avec la question de la condition des femmes. Le 8 mars nous offre la belle occasion d'accueillir un Chœur des Géantes en improvisation dirigée par Annoïe « ouvert à toutes les personnes souhaitant faire corps et faire chœur », ainsi qu'à l'Autre Chahut, chœur de chanteuses amatrices. Les voix de La Mal Coiffée résonneront pour nous rappeler que la musique accompagne souvent les luttes.",
+    "Enfin, cette dixième édition sera clôturée en beauté par André Minvielle grand maître sorcier qui fait s'agiter les corps aux rythmes de son fameux Ti'bal tribal.",
+    "Rappelons encore que cette édition n'existe que grâce aux soutiens accordés par la Mairie d'ArgelèsGazost, le Conseil Départemental, la Communauté de Communes, le Conseil Régional, le FDVA, le Parvis Scène Nationale, les mécènes et les bénévoles.",
+    "Nous les remercions de tout cœur ainsi que nos partenaires les plus proches comme le Petit Théâtre de la Gare, le Cinéma Le Casino, sans lesquels le festival ne pourrait se tenir.",
+    "Belle édition 2025 "
+   ]
+  },
+  {
+   "t": "Les actions d'éducation à l'image",
+   "p": [
+    "Comme chaque année depuis maintenant quelques éditions, les ateliers d'éducation à l'image animés par Cineziq se sont mis en place.",
+    "Collège du Haut Lavedan, Pierrefitte-Nestalas",
+    "De son petit sac à dos l'homme sort un micro couplé à un enregistreur. Il ajuste son casque sur ses oreilles et demande :",
+    "Qui prend la parole ? Un court moment de flottement silencieux, puis des mains se lèvent. Ce sont celles des élèves de la classe de quatrième du collège du Haut Lavedan. Face à eux Ludovic Roif le directeur de la radio associative Fréquence Luz. Il donne le coup d'envoi au nouveau projet qu'impulse Cineziq dans cette classe : capter le processus qui mène au choix du film élu « film des collégiens ». Les auditeurs de ce podcast sur Fréquence Luz comprendront comment ce label est donné à l'issue de tout un parcours d'éducation à l'image ; comment on transforme le « j'aime/ j'aime pas » en une prise de parole qui s'appuie sur des éléments d'analyse. Pour le premier film vu en classe les réactions des élèves tournent autour de savoir quel public est visé par le film d'animation « Lola et le piano à bruits ». Est-ce uniquement un film pour enfants ?",
+    "- Non, explique Paola qui approche le micro de ses lèvres, la question de la différence entre les gens et la possibilité de vivre ensemble touche tout le monde.",
+    "internat du lycée à Argelès-Gazost",
+    "L'auditorium du lycée d'Argelès bourdonne de la présence de tous les internes venus assister à la projection de « Una cancion para mi tierra », documentaire argentin qui dénonce l'utilisation des pesticides. Un échange en fin de projection précède le remplissage par chaque élève d'une fiche qui attribue une note au film. Parmi les trois films projetés le mieux noté sera désigné comme favori dans le programme.",
+    "Espace Jeunes, la gare d'Argelès-Gazost",
+    "« Souriez ! Vous êtes filmés ! » Par petites équipes, huit ados de l'Espace Jeunes d'Argelès-Gazost, caméra et micros en main, tournent un film sur leur manière de voir le Festival Cinéziq. En s'inspirant des gestes de grands réalisateurs de cinéma : Lumière, Vertov, Rouch, … ils expérimentent la magie de la relation entre les images et les sons, encadrés par un professionnel du cinéma.",
+    "Petit Théâtre de la Gare, Argelès-Gazost",
+    "Comment vraiment intéresser les jeunes au spectacle vivant s'interrogent les médias autour du « Pass culture » ? Cineziq renouvelle cette année les rencontres entre deux classes de quatrième (collège de LuzSaint-Sauveur et de Pierrefitte-Nestalas) et les musiciens en résidence au Petit Théâtre de la Gare. Ecoute d'extraits. Recensement des émotions. Et si on écoutait le même extrait avec un accompagnement différent ? Un ciné-concert c'est quoi ? Quel est l'intérêt aujourd'hui d'avoir des musiciens sous les images ? La première scéne de « l'Aurore » de Murnau s'impose sur l'écran et plus rien n'arrêtera le train d'un des films d'amour les plus célèbres du cinéma"
+   ]
+  }
+ ],
+ "extra_imgs": [
+  {
+   "img": "img/2025/lepublicensalle.jpg",
+   "alt": "Le public en salle"
+  }
+ ],
+ "contact": "13 route de l'Aubisque, 65400 Argelès-Gazost · cineziq@gmail.com · www.cineziq.com · Tél. 07 81 35 21 65"
+}

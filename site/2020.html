@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinéziq 2020 – Programme</title>
+<meta name="claude:search" content="Page d'archive du festival Cinéziq 2020 à Argelès-Gazost, festival cinéma et musique. On y parcourt le programme jour par jour, les films avec résumés, filtrables par jour, par lieu ou par mot-clé, les concerts et les textes de l'édition. Style affiche de festival, fond sombre, titres condensés et couleurs vives par lieu.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Barlow:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: festif, affiche de festival de village, chaleureux — même charte que la page 2026.
+   IDEA: le programme papier de l'année devenu site, mêmes couleurs par lieu.
+   PICTURE: la couverture d'origine en grand sur son propre fond flouté, puis les photos des films.
+   COLOUR and TYPE: nuit profonde, orange Casino, cyan Petit Théâtre, violet Chapiteau ; Antonio + Barlow.
+   LAYOUT: barre des années, hero, nav collante, grille horaire, cartes filtrables, musique, textes. */
+:root{color-scheme:light dark;--bg:light-dark(#f6f4f0,#101014);--card:light-dark(#fff,#1b1b22);--ink:light-dark(#16161a,#f2f0ec);--mute:light-dark(#5a5a63,#a9a8b2);--line:light-dark(#dedad2,#2c2c36);--cas:#e8901a;--ptg:#1ba3dc;--cha:#9a2f93;--grn:#2f9a52;--oth:#6f6f7a;--acc:#23845a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Antonio,"Arial Narrow",sans-serif;font-weight:700;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(34px,5vw,52px)}h3{font-size:24px}
+a{color:inherit}img{display:block;max-width:100%}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>.yrs{background:#0b0b0f;color:#fff}.yrs .s{display:flex;gap:2px;max-width:1240px;margin:0 auto;padding:0 max(5vw,16px);overflow-x:auto;scrollbar-width:none;align-items:center}.yrs .h{font:700 18px Antonio,sans-serif;text-decoration:none;padding:12px 14px 12px 0;flex:none;color:#f6b321}.yrs a.y{flex:none;padding:12px 10px;font:600 15px Barlow,sans-serif;text-decoration:none;opacity:.7;color:#fff}.yrs a.y:hover{opacity:1}.yrs a[aria-current]{opacity:1;box-shadow:inset 0 -3px 0 #f6b321}</style>
+<nav class="yrs" aria-label="Éditions"><div class="s"><a class="h" href="index.html">Cinéziq · archives</a><a class="y" href="2026.html">2026</a><a class="y" href="2025.html">2025</a><a class="y" href="2024.html">2024</a><a class="y" href="2023.html">2023</a><a class="y" href="2022.html">2022</a><a class="y" href="2021.html">2021</a><a class="y" href="2020.html" aria-current=page>2020</a><a class="y" href="2019.html">2019</a><a class="y" href="2018.html">2018</a><a class="y" href="2017.html">2017</a><a class="y" href="2016.html">2016</a></div></nav><script>{const a=document.querySelector(".yrs [aria-current]");if(a){const s=a.parentElement;s.scrollLeft=a.offsetLeft-s.clientWidth/2+a.offsetWidth/2}}</script>
+
+<style>
+.hero{position:relative;min-height:min(92vh,820px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);background:#0b0b0f;color:#fff;overflow:hidden}
+.hero .bg{position:absolute;z-index:0;inset:-60px;background:url(img/2020/couverture.jpg) center/cover;filter:blur(28px) saturate(1.3);opacity:.75}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,8,12,.88) 0%,rgba(8,8,12,.5) 55%,rgba(8,8,12,.15))}
+.hero .txt{position:relative;z-index:1;padding:clamp(32px,6vw,80px) max(5vw,16px);display:flex;flex-direction:column;justify-content:flex-end;gap:18px}
+.hero .ed{font:600 15px Barlow;opacity:.85}
+.hero h1{font-size:clamp(64px,11vw,148px);letter-spacing:-.01em;color:#f6b321}
+.hero h1 span{display:block;font-size:.38em;font-weight:400;color:#cfe86a}
+.hero .dates{font:700 clamp(28px,4vw,52px)/1.1 Antonio;color:#fff}
+.hero .dates b{color:var(--cas)}
+.hero p{max-width:34em;margin:0;font-size:18px}
+.hero .covid{background:rgba(255,255,255,.12);border-left:4px solid #f6b321;padding:12px 16px;max-width:34em;font-size:16px}
+.hero .poster{position:relative;z-index:1;align-self:center;justify-self:center;padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.hero .poster img{width:min(100%,440px);max-height:78vh;object-fit:contain;box-shadow:0 30px 70px rgba(0,0,0,.6);transform:rotate(2deg);background:#fff}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font:600 16px Barlow;text-decoration:none;background:#fff;color:#111}
+.btn.o{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.7)}
+.btn:focus-visible{outline:3px solid var(--ptg);outline-offset:2px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.hero .poster{order:-1;padding-bottom:0}.hero .poster img{width:min(70vw,300px)}}
+</style>
+<header class="hero">
+  <div class="bg" aria-hidden="true"></div>
+  <div class="txt">
+    <div class="ed" id="ed"></div>
+    <h1>Cinéziq<span>programme 2020</span></h1>
+    <div class="dates" id="dates"></div>
+    <p id="lead"></p>
+    <div id="covid"></div>
+    <div class="cta" id="cta"></div>
+  </div>
+  <div class="poster"><img src="img/2020/couverture.jpg" alt="Couverture du programme Cinéziq 2020"></div>
+</header>
+
+<style>
+nav.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.top .scroll{display:flex;gap:4px;max-width:1240px;margin:0 auto;padding:0 max(5vw,16px);overflow-x:auto;scrollbar-width:none}
+nav.top a{flex:none;padding:16px 12px;font:600 16px Barlow;text-decoration:none;color:var(--mute)}
+nav.top a:hover,nav.top a:focus-visible{color:var(--ink)}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll" id="secnav"></div></nav>
+
+<style>
+#programme .head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:28px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:15px;color:var(--mute)}
+.legend i,.tag i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:1px}
+.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.day h3{padding:16px 20px;color:#fff;font-size:30px;background:var(--cha)}
+.day ul{list-style:none;margin:0;padding:8px 0}
+.day li{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:4px 12px;padding:10px 20px;border-top:1px solid var(--line)}
+.day li:first-child{border-top:0}
+.day .t{font:700 20px Antonio;white-space:nowrap}
+.day .w a{font-weight:600;text-decoration:none}.day .w a:hover{text-decoration:underline}
+.tag{font-size:14px;color:var(--mute);display:block}
+.resto{margin:0;padding:12px 20px;font-size:14px;color:var(--mute);border-top:1px dashed var(--line)}
+</style>
+<section class="band" id="programme"><div class="wrap">
+  <div class="head"><h2>En résumé</h2><div class="legend" id="legend"></div></div>
+  <div class="days" id="days"></div>
+</div></section>
+
+<style>
+#films{background:light-dark(#efe9df,#16161c)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 10px}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Barlow;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:focus-visible,.search input:focus-visible{outline:3px solid var(--ptg);outline-offset:2px}
+.search{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:0 0 28px}
+.search input{font:16px Barlow;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);width:min(100%,380px)}
+.count{color:var(--mute);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:22px}
+.film{background:var(--card);border-radius:14px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;scroll-margin-top:80px}
+.film .ph{position:relative;aspect-ratio:16/8.6;background:#222}
+.film .ph img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;left:12px;bottom:12px;background:var(--cha);color:#fff;font:700 16px Antonio;padding:4px 10px;transform:rotate(-3deg)}
+.film .bd{padding:18px 20px 22px;display:flex;flex-direction:column;gap:8px}
+.film .nob{position:static;align-self:flex-start;transform:rotate(-2deg)}
+.film h3{font-size:28px}
+.film.cas h3{color:var(--cas)}.film.ptg h3{color:var(--ptg)}.film.oth h3{color:light-dark(#7a3d97,#c58ad8)}
+.meta{font-style:italic;font-size:15px;color:var(--mute);margin:0}
+.when{font:700 18px Antonio;margin:2px 0 0}
+.film p{margin:0;font-size:16px}
+.note{color:#c0247a;font-style:italic}
+:root[data-theme=dark] .note{color:#ff6fb0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .note{color:#ff6fb0}}
+.crew{font-size:15px}
+.empty{color:var(--mute);margin:0}
+</style>
+<section class="band" id="films"><div class="wrap">
+  <h2>Les films au programme</h2>
+  <div class="filters" role="group" aria-label="Filtrer les films par jour ou par lieu" id="chips"></div>
+  <div class="search"><input id="q" type="search" placeholder="Rechercher un film, un réalisateur, un mot…" aria-label="Rechercher un film"><span class="count" id="count" aria-live="polite"></span></div>
+  <div class="grid" id="fgrid"></div>
+  <p class="empty" id="empty" hidden>Aucun film ne correspond à ces critères.</p>
+</div></section>
+
+<style>
+#musique{background:var(--cha);color:#fff}
+#musique h2{margin-bottom:28px}
+.gigs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:22px}
+.gig{background:rgba(0,0,0,.22);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;scroll-margin-top:80px}
+.gig .when{background:var(--ptg);padding:10px 18px;margin:0;font-size:19px}
+.gig img{width:100%;aspect-ratio:16/8.6;object-fit:cover;background:#fff}
+.gig .bd{padding:18px 20px 22px;display:flex;flex-direction:column;gap:10px}
+.gig h3{font-size:30px}.gig p{margin:0;font-size:16px}
+.gig .meta{color:#f0dcef}
+.gig .crew{opacity:.92}
+.gig .note{color:#ffd0ea}
+</style>
+<section class="band" id="musique"><div class="wrap"><h2>Musique</h2><div class="gigs" id="gigs"></div></div></section>
+
+<style>
+#textes{background:var(--grn);color:#fff}
+#textes h2{margin-bottom:22px}
+.texts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(24px,4vw,56px)}
+.txt h3{font-size:30px;margin-bottom:12px;color:#fff}
+.txt p{margin:0 0 14px;max-width:68ch}
+.txt .sig{font:700 24px Antonio}
+.photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px;margin-top:30px}
+.photos img{border-radius:14px;width:100%;aspect-ratio:4/3;object-fit:cover}
+</style>
+<section class="band" id="textes"><div class="wrap"><h2>Les textes de l'édition</h2><div class="texts" id="texts"></div><div class="photos" id="photos"></div></div></section>
+
+<style>
+footer{background:#08080b;color:#8d8c95;font-size:14px;padding:22px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between}
+footer strong{color:#fff}
+</style>
+<footer><div class="wrap"><span><strong>Cinéziq · festival cinéma musique · Argelès-Gazost · 2020</strong><br><span id="contact"></span></span><span>Contenu retranscrit du programme papier 2020 ; quelques coquilles de retranscription peuvent subsister.</span></div></footer>
+
+<script type="application/json" id="data">{"year": 2020, "edition": "5ᵉ édition", "dates": "21, 22 et 23 février 2020", "lead": "Une cinquième édition au féminin : réalisatrices, actrices et musiciennes, deux pionnières du muet en ciné-concert et un nouveau chapiteau, plus grand, dans le parc thermal.", "accent": "#23845a", "cover": "img/2020/couverture.jpg", "days": [{"d": "Jeudi 16 janvier", "rows": [["20h30", "Cinéma de Cauterets", "Wild Rose (partenariat Cinéziq)", "wildrose", ["wildrose"]]]}, {"d": "Vendredi 21 février", "rows": [["19h", "cha", "Apéro-concert avec Got Weh !", "gotweh", ["gotweh"]], ["20h30", "cas", "Ciné-concert : La Cigarette", "lacigarette", ["lacigarette"]], ["20h30", "ptg", "Sonita, film des collégiens", "sonita", ["sonita"]]], "note": "Restauration sous le chapiteau de 18h30 à 21h"}, {"d": "Samedi 22 février", "rows": [["11h", "ptg", "Sonate pour Roos", "sonatepourroos", ["sonatepourroos"]], ["14h30", "cas", "Wild Rose", "wildrose", ["wildrose"]], ["14h30", "ptg", "Joséphine Baker, accompagné par Ilana Navarro, réalisatrice", "josephinebakerpremiereiconenoire", ["josephinebakerpremiereiconenoire"]], ["14h30", "Salle de la Terrasse", "Pachamama", "pachamama", ["pachamama"]], ["17h", "cas", "Impulso", "impulso", ["impulso"]], ["17h", "ptg", "Martha et Niki", "marthaetniki", ["marthaetniki"]], ["17h", "Farfadets", "Courts métrages d'animation : Le Dragon et la musique, Frantz et le chef d'orchestre, Hamilton", "ledragonetlamusique", ["ledragonetlamusique", "frantzetlechefdorchestre", "hamiltonlelephantmusicien"]], ["19h", "cha", "Apéro-concert avec Chet Nuneta", "chetnuneta", ["chetnuneta"]], ["20h30", "cas", "La Vie invisible d'Eurídice Gusmão", "lavieinvisibledeuridicegusmao", ["lavieinvisibledeuridicegusmao"]], ["20h30", "ptg", "Silvana", "silvana", ["silvana"]], ["20h30", "Salle de la Terrasse", "White God", "whitegod", ["whitegod"]], ["22h", "cha", "Concert avec Chet Nuneta", "chetnuneta", ["chetnuneta"]]], "note": "Restauration sous le chapiteau de 12h à 14h et de 18h30 à 21h"}, {"d": "Dimanche 23 février", "rows": [["11h", "ptg", "Stella, femme libre", "stellafemmelibre", ["stellafemmelibre"]], ["14h30", "cas", "Knives and Skin", "knivesandskin", ["knivesandskin"]], ["14h30", "ptg", "Bixa Travesty, film accompagné par Sandra Forgues", "bixatravesty", ["bixatravesty"]], ["14h30", "Salle de la Terrasse", "They Will Have to Kill Us First", "theywillhavetokillusfirst", ["theywillhavetokillusfirst"]], ["14h30", "Farfadets", "Dilili à Paris", "dililiaparis", ["dililiaparis"]], ["17h", "cas", "Sibel", "sibel", ["sibel"]], ["17h", "ptg", "Ciné-concert : La Cigarette + Making an American Citizen", "lacigarette", ["lacigarette", "makinganamericancitizen"]], ["17h", "Salle de la Terrasse", "Amar amando, accompagné par Laura Chatillon", "amaramando", ["amaramando"]], ["19h", "cha", "Apéro-concert avec Claire Gimatt", "clairegimatt", ["clairegimatt"]], ["20h30", "cas", "Haut les filles", "hautlesfilles", ["hautlesfilles"]]], "note": "Restauration sous le chapiteau de 12h à 14h et de 18h30 à 21h · menus végétariens, produits locaux et bio dans la mesure du possible"}], "films": [{"t": "La Cigarette", "img": "img/2020/lacigarette.jpg", "b": "ciné-concert", "m": "Film muet / France / 1919 / 50 min · Réalisé par Germaine Dulac", "p": ["M. et Mme Guérande s'aiment. Mais, lorsque M. Guérande voit sa jeune épouse prendre des leçons de golf avec un playboy, il se rend compte de la grande différence d'âge qu'il y a entre lui et sa femme. Il décide alors, pour la libérer, de se suicider, mais en laissant une place au hasard : il a empoisonné une des cigarettes qu'il a sur son bureau.", "« Pourquoi avoir choisi « La cigarette » ? Ce film a instantanément évoqué pour nous un répertoire qui nous est familier, des airs que nous aimons et interprétons. Lorsque fût introduite la musique dans le muet, il était courant de s'appuyer sur des airs d'opéra voire d'opérette afin de mettre en valeur certaines scènes. Aussi avons-nous eu envie de ce retour aux sources en remettant à l'honneur cette période oubliée des débuts du muet qui entre en résonance avec nos pratiques musicales. Nous avons choisi d'évoquer en chantant le temps qui passe, la frivolité de l'époque avec Eric Satie comme fil conducteur de ce cinéconcert. »"], "c": "Les musiciens du ciné-concert : Sylvia Miranda (chant) · Anne Burgaud (chant) · Gérard Seel (piano)", "n": "Réservation conseillée pour les ciné-concerts : resacineziq@gmail.com (nom, nombre de personnes, jour souhaité).", "id": "lacigarette", "w": "Vendredi 21 février · 20h30 · Cinéma Le Casino / Dimanche 23 février · 17h · Petit Théâtre de la Gare"}, {"t": "Making an American Citizen", "img": "img/2020/makinganamericancitizen.jpg", "b": "ciné-concert", "m": "Film muet / France / 1912 / 10 min · Réalisé par Alice Guy Blaché", "p": "Nouvel immigrant en Amérique, Ivan a bien du mal à traiter sa malheureuse conjointe comme son égal. Un petit séjour en prison aura raison de sa brutalité et fera de lui un citoyen modèle.", "n": "Ce court métrage sera accompagné musicalement par les enfants du centre de loisirs Les Farfadets.", "id": "makinganamericancitizen", "w": "Dimanche 23 février · 17h · Petit Théâtre de la Gare"}, {"t": "La Vie invisible d'Eurídice Gusmão", "m": "Fiction / Brésil, Allemagne / 2019 / 2h19 · Réalisé par Karim Aïnouz · avec Carol Duarte, Julia Stockler, Gregério Duvivier", "w": "sam 22 fév 20h30 Cinéma le Casino", "p": ["Rio de Janeiro, 1950. Euridice, 18 ans, et Guida, 20 ans, sont deux soeurs inséparables. Elles vivent chez leurs parents et rêvent, l'une d'une carrière de pianiste, l'autre du grand amour. À cause de leur père, les deux soeurs vont devoir construire leurs vies l'une sans l'autre. Séparées, elles prendront en main leur destin, sans jamais renoncer à se retrouver."], "img": "img/2020/lavieinvisibledeuridicegusmao.jpg", "id": "lavieinvisibledeuridicegusmao"}, {"t": "Sonate pour Roos", "m": "Fiction / Pays-Bas / 2017 / 1h30 · Réalisé par Boudewijn Koole · avec Rifka Lodeizen, Elsie de Brauw, Jakob Oftebro", "w": "sam 22 fév 11h00 Petit Théâtre de la Gare", "p": ["Roos rejoint la Norvège tous les ans afin de rendre visite à son jeune frère et sa mère pianiste. Entre les deux femmes, d'anciennes tensions enfouies empêchent toute communication. Cette année, Roos souhaite pourtant partager une nouvelle essentielle."], "img": "img/2020/sonatepourroos.jpg", "id": "sonatepourroos"}, {"t": "Stella, femme libre", "m": "Fiction / Grèce / 1953 / 1h40 · Réalisé par Michael Cacoyannis · avec Melina Mercouri, George Foundas", "w": "dim 23 fév 11h00 Petit Théâtre de la Gare", "p": ["Stella, chanteuse populaire de cabaret, électrise chaque soir le public du Paradis. Femme fatale, elle ne sacrifie rien à sa liberté, ni sa vie, ni ses amours. Aleko, jeune homme de bonne famille, se meurt d'amour pour elle, mais Stella lui préfère un joueur de football, le fougueux Milto."], "img": "img/2020/stellafemmelibre.jpg", "id": "stellafemmelibre"}, {"t": "Sibel", "m": "Fiction / Turquie - France - Allemagne / 2018 / 1h35 · Réalisé par Çagla Zencirci, Guillaume Giovanetti · avec Damla Sôünmez, Emin Gürsoy", "w": "dim 23 fév 17h00 Cinéma le Casino", "p": ["Sibel, 25 ans, vit avec son père et sa sœur dans un village isolé des montagnes de la mer noire en Turquie. Sibel est muette mais communique grâce à la langue sifflée ancestrale de la région. Rejetée par les autres habitants, elle traque sans relâche un loup qui rôderait dans la forêt voisine, objet de fantasmes et de craintes des femmes du village. C'est là que sa route croise un fugitif. Blessé, menaçant et vulnérable, il pose, pour la première fois, un regard neuf sur elle."], "img": "img/2020/sibel.jpg", "id": "sibel"}, {"t": "Wild Rose", "m": "Fiction / Grande-Bretagne / 2018 / 1h41 · Réalisé par Tom Harper · avec Jessie Buckley, Julie Walters, Sophie Okonedo", "w": "dim 16 janv 20h30 Cinéma à Cauterets / sam 22 fév 14h30 Cinéma le Casino", "p": ["À peine sortie de prison et de retour auprès de ses deux enfants, Rose-Lynn n'a qu'une obsession : quitter Glasgow pour devenir chanteuse de country à Nashville. Tiraillée entre sa passion et ses obligations de mère, la jeune femme va devoir faire des choix."], "img": "img/2020/wildrose.jpg", "n": "Projection en avant-festival le 16 janvier à 20h30 au cinéma de Cauterets, dans le cadre du partenariat avec la ville de Cauterets.", "id": "wildrose"}, {"t": "White God", "m": "Fiction / Allemagne - Hongrie / 2014 / 2h · Réalisé par Kornél Mundruczó · avec Zsófia Psotta, Sándor Zsótér, Lili Horváth", "w": "sam 22 fév 20h30 Salle de la Terrasse", "p": ["Pour favoriser les chiens de race, le gouvernement inflige à la population une lourde taxe sur les bâtards. Leurs propriétaires s'en débarrassent, les refuges sont surpeuplés. Lili, 13 ans, adore son chien Hagen, mais son père l'abandonne dans la rue. Tandis que Lili le cherche dans toute la ville, Hagen, livré à lui-même, découvre la cruauté des hommes. Il rejoint une bande de chiens errants prêts à fomenter une révolte contre les hommes. Leur vengeance sera sans pitié. Lili est la seule à pouvoir arrêter cette guerre."], "n": "Avertissement : des scènes, des propos ou des images peuvent heurter la sensibilité des spectateurs.", "img": "img/2020/whitegod.jpg", "id": "whitegod"}, {"t": "Knives and Skin", "m": "Fiction / Etats-Unis / 2019 / 1h52 · Réalisé par Jennifer Reeder · avec Marika Engelhardt, Raven Whitley, Tim Hopper", "w": "dim 23 fév 14h30 Cinéma le Casino", "p": ["Suite à un rendez-vous nocturne, Carolyn Harper ne réapparaît pas chez elle dans sa petite ville bien tranquille de l'Illinois. Sa mère, qui dirige la chorale du lycée, est dévastée. Mais ses appels à l'aide ne sont entendus que par trois adolescentes et leurs familles, touchées par l'indifférence de la communauté - comme si cette jeune fille n'avait jamais compté. Une solidarité nouvelle va naître entre elles et les aider à surmonter le malaise que cette disparition révèle."], "img": "img/2020/knivesandskin.jpg", "id": "knivesandskin"}, {"t": "Sonita", "m": "Documentaire / Allemagne / Iran/ Suisse / 2016/ 1h31 · Réalisé par Rokhsareh Ghaem Maghami · avec Sonita Alizadeh, Rokhsareh Ghaem Maghami", "w": "ven 21 fév 20h30 Petit Théâtre de la Gare", "p": ["À 18 ans, Sonita, qui aurait aimé avoir Michael Jackson et Rihanna comme parents, se rêve en rappeuse. Mais la jeune fille est une réfugiée afghane clandestine en Iran et habite depuis dix ans dans la banlieue pauvre de Téhéran. Sa mère ne la soutient pas du tout et la vend pour un mariage forcé contre la somme de 9 000 dollars. Elle va tout faire pour échapper au joug familial."], "img": "img/2020/sonita.jpg", "b": "film des collégiens", "id": "sonita"}, {"t": "Joséphine Baker, première icône noire", "m": "Documentaire / France - Belgique / 2017 / 52min · Réalisé par Ilana Navaro", "w": "sam 22 fév 14h30 Petit Théâtre de la Gare", "p": ["1925. Joséphine Baker, jeune danseuse noire de music-hall, laisse derrière elle l'Amérique ségrégationniste pour tenter sa chance à Paris et devient en une nuit, la coqueluche de la ville lumière. Sa « danse sauvage » bouscule la vieille Europe mais, à chacun de ses retours dans le pays de son enfance, Joséphine retrouve racisme et discrimination. Ce film raconte l'histoire de son éveil politique."], "n": "Film accompagné par Ilana Navaro", "img": "img/2020/josephinebakerpremiereiconenoire.jpg", "id": "josephinebakerpremiereiconenoire"}, {"t": "Impulso", "m": "Documentaire / France - Espagne / 2018 / 1h26 · Réalisé par Emilio Belmonte · avec Rocio Molina", "w": "sam 22 fév17h00 Cinéma le Casino", "p": ["Impulso nous raconte l'un des défis les plus captivants de l'histoire du flamenco moderne : la création du nouveau spectacle de la danseuse et chorégraphe espagnole Rocio Molina pour le Théâtre National de Chaillot à Paris.", "Premier Prix National de danse à l'âge de 26 ans et danseuse étoile mondialement reconnue à 30 ans, Rocio Molina repousse sans relâche les limites du Flamenco traditionnel. Impulso explore ce qui fait de Rocfo Molina une danseuse hors norme, l'enfant terrible du flamenco moderne : la transgression systématique des règles, sa recherche permanente du point de rupture y compris avec son corps, et sa façon très personnelle de questionner la condition féminine au XXIème siècle."], "img": "img/2020/impulso.jpg", "id": "impulso"}, {"t": "Martha et Niki", "m": "Documentaire / Suède / 2015 / 1h32 · Réalisé par Tora Mkandawire Märtens", "w": "sam 22 fév 17h00 Petit Théâtre de la Gare", "p": ["Martha et Niki s'expriment en dansant. Le hip", "hop les rapproche, elles forment un duo gagnant", "plein d'énergie. Mais leurs histoires personnelles", "diffèrent et chacune devra trouver sa propre voie."], "img": "img/2020/marthaetniki.jpg", "id": "marthaetniki"}, {"t": "Silvana", "m": "Documentaire / Suède / 2017 / 1h31 · Réalisé par Christina Tsiobanelis, Mika Gustafson, Olivia Kastebring", "w": "sam 22 fév 20h30 Petit Théâtre de la Gare", "p": ["Icône du féminisme en Suède, Silvana Imam signe un rap engagé avec des textes contre le racisme et le machisme. Elle annonce une révolution lesbienne et devient la représentante d'une génération prête à se battre contre les injustices d'un pays qui commence à virer dangereusement à l'extrême-droite.", "Ce beau documentaire fait le portrait d'une artiste en plein éclat qui n'a pas cherché à devenir un leader d'opinion, mais qui est assurément un étendard pour la communauté féministe et queer européenne."], "img": "img/2020/silvana.jpg", "id": "silvana"}, {"t": "They Will Have to Kill Us First", "m": "Documentaire / Mali - Royaume-Uni / 2015 / 1h40 · Réalisé par Johanna Schwartz", "w": "dim 23 fév 14h30 Salle de la Terrasse", "p": ["La musique est le cœur battant de la culture malienne, mais lorsque les jihadistes prennent le contrôle du nord du Mali en 2012, ils bannissent toutes formes de musique. Les stations de radios sont détruites, les instruments sont brûlés et les musiciens maliens sont torturés voire tués. Du jour au lendemain, les artistes iconiques du Mali sont forcés à partir et demeurent encore aujourd'hui en exil. Mais plutôt que de déposer les instruments, les musiciens résistent et luttent pour le maintien de leur culture."], "img": "img/2020/theywillhavetokillusfirst.jpg", "id": "theywillhavetokillusfirst"}, {"t": "Amar amando", "m": "Documentaire / Argentine/ 2018 / 1h33 · Réalisé par Yael Szmulewicz", "w": "dim 23 fév 17h00 Salle de la Terrasse", "p": ["Nidia décide de prendre des cours de chant à 80 ans, après une longue vie comme enseignante et femme au foyer.", "Elle rencontre Juan Villarreal, un chanteur de tango âgé de 36 ans, qui tombe immédiatement sous son charme et sa personnalité. Nidia arpente les clubs de tango de Buenos Aires. Elle chante avec intensité sa vie, sa relation aux gens et à la musique. Tous les deux nouent un lien très unique et profond qui permet à Nidia de découvrir sa personnalité et à progresser chaque jour."], "n": "Film accompagné par Laura Chatillon", "img": "img/2020/amaramando.jpg", "id": "amaramando"}, {"t": "Haut les filles", "m": "Documentaire / France / 2019/ 1h19 · Réalisé par François Armanet · avec Jeanne Added, Jehnny Beth, Lou Doillon", "w": "dim 23 fév 20h30 Cinéma le Casino", "p": ["En France, la révolution rock du jour se joue au féminin pluriel. Face aux clichés virils du rap et du rock, les femmes iconoclastes réinventent le corps, le désir, l'apparence, à rebours de tous les codes sur la beauté, le vêtement, la décence, le genre. Pourquoi et comment en est-on arrivé là ? Le rock usé, pour renaître, avait besoin d'une mue, de changer de rythme, de peau, de langue, de sexe. Le nouveau commando des filles a pris le pas, la parole, et joue la nouvelle manche. Au micro, sur scène ou dans la vie, dix chanteuses charismatiques tournent les pages de soixante ans de rock français."], "img": "img/2020/hautlesfilles.jpg", "id": "hautlesfilles"}, {"t": "Bixa Travesty", "m": "Documentaire / Brésil / 2019/ 1h15 · Réalisé par Kiko Goifman, Claudia Priscilla", "w": "dim 23 fév 14h30 Petit Théâtre de la Gare", "p": ["Portrait électrisant de Linn da Quebrada, artiste à la présence scénique extraordinaire qui réfléchit sur le genre et ose affronter avec un rare panache le machisme brésilien. Le corps féminin trans comme moyen d'expression politique."], "n": "Film accompagné par Sandra Forgues. Avertissement : des scènes, des propos ou des images peuvent heurter la sensibilité des spectateurs.", "img": "img/2020/bixatravesty.jpg", "id": "bixatravesty"}, {"t": "Pachamama", "m": "Animation / France - Canada - Luxembourg / 2018 / 1h12 · Réalisé par Juan Antin", "w": "sam 22 fév 14h30 Salle de la Terrasse", "p": ["Tepulpaï et Naïra, deux petits indiens de la Cordillère des Andes, partent à la poursuite de la Huaca, totem protecteur de leur village, confisqué par les Incas. Leur quête les mènera jusqu'à Cuzco, capitale royale assiégée par les conquistadors."], "img": "img/2020/pachamama.jpg", "id": "pachamama"}, {"t": "Le Dragon et la musique", "m": "Animation / Suisse / 2015 / 8mn · Réalisé par Camille Müller", "w": "sam 22 fév 17h00 Les Farfadets", "p": ["Une petite fille se lie d'amitié avec un dragon dans les bois. Ensemble, ils jouent de la musique, mais cela ne va pas sans risque, car le roi n'autorise que les marches militaires."], "img": "img/2020/ledragonetlamusique.jpg", "id": "ledragonetlamusique"}, {"t": "Frantz et le chef d'orchestre", "m": "Animation / Suède / 2006 / 46 mn · Réalisé par Uzi Geffenblad, Lotta Geffenblad", "w": "sam 22 fév 17h00 Les Farfadets", "p": ["Dans une colonie musicale d'été, le petit Franz observe avec attention son père diriger un orchestre amateur. Lorsque le soliste perd un morceau de son instrument, Franz et son père lui viennent en aide pour sauver le concert…", "Les histoires se nouent autour de leur trio, en musique et en passant du rire aux larmes."], "img": "img/2020/frantzetlechefdorchestre.jpg", "b": "à partir de 3 ans", "id": "frantzetlechefdorchestre"}, {"t": "Dilili à Paris", "m": "Animation / France - Allemagne - Belgique / 2018 / 1h35 · Réalisé par Michel Ocelot", "w": "dim 23 fév 14h30 Les Farfadets", "p": ["Dans le Paris de la Belle Époque, en compagnie d'un jeune livreur en triporteur, la petite kanake Dilill mène une enquête sur des enlèvements mystérieux de fillettes. Elle rencontre des hommes et des femmes extraordinaires, qui lui donnent des indices. Elle découvre sous terre des méchants très particuliers, les Mâles-Maîtres. Les deux amis lutteront avec entrain pour une vie active dans la lumière et le vivre-ensemble…"], "img": "img/2020/dililiaparis.jpg", "id": "dililiaparis"}, {"t": "Hamilton, l'éléphant musicien", "m": "Animation / Grande-Bretagne / 2012 · Réalisé par John Halas", "p": "Dans « Hamilton l'éléphant musicien », c'est le jazz qui est mis à l'honneur. Employé dans un cirque, un éléphant souffrant de troubles de mémoire oublie tous les soirs les numéros qu'on lui apprend. C'est en revanche un génie de la trompette : dès qu'il entend une note de musique, il se sert de sa trompe pour jouer.", "id": "hamiltonlelephantmusicien", "w": "Samedi 22 février · 17h · Farfadets"}], "music": [{"t": "Got Weh !", "img": "img/2020/gotweh.jpg", "m": "New soul · Hautes-Pyrénées", "w": "Vendredi 21 février, 19h · Chapiteau", "p": "Entre France et Zimbabwe, entre transe et sensualité. Trio atypique né d'une rencontre musicale et humaine, GOTWEH ! installe un groove minimaliste et harmonieux par la basse et la batterie, sur lequel se pose avec délicatesse une voix douce et prenante à la teinte new-soul. Un concert de GOTWEH ! c'est vivre une expérience musicale étonnante et délicieuse pour qui sait l'apprécier.", "c": "Gumiso Musendo : chant · Thierry Tiphaine : guitare basse · Olivier Pelfigues : batterie, samples", "id": "gotweh"}, {"t": "Chet Nuneta", "img": "img/2020/chetnuneta.jpg", "m": "Chants migratoires · de partout", "w": "Samedi 22 février, 19h et 22h · Chapiteau", "p": ["Chet Nuneta invite le spectateur dans un univers musical aux frontières des expressions théâtrales et dansées, car le groupe a depuis toujours une approche physique du chant et du rythme. Au delà de la voix, ce sont les corps qui résonnent, conviant le public à un véritable spectacle musical.", "Chet Nuneta questionne ici l'attachement à un territoire et sa culture, la liberté ou la contrainte d'en partir, l'accueil et la curiosité de « l'autre ». Les origines de ses membres, leurs rencontres humaines, musicales et littéraires, leurs réactions au monde et à l'actualité ont nourri la création de chants en créole réunionnais, kurde, japonais, portugais, xhosa, anglais, berbère, napolitain, arabe, espagnol, bulgare."], "c": "Fouad Achkir · Beatriz Salmerón Martín · Emanuela Perrupato · Anne Roy : chant, percussions", "id": "chetnuneta"}, {"t": "Claire Gimatt", "img": "img/2020/clairegimatt.jpg", "m": "Chanson onirique · Toulouse", "w": "Dimanche 23 février, 19h · Chapiteau", "p": ["« Elle écrit ses chansons comme elle ferait du cinéma : ambiance, profondeur des personnages, action. Son univers est magnétique, ses métaphores nettes et enlevées. Ses mélodies sont de celles qui trottent dans la tête. Elle est gaie, vive. Sa voix grave s'élance et captive : ça y est c'est parti ! » Télérama.fr", "Un peu sorcière, baguettes à la main, Claire Gimatt convoque dans ses chansons des mondes peuplés d'héroïnes qui partent à la rencontre d'une nouvelle version d'elles-mêmes, sauvage, d'arbres qui se déracinent et tirent leur révérence, de tableaux surréalistes qui prennent vie.  Elle pose cette question : qu'est-ce que ça ferait si on allait jusqu'au bout ? Comme dans « un cauchemar voluptueux », quitter le chemin balisé, explorer nos rêves enfouis, nos monstres, nos peurs nos fantasmes. En venir à bout ou les laisser nous perdre."], "c": "Claire Gimatt : chant, percussions, piano", "id": "clairegimatt"}], "texts": [{"t": "Édito", "p": ["Deux hommes côte à côte face à une jeune femme charmante. L'un porte l'assurance de sa belle jeunesse, l'autre le doute du mari trop âgé. Et tout à coup le film se raye, les personnages s'effacent dans un tourbillon de lumière et d'ombre, la pellicule semble au bord de la rupture, avant de nous rendre la scène suivante plantée dans un autre décor. En 2019 les auteurs de la restauration du film muet « La cigarette » de Germaine Dulac (1919) ont choisi de magnifier les images centenaires du film tout en respectant les altérations du temps. A l'ère numérique il aurait pourtant été facile de recréer les courtes scènes manquantes. l'équipe qui sort le film de l'oubli propose une autre manière de voir, celle de l'ère d'aujourd'hui qui attribue au temps sa part dans l'oeuvre d'art. Le temps de la reconnaissance, celui qui évoque des pionnières du cinéma français dont le rôle fut minoré jusqu'à ce jour : Alice Guy Blaché et Germaine Dulac. Cineziq participe ainsi à leur remise en perspective. Pour l'édition 2020 le ciné-concert se met au féminin. Deux chanteuses lyriques et un pianiste accompagnent « La cigarette ». Le trio ouvre ce 5°\" festival qui va faire la part belle aux réalisatrices, actrices, personnages qui racontent leur parcours de femme. Femmes qui ont marqué leur époque : Mélina Mercouri, Joséphine Baker… Femmes d'aujourd'hui : Silvana Imam, Rocio Molina … Proposer aux enfants de participer au festival perpétue la ligne que trace Cineziq : l'éducation du regard. L'école d'Arras en Lavedan, le centre de Loisirs des Farfadets, le Collège du Haut Lavedan s'impliquent chacun à leur manière pour que le cinéma touche les jeunes. Formation du spectateur, participation à la programmation, création d'un accompagnement sonore pour un court métrage muet concrétisent ce goût du cinéma. Et si l'espace dédié au concert était devenu trop petit ? Pieds écrasés, écoute parasitée, musiciens à l'étroit. Cineziq 2020 prend du large et respire mieux. Nouveau chapiteau (plus grand), et changement de décor. Dans ce cadre renouvelé, le programme musical se chante au féminin et aux couleurs des musiques du monde avec le groove de GOT WEH , les voix plurielles de Chet Nuneta, et l'univers ensorcelant de Claire Gimatt.", "Comme chaque année, nos sympathiques cochons en bois se baladent entre salles de projection et chapiteau, donnez ce que vous pouvez, ce que vous voulez. L'argent récolté nous sert à financer les droits de diffusion des films ainsi que les cachets des musiciens.", "Cette année une adhésion est proposée à tous ceux qui souhaitent soutenir Cineziq et ses actions culturelles tout au long de l'année.", "Il n'y aurait pas d'édition 2020 sans les soutiens accordés par la Mairie d'Argelès-Gazost, le Conseil Départemental, le Conseil Régional, le Parvis Scène Nationale, la Communauté des Communes, les mécènes et tous les bénévoles.", "Nous remercions également le Petit Théâtre de la Gare, mesdames Balandier et Valette du Casino d'Argelès Gazost, ainsi que Fréquence Luz qui couvre le festival.", "Une projection aura également lieu à Cauterets, devenu depuis l'an dernier un de nos partenaires.", "Cineziq Festival se prolonge toute l'année grâce à Cineziq Voyageur (programmation sur cineziq.com) Cineziq et Impact (partenaire historique) vous souhaitent un excellent festival."]}, {"t": "Le mot de la mairie", "p": ["Le festival CINEZIQ est devenu le rendez vous incontournable pour les amoureux de la musique et du cinéma. La Ville d' ARGELES-GAZOST soutient ce festival qui est un évènement culturel fédérateur, impliquant les enfants du centre aéré Les Farfadets, le collège du Haut Lavedan, le petit Théâtre de la Gare, mais aussi tous les experts de cette rencontre magique entre la musique de film et le cinéma. Je tiens à remercier toute l'équipe de CINEZIQ pour l'organisation de cette cinquième édition qui aura lieu, pour la première fois, dans le magnifique cadre de notre parc Thermal.", "Dominique ROUX, maire d'Argelès-Gazost"]}, {"t": "Cinéziq jeune public", "p": ["Bien en amont du festival, des projections sont organisées à l'école, au centre de loisirs, au collège. On y partage des impressions, on parle des histoires vues et de la manière dont elles sont racontées.", "Centre de loisirs des Farfadets d'Argelès-Gazost (5 séances en amont du festival) : Les enfants accompagnent eux-mêmes un court métrage. 5 séances préparatoires, le mercredi après midi, sur la scène du petit théâtre sont proposées aux enfants. Avec les conseils amicaux de 2 musiciens ils vont rechercher les sons capables d'exalter l'histoire que raconte « L'américanisé » (1912) un film d'Alice Guy, pionnière du cinéma en France. Explorer la gamme des possibles : bruitage, voix, percussions, instruments … trouver les sons qui racontent une atmosphère, la jouer tous ensemble. Enfin, ressentir l'accueil du public quand le Petit Théâtre se remplit de spectateurs. Les enfants font leur Cinéziq.", "Collège du Haut Lavedan à Pierrefitte-Nestalas (5 séances en amont du festival) : Trois films proposés, trois projections, trois séances d'analyse filmique. A l'issue de ce parcours les collégiens votent pour le film qui sera labellisé « film des collégiens » pour l'édition 2020 de Cineziq. Le film choisi est d'abord présenté par les élèves et projeté en amont du festival dans la salle des fêtes de Pierrefitte-Nestalas. Les deux autres séances sont dédiées à la découverte des codes du ciné-concert : histoire du cinéma muet, rencontre avec les musiciens qui jouent le ciné-concert 2020.", "École d'Arras-en-Lavedan (3 séances par an) : Trois séances dédiées à la découverte en classe de films dont on parle tout de suite après. Une façon de se préparer au programme enfant diffusé pendant Cineziq."]}, {"t": "Participation libre", "p": ["Le festival Cinéziq choisit la participation libre pour les projections et les concerts. Par définition, elle n'est pas obligatoire, c'est une démarche égalitaire. C'est donner à chacun la possibilité d'accéder aux spectacles selon ses moyens. Cinéziq paie des droits de diffusion et verse des cachets aux artistes. Merci de votre participation !", "Adhésion à l'association : 15 € par chèque à l'ordre de l'Association Cinéziq, 13 route de l'Aubisque, 65400 Argelès-Gazost."]}], "contact": "13 route de l'Aubisque, 65400 Argelès-Gazost · cineziq@gmail.com · www.cineziq.com · Tél. 06 72 96 39 26"}</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent);
+const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const VN={ptg:'Petit Théâtre de la Gare',cas:'Cinéma Le Casino',cha:'Chapiteau'};
+const VC={ptg:'var(--ptg)',cas:'var(--cas)',cha:'var(--cha)'};
+const vname=v=>VN[v]||v, vcol=v=>VC[v]||'var(--oth)';
+const vkey=v=>'v-'+String(v).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-');
+
+/* hero */
+$('ed').textContent='Festival cinéma musique · '+(D.edition||'')+' · Argelès-Gazost';
+{const m=String(D.dates||'').match(/^(.*?)\s+([a-zéû]+\s+\d{4})$/i);
+ if(m){$('dates').innerHTML=E(m[1].replace(/,\s*| et /g,' · '))+' <b>'+E(m[2])+'</b>'}else $('dates').textContent=D.dates||'';}
+$('lead').textContent=D.lead||'';
+if(D.covid)$('covid').innerHTML=`<div class="covid">${E(D.covid)}</div>`;
+$('contact').textContent=D.contact||'';
+
+const secs=[];
+const days=D.days||[];
+const hm=h=>{const m=String(h).match(/(\d+)h(\d*)/i);return m?+m[1]*60+(+m[2]||0):0};
+days.forEach(d=>d.rows.sort((a,b)=>hm(a[0])-hm(b[0])));
+if(days.length){
+  secs.push(['programme','Programme']);
+  const used=[...new Set(days.flatMap(d=>d.rows.map(r=>r[1])))];
+  const order=['cas','ptg','cha'];used.sort((a,b)=>(order.indexOf(a)+1||9)-(order.indexOf(b)+1||9));
+  $('legend').innerHTML=used.map(v=>`<span><i style="background:${vcol(v)}"></i>${E(vname(v))}</span>`).join('');
+  $('days').innerHTML=days.map(d=>{const p=d.d.split(' ');return `<div class="day"><h3>${E(p[0])} <span style="font-weight:400">${E(p.slice(1).join(' '))}</span></h3><ul>${
+    d.rows.map(r=>`<li><span class="t">${E(r[0])}</span><span class="w">${r[3]?`<a href="#${E(r[3])}">${E(r[2])}</a>`:E(r[2])}<span class="tag"><i style="background:${vcol(r[1])}"></i>${E(vname(r[1]))}</span></span></li>`).join('')
+  }</ul>${d.note?`<p class="resto">${E(d.note)}</p>`:''}</div>`}).join('');
+} else $('programme').remove();
+
+/* jours et lieux de chaque film, tirés de la grille */
+const where={};
+days.forEach((d,i)=>d.rows.forEach(r=>(r[4]||[]).forEach(id=>{(where[id]??={d:new Set(),v:new Set()});where[id].d.add('d'+i);where[id].v.add(r[1])})));
+
+const paras=p=>(Array.isArray(p)?p:[p]).filter(Boolean).map(x=>`<p>${E(x)}</p>`).join('');
+const films=D.films||[];
+if(films.length){
+  secs.push(['films','Films']);
+  $('fgrid').innerHTML=films.map(f=>{
+    const w=where[f.id]||{d:new Set(),v:new Set()};const vs=[...w.v];
+    const cls=vs.includes('cas')?'cas':vs.includes('ptg')?'ptg':vs.length?'oth':'';
+    const hay=[f.t,f.m,f.w,f.n,f.c,f.b,...(Array.isArray(f.p)?f.p:[f.p])].join(' ').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+    return `<article class="film ${cls}" id="${E(f.id)}" data-d="${E([...w.d].join(' '))}" data-v="${E(vs.map(vkey).join(' '))}" data-s="${E(hay)}">
+     ${f.img?`<div class="ph"><img src="${E(f.img)}" alt="${E(f.t)}" loading="lazy">${f.b?`<span class="badge">${E(f.b)}</span>`:''}</div>`:''}
+     <div class="bd">${!f.img&&f.b?`<span class="badge nob">${E(f.b)}</span>`:''}<h3>${E(f.t)}</h3>${f.m?`<p class="meta">${E(f.m)}</p>`:''}
+     ${f.w?`<p class="when">${E(f.w)}</p>`:''}${paras(f.p)}${f.n?`<p class="note">${E(f.n)}</p>`:''}${f.c?`<p class="crew"><strong>${E(f.c)}</strong></p>`:''}</div></article>`}).join('');
+
+  /* boutons de filtre : jours puis lieux réellement utilisés par les films */
+  const dayChips=days.map((d,i)=>[ 'd'+i, d.d.split(' ').slice(0,2).join(' ') ]).filter(([k])=>films.some(f=>where[f.id]?.d.has(k)));
+  const vset=[...new Set(films.flatMap(f=>[...(where[f.id]?.v||[])]))].filter(v=>v!=='cha');
+  vset.sort((a,b)=>(['cas','ptg'].indexOf(a)+1||9)-(['cas','ptg'].indexOf(b)+1||9));
+  const chips=[['all','Tous']].concat(dayChips.length>1?dayChips:[], vset.length>1?vset.map(v=>[vkey(v),vname(v)]):[]);
+  $('chips').innerHTML=chips.length>1?chips.map(([k,l],i)=>`<button type="button" class="chip" data-f="${E(k)}" aria-pressed="${i===0}">${E(l)}</button>`).join(''):'';
+  if(chips.length<=1)$('chips').remove();
+
+  let cur='all';
+  const cards=[...document.querySelectorAll('#fgrid .film')];
+  const apply=()=>{
+    const q=$('q').value.trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+    const words=q.split(/\s+/).filter(Boolean);
+    let n=0;
+    cards.forEach(c=>{
+      const okF=cur==='all'||(cur[0]==='d'?c.dataset.d.split(' ').includes(cur):c.dataset.v.split(' ').includes(cur));
+      const okQ=words.every(w=>c.dataset.s.includes(w));
+      c.hidden=!(okF&&okQ); if(!c.hidden)n++;
+    });
+    $('count').textContent=n+' film'+(n>1?'s':'')+(n<cards.length?' sur '+cards.length:'');
+    $('empty').hidden=n>0;
+  };
+  document.querySelectorAll('#chips .chip').forEach(b=>b.addEventListener('click',()=>{
+    cur=b.dataset.f;document.querySelectorAll('#chips .chip').forEach(x=>x.setAttribute('aria-pressed',x===b));apply();}));
+  $('q').addEventListener('input',apply);
+  apply();
+  /* un lien de la grille vers un film masqué remet les filtres à zéro */
+  document.querySelectorAll('.day a').forEach(a=>a.addEventListener('click',()=>{
+    const el=document.getElementById(a.getAttribute('href').slice(1));
+    if(el&&el.hidden){cur='all';$('q').value='';document.querySelectorAll('#chips .chip').forEach((x,i)=>x.setAttribute('aria-pressed',x.dataset.f==='all'));apply();}
+  }));
+} else $('films').remove();
+
+const mus=D.music||[];
+if(mus.length){
+  secs.push(['musique','Musique']);
+  $('gigs').innerHTML=mus.map(g=>`<article class="gig" id="${E(g.id)}">${g.w?`<p class="when">${E(g.w)}</p>`:''}
+   ${g.img?`<img src="${E(g.img)}" alt="${E(g.t)}" loading="lazy">`:''}<div class="bd"><h3>${E(g.t)}</h3>${g.m?`<p class="meta">${E(g.m)}</p>`:''}${paras(g.p)}
+   ${g.c?`<p class="crew"><strong>${E(g.c)}</strong></p>`:''}${g.n?`<p class="note">${E(g.n)}</p>`:''}</div></article>`).join('');
+} else $('musique').remove();
+
+const tx=D.texts||[],ph=D.extra_imgs||[];
+if(tx.length||ph.length){
+  secs.push(['textes','Textes']);
+  $('texts').innerHTML=tx.map(t=>`<div class="txt"><h3>${E(t.t)}</h3>${t.p.map(p=>`<p>${E(p)}</p>`).join('')}${t.s?`<p class="sig">${E(t.s)}</p>`:''}</div>`).join('');
+  $('photos').innerHTML=ph.map(p=>`<img src="${E(p.img)}" alt="${E(p.alt||'')}" loading="lazy">`).join('');
+} else $('textes').remove();
+
+$('secnav').innerHTML=secs.map(s=>`<a href="#${s[0]}">${s[1]}</a>`).join('');
+$('cta').innerHTML=(days.length?'<a class="btn" href="#programme">Voir le programme</a>':'')+(films.length?`<a class="btn${days.length?' o':''}" href="#films">Les films</a>`:'');
+}
+</script>
+</body>
+</html>

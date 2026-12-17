@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinéziq 2016 – Programme</title>
+<meta name="claude:search" content="Page d'archive du festival Cinéziq 2016 à Argelès-Gazost, festival cinéma et musique. On y parcourt le programme jour par jour, les films avec résumés, filtrables par jour, par lieu ou par mot-clé, les concerts et les textes de l'édition. Style affiche de festival, fond sombre, titres condensés et couleurs vives par lieu.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Barlow:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: festif, affiche de festival de village, chaleureux — même charte que la page 2026.
+   IDEA: le programme papier de l'année devenu site, mêmes couleurs par lieu.
+   PICTURE: la couverture d'origine en grand sur son propre fond flouté, puis les photos des films.
+   COLOUR and TYPE: nuit profonde, orange Casino, cyan Petit Théâtre, violet Chapiteau ; Antonio + Barlow.
+   LAYOUT: barre des années, hero, nav collante, grille horaire, cartes filtrables, musique, textes. */
+:root{color-scheme:light dark;--bg:light-dark(#f6f4f0,#101014);--card:light-dark(#fff,#1b1b22);--ink:light-dark(#16161a,#f2f0ec);--mute:light-dark(#5a5a63,#a9a8b2);--line:light-dark(#dedad2,#2c2c36);--cas:#e8901a;--ptg:#1ba3dc;--cha:#9a2f93;--grn:#2f9a52;--oth:#6f6f7a;--acc:#9c2a8c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Antonio,"Arial Narrow",sans-serif;font-weight:700;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(34px,5vw,52px)}h3{font-size:24px}
+a{color:inherit}img{display:block;max-width:100%}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>.yrs{background:#0b0b0f;color:#fff}.yrs .s{display:flex;gap:2px;max-width:1240px;margin:0 auto;padding:0 max(5vw,16px);overflow-x:auto;scrollbar-width:none;align-items:center}.yrs .h{font:700 18px Antonio,sans-serif;text-decoration:none;padding:12px 14px 12px 0;flex:none;color:#f6b321}.yrs a.y{flex:none;padding:12px 10px;font:600 15px Barlow,sans-serif;text-decoration:none;opacity:.7;color:#fff}.yrs a.y:hover{opacity:1}.yrs a[aria-current]{opacity:1;box-shadow:inset 0 -3px 0 #f6b321}</style>
+<nav class="yrs" aria-label="Éditions"><div class="s"><a class="h" href="index.html">Cinéziq · archives</a><a class="y" href="2026.html">2026</a><a class="y" href="2025.html">2025</a><a class="y" href="2024.html">2024</a><a class="y" href="2023.html">2023</a><a class="y" href="2022.html">2022</a><a class="y" href="2021.html">2021</a><a class="y" href="2020.html">2020</a><a class="y" href="2019.html">2019</a><a class="y" href="2018.html">2018</a><a class="y" href="2017.html">2017</a><a class="y" href="2016.html" aria-current=page>2016</a></div></nav><script>{const a=document.querySelector(".yrs [aria-current]");if(a){const s=a.parentElement;s.scrollLeft=a.offsetLeft-s.clientWidth/2+a.offsetWidth/2}}</script>
+
+<style>
+.hero{position:relative;min-height:min(92vh,820px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);background:#0b0b0f;color:#fff;overflow:hidden}
+.hero .bg{position:absolute;z-index:0;inset:-60px;background:url(img/2016/couverture.jpg) center/cover;filter:blur(28px) saturate(1.3);opacity:.75}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,8,12,.88) 0%,rgba(8,8,12,.5) 55%,rgba(8,8,12,.15))}
+.hero .txt{position:relative;z-index:1;padding:clamp(32px,6vw,80px) max(5vw,16px);display:flex;flex-direction:column;justify-content:flex-end;gap:18px}
+.hero .ed{font:600 15px Barlow;opacity:.85}
+.hero h1{font-size:clamp(64px,11vw,148px);letter-spacing:-.01em;color:#f6b321}
+.hero h1 span{display:block;font-size:.38em;font-weight:400;color:#cfe86a}
+.hero .dates{font:700 clamp(28px,4vw,52px)/1.1 Antonio;color:#fff}
+.hero .dates b{color:var(--cas)}
+.hero p{max-width:34em;margin:0;font-size:18px}
+.hero .covid{background:rgba(255,255,255,.12);border-left:4px solid #f6b321;padding:12px 16px;max-width:34em;font-size:16px}
+.hero .poster{position:relative;z-index:1;align-self:center;justify-self:center;padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.hero .poster img{width:min(100%,440px);max-height:78vh;object-fit:contain;box-shadow:0 30px 70px rgba(0,0,0,.6);transform:rotate(2deg);background:#fff}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font:600 16px Barlow;text-decoration:none;background:#fff;color:#111}
+.btn.o{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.7)}
+.btn:focus-visible{outline:3px solid var(--ptg);outline-offset:2px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.hero .poster{order:-1;padding-bottom:0}.hero .poster img{width:min(70vw,300px)}}
+</style>
+<header class="hero">
+  <div class="bg" aria-hidden="true"></div>
+  <div class="txt">
+    <div class="ed" id="ed"></div>
+    <h1>Cinéziq<span>programme 2016</span></h1>
+    <div class="dates" id="dates"></div>
+    <p id="lead"></p>
+    <div id="covid"></div>
+    <div class="cta" id="cta"></div>
+  </div>
+  <div class="poster"><img src="img/2016/couverture.jpg" alt="Couverture du programme Cinéziq 2016"></div>
+</header>
+
+<style>
+nav.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.top .scroll{display:flex;gap:4px;max-width:1240px;margin:0 auto;padding:0 max(5vw,16px);overflow-x:auto;scrollbar-width:none}
+nav.top a{flex:none;padding:16px 12px;font:600 16px Barlow;text-decoration:none;color:var(--mute)}
+nav.top a:hover,nav.top a:focus-visible{color:var(--ink)}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll" id="secnav"></div></nav>
+
+<style>
+#programme .head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:28px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:15px;color:var(--mute)}
+.legend i,.tag i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:1px}
+.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.day h3{padding:16px 20px;color:#fff;font-size:30px;background:var(--cha)}
+.day ul{list-style:none;margin:0;padding:8px 0}
+.day li{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:4px 12px;padding:10px 20px;border-top:1px solid var(--line)}
+.day li:first-child{border-top:0}
+.day .t{font:700 20px Antonio;white-space:nowrap}
+.day .w a{font-weight:600;text-decoration:none}.day .w a:hover{text-decoration:underline}
+.tag{font-size:14px;color:var(--mute);display:block}
+.resto{margin:0;padding:12px 20px;font-size:14px;color:var(--mute);border-top:1px dashed var(--line)}
+</style>
+<section class="band" id="programme"><div class="wrap">
+  <div class="head"><h2>En résumé</h2><div class="legend" id="legend"></div></div>
+  <div class="days" id="days"></div>
+</div></section>
+
+<style>
+#films{background:light-dark(#efe9df,#16161c)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 10px}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Barlow;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:focus-visible,.search input:focus-visible{outline:3px solid var(--ptg);outline-offset:2px}
+.search{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:0 0 28px}
+.search input{font:16px Barlow;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);width:min(100%,380px)}
+.count{color:var(--mute);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:22px}
+.film{background:var(--card);border-radius:14px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;scroll-margin-top:80px}
+.film .ph{position:relative;aspect-ratio:16/8.6;background:#222}
+.film .ph img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;left:12px;bottom:12px;background:var(--cha);color:#fff;font:700 16px Antonio;padding:4px 10px;transform:rotate(-3deg)}
+.film .bd{padding:18px 20px 22px;display:flex;flex-direction:column;gap:8px}
+.film .nob{position:static;align-self:flex-start;transform:rotate(-2deg)}
+.film h3{font-size:28px}
+.film.cas h3{color:var(--cas)}.film.ptg h3{color:var(--ptg)}.film.oth h3{color:light-dark(#7a3d97,#c58ad8)}
+.meta{font-style:italic;font-size:15px;color:var(--mute);margin:0}
+.when{font:700 18px Antonio;margin:2px 0 0}
+.film p{margin:0;font-size:16px}
+.note{color:#c0247a;font-style:italic}
+:root[data-theme=dark] .note{color:#ff6fb0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .note{color:#ff6fb0}}
+.crew{font-size:15px}
+.empty{color:var(--mute);margin:0}
+</style>
+<section class="band" id="films"><div class="wrap">
+  <h2>Les films au programme</h2>
+  <div class="filters" role="group" aria-label="Filtrer les films par jour ou par lieu" id="chips"></div>
+  <div class="search"><input id="q" type="search" placeholder="Rechercher un film, un réalisateur, un mot…" aria-label="Rechercher un film"><span class="count" id="count" aria-live="polite"></span></div>
+  <div class="grid" id="fgrid"></div>
+  <p class="empty" id="empty" hidden>Aucun film ne correspond à ces critères.</p>
+</div></section>
+
+<style>
+#musique{background:var(--cha);color:#fff}
+#musique h2{margin-bottom:28px}
+.gigs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:22px}
+.gig{background:rgba(0,0,0,.22);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;scroll-margin-top:80px}
+.gig .when{background:var(--ptg);padding:10px 18px;margin:0;font-size:19px}
+.gig img{width:100%;aspect-ratio:16/8.6;object-fit:cover;background:#fff}
+.gig .bd{padding:18px 20px 22px;display:flex;flex-direction:column;gap:10px}
+.gig h3{font-size:30px}.gig p{margin:0;font-size:16px}
+.gig .meta{color:#f0dcef}
+.gig .crew{opacity:.92}
+.gig .note{color:#ffd0ea}
+</style>
+<section class="band" id="musique"><div class="wrap"><h2>Musique</h2><div class="gigs" id="gigs"></div></div></section>
+
+<style>
+#textes{background:var(--grn);color:#fff}
+#textes h2{margin-bottom:22px}
+.texts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(24px,4vw,56px)}
+.txt h3{font-size:30px;margin-bottom:12px;color:#fff}
+.txt p{margin:0 0 14px;max-width:68ch}
+.txt .sig{font:700 24px Antonio}
+.photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px;margin-top:30px}
+.photos img{border-radius:14px;width:100%;aspect-ratio:4/3;object-fit:cover}
+</style>
+<section class="band" id="textes"><div class="wrap"><h2>Les textes de l'édition</h2><div class="texts" id="texts"></div><div class="photos" id="photos"></div></div></section>
+
+<style>
+footer{background:#08080b;color:#8d8c95;font-size:14px;padding:22px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between}
+footer strong{color:#fff}
+</style>
+<footer><div class="wrap"><span><strong>Cinéziq · festival cinéma musique · Argelès-Gazost · 2016</strong><br><span id="contact"></span></span><span>Contenu retranscrit du programme papier 2016 ; quelques coquilles de retranscription peuvent subsister.</span></div></footer>
+
+<script type="application/json" id="data">{"year": 2016, "edition": "1ʳᵉ édition", "dates": "26, 27 et 28 février 2016", "lead": "La toute première édition : quinze films et trois apéros musicaux consacrés à la création musicale au cinéma, entre le Petit Théâtre de la Gare et le Cinéma Le Casino.", "accent": "#9c2a8c", "cover": "img/2016/couverture.jpg", "days": [{"d": "Vendredi 26 février", "rows": [["18h", "ptg", "Ouverture du festival avec le film choisi par les lycéens : 8 Mile", "8mile", ["8mile"]], ["19h30", "ptg", "Apéro musical avec Bocasrisas, Trio Lindo, la Jambe en bois", "bocasrisastriolindolajambeenbois", ["bocasrisastriolindolajambeenbois"]], ["21h", "ptg", "Documentaire : Hommage à Bowie", null, []], ["22h", "ptg", "Entracte musical", null, []], ["23h", "ptg", "Documentaire : Hommage à Bowie, 2ᵉ partie", null, []], ["21h", "cas", "À peine j'ouvre les yeux", "apeinejouvrelesyeux", ["apeinejouvrelesyeux"]]], "note": "Restauration sous le chapiteau au Petit Théâtre"}, {"d": "Samedi 27 février", "rows": [["10h30", "ptg", "Crossing the Bridge", "crossingthebridge", ["crossingthebridge"]], ["14h15", "ptg", "Benda Bilili !", "bendabilili", ["bendabilili"]], ["16h", "ptg", "Smoothie, suivi d'un débat avec le réalisateur Jean-Henri Meunier", "smoothie", ["smoothie"]], ["19h30", "ptg", "Apéro musical avec Lady Spancer Quartet", "ladyspancerquartet", ["ladyspancerquartet"]], ["21h", "ptg", "20 Feet from Stardom", "20feetfromstardom", ["20feetfromstardom"]], ["10h30", "cas", "Chante ton bac d'abord", "chantetonbacdabord", ["chantetonbacdabord"]], ["14h15", "cas", "Chico et Rita", "chicoetrita", ["chicoetrita"]], ["21h", "cas", "Get On Up", "getonup", ["getonup"]]], "note": "Restauration sous le chapiteau au Petit Théâtre, midi et soir"}, {"d": "Dimanche 28 février", "rows": [["10h30", "ptg", "Brasileirinho", "brasileirinho", ["brasileirinho"]], ["14h", "ptg", "Piano Forest", "pianoforest", ["pianoforest"]], ["16h30", "ptg", "Keep On Keepin' On", "keeponkeepinon", ["keeponkeepinon"]], ["19h", "ptg", "Apéro musical avec Vuelta a la fuente", "vueltaalafuente", ["vueltaalafuente"]], ["10h30", "cas", "Sugar Man", "sugarman", ["sugarman"]], ["14h30", "cas", "Whiplash", "whiplash", ["whiplash"]], ["16h30", "cas", "Amadeus", "amadeus", ["amadeus"]], ["21h", "cas", "Janis", "janis", ["janis"]]], "note": "Restauration sous le chapiteau au Petit Théâtre, midi et soir"}], "films": [{"t": "8 Mile", "m": "Film de Curtis Hanson 2002. Durée : 1h51 · Avec Eminem, Kim Basinger Mekhi Phifer, Brittany Murphy", "p": "A Detroit, en 1995, Jimmy Smith vit mal la violence du monde qui l'entoure, ainsi que celle de sa mère, une alcoolique désabusée. Il a des rêves plein la tête, mais il lui manque encore les mots pour les exprimer. Sa vie d'adolescent se déroule entre banlieue blanche et quartiers noirs, le long de la ligne appelée « 8 Mile Road ». En dépit de tous ses efforts, Jimmy n'a jamais franchi cette barrière symbolique et continue d'accumuler les déboires familiaux, professionnels et sentimentaux. Un jour, il participe à une joute oratoire de rappeurs au cours de laquelle il doit faire face à Papa Doc, le chef de la bande des « Leaders du Monde libre ».", "img": "img/2016/8mile.jpg", "b": "le choix des lycéens", "id": "8mile", "w": "Vendredi 26 février · 18h · Petit Théâtre de la Gare"}, {"t": "Chante ton bac d'abord", "m": "Documentaire réalisé en 2014 par David André .Durée : 1h22", "p": "À Boulogne-sur-Mer, une ville moyenne confrontée aujourd'hui à la désindustrialisation et à la précarité, Gaëlle, Rachelle, Caroline, Nicolas et Alex forment une inséparable et turbulente bande d'amis. Tandis qu'ils s'apprêtent à passer le bac, leur univers adolescent, auquel s'oppose celui de leurs parents, est porté par des « chansons du réel », de petites pages enchantées dans un monde désenchanté. Ce documentaire fait le pari d'émerveiller le réel avec des chansons et musiques originales, qui alternent avec la chronique douce-amère, à la fois grave et pleine d'humour, de cette fameuse année du bac…", "img": "img/2016/chantetonbacdabord.jpg", "id": "chantetonbacdabord", "w": "Samedi 27 février · 10h30 · Cinéma Le Casino"}, {"t": "À peine j'ouvre les yeux", "m": "Drame réalisé en 2015 par Leyla Bouzid. Durée : 1h42 · Avec Baya Medhaffer, Younes Ferhi, Fethi Akkari …", "p": "À Tunis, en 2010, Farah, qui vient d'obtenir une mention au baccalauréat, vit seule avec sa mère. Celle-ci voudrait qu'elle devienne médecin mais la jeune fille ne rêve que de musique. Avec son groupe de rock, elle prend des risques en chantant des paroles qui dressent un portrait peu flatteur des dirigeants du pays. Elle est un peu insouciante quand elle se produit, avec ses amis, dans un bar rempli d'hommes. Sa mère craint pour sa sécurité et la rappelle à l'ordre. Mais Farah est une rebelle. Un jour, Bohrène, son petit ami, arrive en retard à une répétition. La veille, il a été arrêté et brutalisé par la police…", "img": "img/2016/apeinejouvrelesyeux.jpg", "id": "apeinejouvrelesyeux", "w": "Vendredi 26 février · 21h · Cinéma Le Casino"}, {"t": "Benda Bilili !", "m": "Documentaire réalisé en 2010 par Renaud Barret · Durée : 1h25", "p": "Staff Benda Bilili (Au-delà des apparences ») est un groupe de musiciens, stars du ghetto de Kinshasa, en République démocratique du Congo. Les artistes écument la ville. Cinq d'entre eux, paraplégiques, sont en fauteuils roulants customisés façon Mad Max, jouant sur des instruments faits de bric et de broc. Les premières répétitions, les doutes et quelques péripéties vont vite laisser la place à un franc succès, qui amènera le groupe à jouer dans les festivals du monde entier. Mais le véritable triomphe de ces huit hommes aura été de déjouer les pièges de la misère et de la rue et de trouver, dans la musique, la force d'espérer une vie meilleure.", "img": "img/2016/bendabilili.jpg", "id": "bendabilili", "w": "Samedi 27 février · 14h15 · Petit Théâtre de la Gare"}, {"t": "Get On Up", "m": "Fiction / biopic de Tate Taylor (2014). Durée : 2h19 · Avec Chadwick Boseman, Nelsan Ellis, Viola Davis", "p": "Vous le connaissez sous de nombreux pseudonymes: « Monsieur dynamite », « Le parrain de la soul, « Le travailleur le plus acharné du show business ». Préparezvous à découvrir l'homme derrière la légende. Né dans une grande pauvreté en Caroline du Sud, au beau milieu de la grande dépression, en 1933, James Brown a survécu à une jeunesse émaillée d'abandon, d'abus sexuel, d'écoles de redressement et de prison. Personne ne lui a jamais appris les règles du jeu. Il était destiné à les briser. De son expérience de boxeur amateur ou de chanteur de rue, il a su canaliser chaque coup dur en un rythme qui se fit l'écho de sa rage de vivre. Il est devenu un des interprètes les plus influents qui marquèrent la scène soul ou funk, et l'artiste le plus samplé de l'histoire continue d'inspirer la plupart des artistes reconnus aujourd'hui.", "img": "img/2016/getonup.jpg", "id": "getonup", "w": "Samedi 27 février · 21h · Cinéma Le Casino"}, {"t": "Chico et Rita", "m": "Film d'animation réalisé en 2010 par Fernando Trueba, Javier Mariscal . Durée : 1h30", "p": "La Havane, 1948, Rita Martinez est une chanteuse de jazz à la voix envoûtante. Chico est un jeune pianiste qui fait la fête avec son ami Ramon au Tropicana. Alors qu'il remplace le pianiste malade, le jeune homme impressionne la belle chanteuse. Charmée, Rita se laisse séduire par Chico, qui passe la nuit avec elle. Mais au petit matin, le rêve se brise lorsque Juana, la petite amie de Chico, arrive. Le duo musical décide tout de même de passer un concours radiophonique et remporte un contrat avec l'Hôtel National. Là, Ron, un producteur américain, repère la jeune chanteuse et lui propose de le suivre à New York. Persuadée que Chico est amoureux de Juana, Rita accepte.", "img": "img/2016/chicoetrita.jpg", "id": "chicoetrita", "w": "Samedi 27 février · 14h15 · Cinéma Le Casino"}, {"t": "Brasileirinho", "m": "Film documentaire de Mika Kaurismäki(BrésilFinlande, 2005) · Durée : 1h29", "p": "Au Brésil, le choro est une musique instrumentale, cousine de la samba et du jazz, riche en histoires et en sons hypnotiques. Né vers 1870, il mixe et met en alchimie la musique européenne de salon, les rythmes africains et la mélancolie amérindienne. À entendre le Trio Madeira Brasil se dégage à la fois l'austérité d'une musique Renaissance jouée sur des luths d'époque et l'élan plus fougueux du jazz. l'émotion est présente dans « Brasileirinho » lorsque le guitariste Yamandu Costa, penché sur sa « guitare intelligente », fait chanter tout un théâtre ou encore quand é, vétéran du choro, présente sur scène deux gamins, trombone et trompette, incarnant la relève…", "img": "img/2016/brasileirinho.jpg", "id": "brasileirinho", "w": "Dimanche 28 février · 10h30 · Petit Théâtre de la Gare"}, {"t": "20 Feet from Stardom", "m": "Documentaire de Morgan Neville 2013 . Durée : 1h27 · Avec Darlene Love, Lisa Fischer, Judith Hill", "p": "Nous sommes des millions à connaître leurs voix, mais personne ne connaît leurs noms. Twenty Feet from Stardom raconte l'histoire secrète des choristes qui se cachent derrière les plus grands hits de la musique populaire. C'est une célébration de ces voix de l'ombre, de ces performances d'exception qui, au-delà de la lumière des projecteurs, du fond de la scène, apportent tellement à ces chansons que nous connaissons tous. Le film suit une demi-douzaine de ces chanteurs de talent à travers l'histoire de la musique. Chacun a sa propre expérience à partager, en marge de la gloire et des stars mondiales. Ils représentent des styles musicaux variés, illustrent des époques différentes, mais tous font partie de la grande famille des voix qui nous font vibrer. Leur tour est venu d'entrer dans la lumière…", "img": "img/2016/20feetfromstardom.jpg", "id": "20feetfromstardom", "w": "Samedi 27 février · 21h · Petit Théâtre de la Gare"}, {"t": "Crossing the Bridge", "m": "Documentaire de Fatih Akin (2005). 2005 Durée : 1h30 · Avec Alexander Hacke, Ahmed Ulug, Cem Yegul", "p": "Alexander Hacke, musicien dans un groupe d'avant-garde allemand depuis plus de vingt ans, débarque à Istanbul pour composer la musique du film Head-on. Dans cette ville, il rencontre les membres d'un groupe néo-psychédélique, les Baba Zula. Lorsque leur bassiste les quitte, ils demandent à Alexander de la remplacer. Il accepte et essaie de capter la diversité musicale d'Istanbul pour l'intégrer à sa musique et la faire connaître au monde entier.", "img": "img/2016/crossingthebridge.jpg", "id": "crossingthebridge", "w": "Samedi 27 février · 10h30 · Petit Théâtre de la Gare"}, {"t": "Sugar Man", "m": "Documentaire de Malik Bendjelloul (2012). Durée : 1h26 · Avec Malik Bendjelloul, Sixto Diaz Rodriguez, Stephen Segerman", "p": "Au début des années 70, Sixto Rodriguez enregistre deux albums sur un label de Motown. C'est un échec, à tel point qu'on raconte qu'il se serait suicidé sur scène. Plus personne n'entendit parler de Rodriguez. Sauf en Afrique du Sud où, sans qu'il le sache, son disque devint un symbole de la lutte contre l'Apartheid. Des années plus tard, deux fans du Cap partent à la recherche de “Sugar Man”. Ce qu'ils découvrent est une histoire faite de surprises, d'émotions et d'inspiration.", "img": "img/2016/sugarman.jpg", "id": "sugarman", "w": "Dimanche 28 février · 10h30 · Cinéma Le Casino"}, {"t": "Smoothie", "m": "Film écrit et réalisé par Jean-Henri Meunier, pour et avec Maurice Cullaz et ses « souls brothers » Durée : 1h20", "p": "Maurice Cullaz est un homme présent en permanence là où la musique noire vibre ; là où la musique noire étonne, surprend et réchauffe. Il porte son cœur à son oreille, il est de ceux qui savent capter l'âme du musicien. Il traîne, infatigable, dans les lieux, les espaces, la nuit, et lorsque ça le prend, il nous invite.à son voyage, témoignage initiatique, avec les plus grands noms du Blues, du Gospel, du Jazz… et de toutes les musiques qui font trembler le cœur. Nous sommes alors les témoins privilégiés et comblés de la complicité qui les unit à Smoothie — surnom que Louis Armstrong donna à son copain Maurice — par-delà toutes les différences de culture, de couleur, de génération. Moments inédits de rencontres, de retrouvailles, de surprises, d'émotions, ce portrait, vivant et chaleureux, d'un homme de 80 ans à la personnalité attachante est aussi un hymne à la musique, à l'amitié et à l'amour.", "img": "img/2016/smoothie.jpg", "n": "Suivi d'un débat avec le réalisateur Jean-Henri Meunier.", "id": "smoothie", "w": "Samedi 27 février · 16h · Petit Théâtre de la Gare"}, {"t": "Whiplash", "m": "Drame réalisé en 2014 par Damien Chazelle . Durée : 1h46 · Avec Miles Teller, JK Simmons, Melissa Benoist …", "p": "À 19 ans, Andrew est déjà un virtuose de la batterie. Au conservatoire de Manhattan, il se donne les moyens de réussir dans le jazz. Il voudrait que le redoutable Terence Fletcher l'intègre dans son orchestre qui réunit les meilleurs éléments de l'école. Alors qu'il pense l'avoir séduit, le professeur tyrannique le rabaisse et l'humilie en public. Fletcher ne cesse de souffler le chaud et le froid, partisan de la violence psychologique. Son sadisme pèse sur la vie sentimentale du jeune homme qui commence une relation avec la jolie Nicole. Finalement batteur du groupe, il prend tous les risques pour arriver à temps à un concert…", "img": "img/2016/whiplash.jpg", "id": "whiplash", "w": "Dimanche 28 février · 14h30 · Cinéma Le Casino"}, {"t": "Piano Forest", "m": "Film d'animation réalisé en 2007 par Masayuki Kojima · Durée : 1h41", "p": "Shuhei et Kaï ont beau avoir la passion du piano en commun, tout les sépare : la classe sociale et, surtout, l'approche de la musique. Le premier adolescent, issu d'une famille aisée et exigeante, est un besogneux, qui voit cet instrument comme un défi constant. L'autre ne marche qu'à l'instinct et ne voit que le côté ludique du piano. Alors qu'ils se promènent ensemble au coeur d'une forêt, les deux amis trouvent par hasard un piano magique. Malgré toute sa technique, Shuhei ne parvient à faire sortir un son alors que Kai fait des prouesses, apparemment sans effort.", "img": "img/2016/pianoforest.jpg", "id": "pianoforest", "w": "Dimanche 28 février · 14h · Petit Théâtre de la Gare"}, {"t": "Keep On Keepin' On", "m": "Documentaire de Alan Hicks. Durée : 1h24 · Avec Justin Kauflin, Clark Terry", "p": "« Keep On Keepin' On » est l'histoire de la rencontre entre la légende du jazz Clark Terry, âgé de 91 ans, et son élève Justin Kauflin. Ce jeune pianiste prodige, non-voyant, rêve de marcher sur les pas de son maître. Alors que Justin est invité à participer à une prestigieuse compétition, la santé de Clark Terry se dégrade. Les deux musiciens se retrouvent face à un immense challenge. Ce film est le portrait intime de deux hommes remarquables, un étudiant qui se bat contre sa singularité et son mentor qui lutte pour sa survie.", "img": "img/2016/keeponkeepinon.jpg", "id": "keeponkeepinon", "w": "Dimanche 28 février · 16h30 · Petit Théâtre de la Gare"}, {"t": "Amadeus", "m": "Drame réalisé en 1984 par Milos Forman. Durée : 1h53 · Avec Tom Hulce, Douglas Seale, Kenneth McMillan", "p": "1823. Se sentant responsable de la mort de Mozart trente ans plus tôt, Antonio Salieri tente de se suicider. incarcéré, il se confie à un prêtre. Tout débuta lorsque Salieri entendit parler de Mozart pour la première fois. Il était alors compositeur officiel de la cour de Vienne et décida de le rencontrer à Salzbourg. Salieri découvrit ce jeune musicien, adolescent paillard et scatologique, dont le comportement, qu'il jugeait hautement révoltant, tranchait singulièrement avec sa musique et son indéniable talent artistique. Salieri comprit rapidement que ce jeune-surdoué arrogant constituait une réelle menace. Bien qu'admiratif du génie de Mozart, il tenta par tous les moyens de l'évincer…", "img": "img/2016/amadeus.jpg", "id": "amadeus", "w": "Dimanche 28 février · 16h30 · Cinéma Le Casino"}, {"t": "Janis", "m": "Documentaire réalisé en 2015 par Amy Berg. Durée : 1h43", "p": "On l'a qualifiée de nouvelle Aretha Franklin. Janis Joplin était surtout elle-même : une artiste écorchée vive. Vilain petit canard au lycée, elle aurait voulu être jolie et plaire aux garçons. Elle intègre une chorale dont elle se fait renvoyer : trop rebelle. À l'image de son parcours dans la musique. Elle quitte le Texas où elle étouffe pour aller à San Francisco, ville où les talents et les idées peuvent s'exprimer. Elle y rencontre son premier groupe avec lequel elle connaît ses premiers succès. Le festival pop de Monterey est un tournant et lui permet d'accéder à la célébrité. Une gloire qu'elle recherchait mais qui fragilise une femme ambitieuse mais vulnérable.", "img": "img/2016/janis.jpg", "id": "janis", "w": "Dimanche 28 février · 21h · Cinéma Le Casino"}], "music": [{"t": "Bocasrisas, Trio Lindo, la Jambe en bois", "w": "Vendredi 26 février, 19h30 · Petit Théâtre de la Gare", "p": "Apéro musical d'ouverture.", "id": "bocasrisastriolindolajambeenbois"}, {"t": "Lady Spancer Quartet", "w": "Samedi 27 février, 19h30 · Petit Théâtre de la Gare", "img": "img/2016/ladyspancerquartet.jpg", "p": "Né de la rencontre fortuite mais inévitable entre la plaine et la montagne, LADY SPANCER Quartet revisite les standards du jazz Manouche, mais pas que, au gré des envies des quatre larrons, avec le souci permanent du swing et le soin d'arrangements concoctés dans la bonne humeur, lors des rencontres gastronomusicamicales qui se succèdent dans le laboratoire d'altitude qui leur sert de repaire. Leur seule ambition : prendre du plaisir à jouer ensemble et le partager avec le plus grand nombre.", "id": "ladyspancerquartet"}, {"t": "Vuelta a la fuente", "w": "Dimanche 28 février, 19h · Petit Théâtre de la Gare", "img": "img/2016/vueltaalafuente.jpg", "c": "Claire Gimatt : chant · José Manuel Gonzalez Diaz : chant · Alain « Alanito » Fourtine : guitare", "p": "À la fontaine, il y a des artistes comme la paquera de Jerez ! Alanito invite des artistes pour que nous sentions le vent du duende le plus pur du cante jondo !", "id": "vueltaalafuente"}], "texts": [{"t": "Le mot du maire", "p": ["Le premier festival CINEZIQ qui se déroulera à ARGELES-GAZOST du 26 au 28 février vient s'ajouter et prendre toute sa place dans le calendrier des manifestations proposées tout au long de l'année dans notre ville.", "Ce festival du cinéma et musique de film, dédié à la rencontre magique entre la musique et le 7\"° art, va connaître sans aucun doute un franc succès pour sa 1ʳᵉ édition.", "Je tiens à remercier toute l'équipe de CINEZIQ pour la création de ce festival qui va nous faire vibrer au diapason de la réunion de deux arts.", "Je souhaite un plein succès à ce 1ᵉʳ festival Musique et Cinéma.", "Dominique ROUX, maire d'ARGELES-GAZOST."], "s": ""}, {"t": "Le mot du collectif Cinéziq", "p": ["La première édition du festival CINEZIQ est dédiée à la création musicale au cinéma.", "La musique a toujours accompagné les films. Dès les premières projections, un musicien dans l'obscurité de la salle jouait du sortilège qu'exerce la musique quand on l'associe à des images animées. Le cinéma sonore qui succède au cinéma muet amplifie le rôle de la musique. Qui ne se souvient des bandes son d'Apocalypse now, Barry Lindon, 2001 l'Odyssée de l'espace, The wall, des compositeurs Sergio Leone, Bernard Herrmann, Nino Rota, etc. ?", "Mais la musique ne fait pas qu'accompagner les films, elle peut en être le sujet, faire partie de l'histoire. Les musiciens ne sont plus dans la fosse d'orchestre ou cachés dans la bande son, mais sur l'écran. On les voit jouer de leurs instruments à pleine bouche, faire virevolter leurs mains agiles sur les touches et les cordes. C'est le pouvoir du cinéma de restituer indéfiniment en images et en sons ces moments où des artistes font jaillir les sonorités qu'eux seuls savent créer.", "C'est de cette création musicale que s'empare CINEZIQ : montrer la musique en train de s'accomplir Que ce soit celle d'un Mozart ou d'un Clark Terry.", "Le cinéma réussit-il à dévoiler les mystères des mécanismes de l'inspiration quand il montre un Mozart moribond dicter les dernières notes du Requiem à Salieri ? C'est avant tout une histoire d'émotions.", "La création s'entend ici par ce « plus » indicible que chaque musicien trouve en lui et traduit dans une interprétation qui lui est propre. Quel lien entre « Piano Forest » et « Keep on keepin'on », si ce n'est la recherche de cette originalité intérieure, celle qui fait qu'on reconnaît l'interprète sans même le voir ?", "Quinze films en un week-end c'est beaucoup dans un temps si court et c'est peu si l'on considère le nombre des films réalisés sur ce thème. Une dizaine d'amateurs les ont choisis à l'issue de plusieurs séances passionnées. Nous espérons que nos sensibilités différentes toucheront les vôtres.", "Pour réaliser ce festival, des valléens, des associations (Ecran Voyageur, Impact) ont créé CINEZIQ. Seule la création de ce collectif pouvait permettre de concrétiser un tel projet.", "C'est l'envie de vivre cette expérience qui réunit les animateurs de CINEZIQ.", "C'est aussi le soutien des institutions et des professionnels qui a rendu possible cette première édition du Festival. Nous les en remercions."], "s": "Le collectif Cinéziq"}], "contact": "13 route de l'Aubisque, 65400 Argelès-Gazost · cineziq@gmail.com · Tél. 06 72 96 39 26"}</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent);
+const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const VN={ptg:'Petit Théâtre de la Gare',cas:'Cinéma Le Casino',cha:'Chapiteau'};
+const VC={ptg:'var(--ptg)',cas:'var(--cas)',cha:'var(--cha)'};
+const vname=v=>VN[v]||v, vcol=v=>VC[v]||'var(--oth)';
+const vkey=v=>'v-'+String(v).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-');
+
+/* hero */
+$('ed').textContent='Festival cinéma musique · '+(D.edition||'')+' · Argelès-Gazost';
+{const m=String(D.dates||'').match(/^(.*?)\s+([a-zéû]+\s+\d{4})$/i);
+ if(m){$('dates').innerHTML=E(m[1].replace(/,\s*| et /g,' · '))+' <b>'+E(m[2])+'</b>'}else $('dates').textContent=D.dates||'';}
+$('lead').textContent=D.lead||'';
+if(D.covid)$('covid').innerHTML=`<div class="covid">${E(D.covid)}</div>`;
+$('contact').textContent=D.contact||'';
+
+const secs=[];
+const days=D.days||[];
+const hm=h=>{const m=String(h).match(/(\d+)h(\d*)/i);return m?+m[1]*60+(+m[2]||0):0};
+days.forEach(d=>d.rows.sort((a,b)=>hm(a[0])-hm(b[0])));
+if(days.length){
+  secs.push(['programme','Programme']);
+  const used=[...new Set(days.flatMap(d=>d.rows.map(r=>r[1])))];
+  const order=['cas','ptg','cha'];used.sort((a,b)=>(order.indexOf(a)+1||9)-(order.indexOf(b)+1||9));
+  $('legend').innerHTML=used.map(v=>`<span><i style="background:${vcol(v)}"></i>${E(vname(v))}</span>`).join('');
+  $('days').innerHTML=days.map(d=>{const p=d.d.split(' ');return `<div class="day"><h3>${E(p[0])} <span style="font-weight:400">${E(p.slice(1).join(' '))}</span></h3><ul>${
+    d.rows.map(r=>`<li><span class="t">${E(r[0])}</span><span class="w">${r[3]?`<a href="#${E(r[3])}">${E(r[2])}</a>`:E(r[2])}<span class="tag"><i style="background:${vcol(r[1])}"></i>${E(vname(r[1]))}</span></span></li>`).join('')
+  }</ul>${d.note?`<p class="resto">${E(d.note)}</p>`:''}</div>`}).join('');
+} else $('programme').remove();
+
+/* jours et lieux de chaque film, tirés de la grille */
+const where={};
+days.forEach((d,i)=>d.rows.forEach(r=>(r[4]||[]).forEach(id=>{(where[id]??={d:new Set(),v:new Set()});where[id].d.add('d'+i);where[id].v.add(r[1])})));
+
+const paras=p=>(Array.isArray(p)?p:[p]).filter(Boolean).map(x=>`<p>${E(x)}</p>`).join('');
+const films=D.films||[];
+if(films.length){
+  secs.push(['films','Films']);
+  $('fgrid').innerHTML=films.map(f=>{
+    const w=where[f.id]||{d:new Set(),v:new Set()};const vs=[...w.v];
+    const cls=vs.includes('cas')?'cas':vs.includes('ptg')?'ptg':vs.length?'oth':'';
+    const hay=[f.t,f.m,f.w,f.n,f.c,f.b,...(Array.isArray(f.p)?f.p:[f.p])].join(' ').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+    return `<article class="film ${cls}" id="${E(f.id)}" data-d="${E([...w.d].join(' '))}" data-v="${E(vs.map(vkey).join(' '))}" data-s="${E(hay)}">
+     ${f.img?`<div class="ph"><img src="${E(f.img)}" alt="${E(f.t)}" loading="lazy">${f.b?`<span class="badge">${E(f.b)}</span>`:''}</div>`:''}
+     <div class="bd">${!f.img&&f.b?`<span class="badge nob">${E(f.b)}</span>`:''}<h3>${E(f.t)}</h3>${f.m?`<p class="meta">${E(f.m)}</p>`:''}
+     ${f.w?`<p class="when">${E(f.w)}</p>`:''}${paras(f.p)}${f.n?`<p class="note">${E(f.n)}</p>`:''}${f.c?`<p class="crew"><strong>${E(f.c)}</strong></p>`:''}</div></article>`}).join('');
+
+  /* boutons de filtre : jours puis lieux réellement utilisés par les films */
+  const dayChips=days.map((d,i)=>[ 'd'+i, d.d.split(' ').slice(0,2).join(' ') ]).filter(([k])=>films.some(f=>where[f.id]?.d.has(k)));
+  const vset=[...new Set(films.flatMap(f=>[...(where[f.id]?.v||[])]))].filter(v=>v!=='cha');
+  vset.sort((a,b)=>(['cas','ptg'].indexOf(a)+1||9)-(['cas','ptg'].indexOf(b)+1||9));
+  const chips=[['all','Tous']].concat(dayChips.length>1?dayChips:[], vset.length>1?vset.map(v=>[vkey(v),vname(v)]):[]);
+  $('chips').innerHTML=chips.length>1?chips.map(([k,l],i)=>`<button type="button" class="chip" data-f="${E(k)}" aria-pressed="${i===0}">${E(l)}</button>`).join(''):'';
+  if(chips.length<=1)$('chips').remove();
+
+  let cur='all';
+  const cards=[...document.querySelectorAll('#fgrid .film')];
+  const apply=()=>{
+    const q=$('q').value.trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+    const words=q.split(/\s+/).filter(Boolean);
+    let n=0;
+    cards.forEach(c=>{
+      const okF=cur==='all'||(cur[0]==='d'?c.dataset.d.split(' ').includes(cur):c.dataset.v.split(' ').includes(cur));
+      const okQ=words.every(w=>c.dataset.s.includes(w));
+      c.hidden=!(okF&&okQ); if(!c.hidden)n++;
+    });
+    $('count').textContent=n+' film'+(n>1?'s':'')+(n<cards.length?' sur '+cards.length:'');
+    $('empty').hidden=n>0;
+  };
+  document.querySelectorAll('#chips .chip').forEach(b=>b.addEventListener('click',()=>{
+    cur=b.dataset.f;document.querySelectorAll('#chips .chip').forEach(x=>x.setAttribute('aria-pressed',x===b));apply();}));
+  $('q').addEventListener('input',apply);
+  apply();
+  /* un lien de la grille vers un film masqué remet les filtres à zéro */
+  document.querySelectorAll('.day a').forEach(a=>a.addEventListener('click',()=>{
+    const el=document.getElementById(a.getAttribute('href').slice(1));
+    if(el&&el.hidden){cur='all';$('q').value='';document.querySelectorAll('#chips .chip').forEach((x,i)=>x.setAttribute('aria-pressed',x.dataset.f==='all'));apply();}
+  }));
+} else $('films').remove();
+
+const mus=D.music||[];
+if(mus.length){
+  secs.push(['musique','Musique']);
+  $('gigs').innerHTML=mus.map(g=>`<article class="gig" id="${E(g.id)}">${g.w?`<p class="when">${E(g.w)}</p>`:''}
+   ${g.img?`<img src="${E(g.img)}" alt="${E(g.t)}" loading="lazy">`:''}<div class="bd"><h3>${E(g.t)}</h3>${g.m?`<p class="meta">${E(g.m)}</p>`:''}${paras(g.p)}
+   ${g.c?`<p class="crew"><strong>${E(g.c)}</strong></p>`:''}${g.n?`<p class="note">${E(g.n)}</p>`:''}</div></article>`).join('');
+} else $('musique').remove();
+
+const tx=D.texts||[],ph=D.extra_imgs||[];
+if(tx.length||ph.length){
+  secs.push(['textes','Textes']);
+  $('texts').innerHTML=tx.map(t=>`<div class="txt"><h3>${E(t.t)}</h3>${t.p.map(p=>`<p>${E(p)}</p>`).join('')}${t.s?`<p class="sig">${E(t.s)}</p>`:''}</div>`).join('');
+  $('photos').innerHTML=ph.map(p=>`<img src="${E(p.img)}" alt="${E(p.alt||'')}" loading="lazy">`).join('');
+} else $('textes').remove();
+
+$('secnav').innerHTML=secs.map(s=>`<a href="#${s[0]}">${s[1]}</a>`).join('');
+$('cta').innerHTML=(days.length?'<a class="btn" href="#programme">Voir le programme</a>':'')+(films.length?`<a class="btn${days.length?' o':''}" href="#films">Les films</a>`:'');
+}
+</script>
+</body>
+</html>
